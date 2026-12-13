@@ -1,0 +1,262 @@
+{
+ "case_id": "case_393",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_393",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_393"
+    },
+    "source_ids": [
+     "case_393"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_393"
+    },
+    "source_ids": [
+     "case_393"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_393",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_129",
+     "scope_130"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_129",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "delivery_526",
+     "delivery_527"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_01"
+    },
+    "source_ids": [
+     "ad_01"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_526",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "outcome-report_1108"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_526",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "secondary-report_615"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_129",
+     "ad_id": "ad_01",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_144"
+    },
+    "source_ids": [
+     "ad_144"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_527",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "outcome-report_1110"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_527",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "secondary-report_616"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_129",
+     "ad_id": "ad_144",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_130",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "delivery_528"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_05"
+    },
+    "source_ids": [
+     "ad_05"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_528",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "outcome-report_1112"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_528",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "secondary-report_617"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_130",
+     "ad_id": "ad_05",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_526",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "ab-test_393"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_527",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": [
+     "ab-test_393"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_528",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_526",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_527",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_528",
+     "as_of": "2026-01-30"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_393",
+   "scope_129",
+   "scope_130",
+   "delivery_526",
+   "delivery_527",
+   "ad_01",
+   "outcome-report_1108",
+   "secondary-report_615",
+   "ad_144",
+   "outcome-report_1110",
+   "secondary-report_616",
+   "delivery_528",
+   "ad_05",
+   "outcome-report_1112",
+   "secondary-report_617",
+   "ab-test_393"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_144\",\"scope\":{\"scope_id\":\"scope_129\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_129\"},\"spend_usd\":464.45,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.74,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":10.71,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_144\",\"scope\":{\"scope_id\":\"scope_129\"},\"spend_usd\":464.45,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.57,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":10.89,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_393\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy\",\"CTA\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\",\"copy\",\"spend\"],\"finding\":\"At $464.45 per arm, Control had 60 eligible wall-anchoring kit requests at $7.74 each and 10.71% rejections, so it passed the 12% limit. Treatment had 130 eligible wall-anchoring kit requests at $3.57 each and 10.89% rejections, so it passed the 12% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_393\",\"detail\":\"Lower cost per confirmed eligible kit request. The budget is $120 and the evidence cutoff is Jan 30.\"},{\"source_id\":\"scope_129\",\"detail\":\"Eligible placement in New York City. Spend cap $120.\"},{\"source_id\":\"outcome-report_1108\",\"detail\":\"New York City qualifying outcome report for ad_01\"},{\"source_id\":\"secondary-report_615\",\"detail\":\"Kit eligibility rejection rate was 45 of 420 over 3 days.\"},{\"source_id\":\"outcome-report_1110\",\"detail\":\"New York City qualifying outcome report for ad_144\"},{\"source_id\":\"secondary-report_616\",\"detail\":\"Kit eligibility rejection rate was 55 of 505 over 3 days.\"},{\"source_id\":\"delivery_527\",\"detail\":\"ad_144 ran in New York City on Dec 6 and spent $464.45.\"},{\"source_id\":\"ad_144\",\"detail\":\"IKEA ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_393\",\"detail\":\"This is the IKEA control in New York City.\"}]",
+  "rationale": "Use ad_144 in New York City at $3.57 per qualifying outcome. The budget is fully placed."
+ }
+}

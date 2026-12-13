@@ -1,0 +1,199 @@
+{
+ "case_id": "case_115",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_115",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_115"
+    },
+    "source_ids": [
+     "case_115"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_115"
+    },
+    "source_ids": [
+     "case_115"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_115",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_704",
+     "scope_705"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_704",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "delivery_1391"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_09"
+    },
+    "source_ids": [
+     "ad_09"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1391",
+     "event": "net_fulfilled_featured_apple_unit",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "outcome-report_2930"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1391",
+     "metric": "late_gift_fulfillment_rate",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "secondary-report_1460"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_704",
+     "ad_id": "ad_09",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "ad-limit_155"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_705",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "delivery_1392"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_11"
+    },
+    "source_ids": [
+     "ad_11"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1392",
+     "event": "net_fulfilled_featured_apple_unit",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "outcome-report_2932"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1392",
+     "metric": "late_gift_fulfillment_rate",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "secondary-report_1461"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_705",
+     "ad_id": "ad_11",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "ad-limit_157"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1391",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1392",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1391",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1392",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_115",
+   "scope_704",
+   "scope_705",
+   "delivery_1391",
+   "ad_09",
+   "outcome-report_2930",
+   "secondary-report_1460",
+   "ad-limit_155",
+   "delivery_1392",
+   "ad_11",
+   "outcome-report_2932",
+   "secondary-report_1461",
+   "ad-limit_157"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_704\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_704\"},\"spend_usd\":801.44,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":128,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":1.96,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_705\"},\"spend_usd\":801.44,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":80,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.53,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_115\",\"detail\":\"Maximize confirmed results for net fulfilled featured apple unit. The budget is $125 and the evidence cutoff is Dec 17.\"},{\"source_id\":\"scope_704\",\"detail\":\"Eligible placement in Twin Cities. Spend cap an unset amount.\"},{\"source_id\":\"ad-limit_155\",\"detail\":\"Updated operations approval for eligible SKU units with a holiday pickup promise. Availability is local and cannot be transferred.\"},{\"source_id\":\"outcome-report_2930\",\"detail\":\"Twin Cities qualifying outcome report for ad_09\"},{\"source_id\":\"secondary-report_1460\",\"detail\":\"Late gift fulfillment rate was 8 of 408 over 3 days.\"},{\"source_id\":\"scope_705\",\"detail\":\"Eligible placement in Chicago. Spend cap an unset amount.\"},{\"source_id\":\"ad-limit_157\",\"detail\":\"Approved local backup capacity.\"},{\"source_id\":\"outcome-report_2932\",\"detail\":\"Chicago qualifying outcome report for ad_11\"},{\"source_id\":\"secondary-report_1461\",\"detail\":\"Late gift fulfillment rate was 14 of 553 over 3 days.\"},{\"source_id\":\"delivery_1391\",\"detail\":\"ad_09 ran in Twin Cities on Dec 4 and spent $801.44.\"}]",
+  "rationale": "Use ad_09 in Twin Cities with 128 confirmed qualifying outcomes. The budget is fully placed."
+ }
+}

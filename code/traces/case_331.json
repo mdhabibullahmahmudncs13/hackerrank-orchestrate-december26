@@ -1,0 +1,256 @@
+{
+ "case_id": "case_331",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_331",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_331"
+    },
+    "source_ids": [
+     "case_331"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_331"
+    },
+    "source_ids": [
+     "case_331"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_331",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1243",
+     "scope_1244"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1243",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [
+     "delivery_2184",
+     "delivery_2185"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_85"
+    },
+    "source_ids": [
+     "ad_85"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2184",
+     "event": "first_paid_delivered_eligible_app_order",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [
+     "outcome-report_4588"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2184",
+     "metric": "first_order_delivery_failure_rate",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [
+     "secondary-report_2221"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1243",
+     "ad_id": "ad_85",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_86"
+    },
+    "source_ids": [
+     "ad_86"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2185",
+     "event": "first_paid_delivered_eligible_app_order",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [
+     "outcome-report_4590"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2185",
+     "metric": "first_order_delivery_failure_rate",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [
+     "secondary-report_2222"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1243",
+     "ad_id": "ad_86",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1244",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [
+     "delivery_2186"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_86"
+    },
+    "source_ids": [
+     "ad_86"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2186",
+     "event": "first_paid_delivered_eligible_app_order",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [
+     "outcome-report_4592"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2186",
+     "metric": "first_order_delivery_failure_rate",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [
+     "secondary-report_2223"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1244",
+     "ad_id": "ad_86",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2184",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2185",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2186",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2184",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2185",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2186",
+     "as_of": "2026-11-21"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_331",
+   "scope_1243",
+   "scope_1244",
+   "delivery_2184",
+   "delivery_2185",
+   "ad_85",
+   "outcome-report_4588",
+   "secondary-report_2221",
+   "ad_86",
+   "outcome-report_4590",
+   "secondary-report_2222",
+   "delivery_2186",
+   "outcome-report_4592",
+   "secondary-report_2223"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"spend_usd\":778.61,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.3,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1243\"},\"spend_usd\":778.61,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.54,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.9,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_331\",\"detail\":\"Lower cost per first paid delivered eligible app order. The budget is $120 and the evidence cutoff is Nov 21.\"},{\"source_id\":\"scope_1243\",\"detail\":\"Eligible placement in Hyderabad. Spend cap $120.\"},{\"source_id\":\"outcome-report_4588\",\"detail\":\"Hyderabad qualifying outcome report for ad_85\"},{\"source_id\":\"secondary-report_2221\",\"detail\":\"First order delivery failure rate was 14 of 224 over 3 days.\"},{\"source_id\":\"outcome-report_4590\",\"detail\":\"Hyderabad qualifying outcome report for ad_86\"},{\"source_id\":\"secondary-report_2222\",\"detail\":\"First order delivery failure rate was 28 of 406 over 3 days.\"},{\"source_id\":\"delivery_2184\",\"detail\":\"ad_85 ran in Hyderabad on Nov 10 and spent $778.61.\"},{\"source_id\":\"ad_85\",\"detail\":\"Flipkart ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_85 in Hyderabad at $5.30 per qualifying outcome. The budget is fully placed."
+ }
+}

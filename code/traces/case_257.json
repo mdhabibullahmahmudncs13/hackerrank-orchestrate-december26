@@ -1,0 +1,257 @@
+{
+ "case_id": "case_257",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_257",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_257"
+    },
+    "source_ids": [
+     "case_257"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_257"
+    },
+    "source_ids": [
+     "case_257"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_257",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1192",
+     "scope_1193"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1192",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [
+     "delivery_2116",
+     "delivery_2117"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_63"
+    },
+    "source_ids": [
+     "ad_63"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2116",
+     "event": "eligible_attributed_first_app_open",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [
+     "outcome-report_4445"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2116",
+     "metric": "install_eligibility_rejection_rate",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [
+     "secondary-report_2164"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1192",
+     "ad_id": "ad_63",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_64"
+    },
+    "source_ids": [
+     "ad_64"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2117",
+     "event": "eligible_attributed_first_app_open",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [
+     "outcome-report_4447"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2117",
+     "metric": "install_eligibility_rejection_rate",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [
+     "secondary-report_2165"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1192",
+     "ad_id": "ad_64",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1193",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [
+     "delivery_2118"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_164"
+    },
+    "source_ids": [
+     "ad_164"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2118",
+     "event": "eligible_attributed_first_app_open",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [
+     "outcome-report_4449"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2118",
+     "metric": "install_eligibility_rejection_rate",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [
+     "secondary-report_2166"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1193",
+     "ad_id": "ad_164",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2116",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2117",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2118",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2116",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2117",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2118",
+     "as_of": "2026-09-17"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_257",
+   "scope_1192",
+   "scope_1193",
+   "delivery_2116",
+   "delivery_2117",
+   "ad_63",
+   "outcome-report_4445",
+   "secondary-report_2164",
+   "ad_64",
+   "outcome-report_4447",
+   "secondary-report_2165",
+   "delivery_2118",
+   "ad_164",
+   "outcome-report_4449",
+   "secondary-report_2166"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1192\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1192\"},\"spend_usd\":604.38,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.75,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":1.67,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1192\"},\"spend_usd\":604.38,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.75,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.27,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_257\",\"detail\":\"Lower cost per eligible attributed first app open. The budget is $140 and the evidence cutoff is Sep 17.\"},{\"source_id\":\"scope_1192\",\"detail\":\"Eligible placement in designated area A. Spend cap $140.\"},{\"source_id\":\"outcome-report_4445\",\"detail\":\"designated area A qualifying outcome report for ad_63\"},{\"source_id\":\"secondary-report_2164\",\"detail\":\"Install eligibility rejection rate was 6 of 360 over 3 days.\"},{\"source_id\":\"outcome-report_4447\",\"detail\":\"designated area A qualifying outcome report for ad_64\"},{\"source_id\":\"secondary-report_2165\",\"detail\":\"Install eligibility rejection rate was 6 of 264 over 3 days.\"},{\"source_id\":\"delivery_2116\",\"detail\":\"ad_63 ran in designated area A on Aug 11 and spent $604.38.\"},{\"source_id\":\"ad_63\",\"detail\":\"DraftKings ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_63 in designated area A at $7.75 per qualifying outcome. The budget is fully placed."
+ }
+}

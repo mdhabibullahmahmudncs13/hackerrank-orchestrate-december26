@@ -1,0 +1,260 @@
+{
+ "case_id": "case_145",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_145",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_145"
+    },
+    "source_ids": [
+     "case_145"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_145"
+    },
+    "source_ids": [
+     "case_145"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_145",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_389",
+     "scope_390"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_389",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "delivery_906",
+     "delivery_907"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_92"
+    },
+    "source_ids": [
+     "ad_92"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_906",
+     "event": "retained_eligible_air_monarch_iv_order",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "outcome-report_1844"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_906",
+     "metric": "eligible_air_monarch_iv_return_rate",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "secondary-report_975"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_389",
+     "ad_id": "ad_92",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "ad-limit_749"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_93"
+    },
+    "source_ids": [
+     "ad_93"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_907",
+     "event": "retained_eligible_air_monarch_iv_order",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "outcome-report_1843"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_907",
+     "metric": "eligible_air_monarch_iv_return_rate",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "secondary-report_976"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_389",
+     "ad_id": "ad_93",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "ad-limit_751"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_390",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "delivery_908"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_92"
+    },
+    "source_ids": [
+     "ad_92"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_908",
+     "event": "retained_eligible_air_monarch_iv_order",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "outcome-report_1846"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_908",
+     "metric": "eligible_air_monarch_iv_return_rate",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [
+     "secondary-report_977"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_390",
+     "ad_id": "ad_92",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_906",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_907",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_908",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_906",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_907",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_908",
+     "as_of": "2026-09-25"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_145",
+   "scope_389",
+   "scope_390",
+   "delivery_906",
+   "delivery_907",
+   "ad_92",
+   "outcome-report_1844",
+   "secondary-report_975",
+   "ad-limit_749",
+   "ad_93",
+   "outcome-report_1843",
+   "secondary-report_976",
+   "ad-limit_751",
+   "delivery_908",
+   "outcome-report_1846",
+   "secondary-report_977"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_389\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_389\"},\"spend_usd\":1480.87,\"qualifying_outcomes\":221,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":null,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_389\"},\"spend_usd\":1480.87,\"qualifying_outcomes\":289,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":null,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_145\",\"detail\":\"Maximize net value from retained eligible air monarch iv order. The budget is $125 and the evidence cutoff is Sep 25.\"},{\"source_id\":\"scope_389\",\"detail\":\"Eligible placement in California. Spend cap $125.\"},{\"source_id\":\"ad-limit_749\",\"detail\":\"Signed account finance terms for this full $125 booking. Contribution is $28.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\"},{\"source_id\":\"outcome-report_1844\",\"detail\":\"California qualifying outcome report for ad_92\"},{\"source_id\":\"secondary-report_975\",\"detail\":\"Eligible air monarch iv return rate was 102 of 1428 over 7 days.\"},{\"source_id\":\"ad-limit_751\",\"detail\":\"Signed account finance terms for this full $125 booking. Contribution is $18.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\"},{\"source_id\":\"outcome-report_1843\",\"detail\":\"California qualifying outcome report for ad_93\"},{\"source_id\":\"secondary-report_976\",\"detail\":\"Eligible air monarch iv return rate was 119 of 1700 over 7 days.\"},{\"source_id\":\"delivery_907\",\"detail\":\"ad_93 ran in California on May 14 and spent $1480.87.\"},{\"source_id\":\"ad_93\",\"detail\":\"Nike ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_93 in California. The budget is fully placed."
+ }
+}

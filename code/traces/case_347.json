@@ -1,0 +1,262 @@
+{
+ "case_id": "case_347",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_347",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_347"
+    },
+    "source_ids": [
+     "case_347"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_347"
+    },
+    "source_ids": [
+     "case_347"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_347",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_158",
+     "scope_159"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_158",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "delivery_570",
+     "delivery_571"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_37"
+    },
+    "source_ids": [
+     "ad_37"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_570",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "outcome-report_1196"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_570",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "secondary-report_661"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_158",
+     "ad_id": "ad_37",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_155"
+    },
+    "source_ids": [
+     "ad_155"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_571",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "outcome-report_1198"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_571",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "secondary-report_662"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_158",
+     "ad_id": "ad_155",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_159",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "delivery_572"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_38"
+    },
+    "source_ids": [
+     "ad_38"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_572",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "outcome-report_1200"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_572",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "secondary-report_663"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_159",
+     "ad_id": "ad_38",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_570",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "ab-test_347"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_571",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": [
+     "ab-test_347"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_572",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_570",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_571",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_572",
+     "as_of": "2026-11-07"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_347",
+   "scope_158",
+   "scope_159",
+   "delivery_570",
+   "delivery_571",
+   "ad_37",
+   "outcome-report_1196",
+   "secondary-report_661",
+   "ad_155",
+   "outcome-report_1198",
+   "secondary-report_662",
+   "delivery_572",
+   "ad_38",
+   "outcome-report_1200",
+   "secondary-report_663",
+   "ab-test_347"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_158\"},\"spend_usd\":475.92,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.21,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"spend_usd\":475.92,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":6.8,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_347\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy\",\"CTA\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\",\"copy\",\"spend\"],\"finding\":\"At $475.92 per arm, Control had 66 first completed trade-in estimates at $7.21 each and 7.02% invalid, so it passed the 8% limit. Treatment had 150 first completed trade-in estimates at $3.17 each and 6.8% invalid, so it passed the 8% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_347\",\"detail\":\"Lower cost per first completed eligible trade in estimate. The budget is $155 and the evidence cutoff is Nov 7.\"},{\"source_id\":\"scope_158\",\"detail\":\"Eligible placement in California. Spend cap $155.\"},{\"source_id\":\"outcome-report_1196\",\"detail\":\"California qualifying outcome report for ad_37\"},{\"source_id\":\"secondary-report_661\",\"detail\":\"Invalid estimate rate was 28 of 399 over 3 days.\"},{\"source_id\":\"outcome-report_1198\",\"detail\":\"California qualifying outcome report for ad_155\"},{\"source_id\":\"secondary-report_662\",\"detail\":\"Invalid estimate rate was 35 of 515 over 3 days.\"},{\"source_id\":\"delivery_571\",\"detail\":\"ad_155 ran in California on Oct 20 and spent $475.92.\"},{\"source_id\":\"ad_155\",\"detail\":\"Apple ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_347\",\"detail\":\"This is the Apple treatment in California.\"}]",
+  "rationale": "Use ad_155 in California at $3.17 per qualifying outcome. The budget is fully placed."
+ }
+}

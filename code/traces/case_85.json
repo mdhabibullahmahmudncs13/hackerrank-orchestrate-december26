@@ -1,0 +1,262 @@
+{
+ "case_id": "case_85",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_85",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_85"
+    },
+    "source_ids": [
+     "case_85"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_85"
+    },
+    "source_ids": [
+     "case_85"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_85",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_213",
+     "scope_214"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_213",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "delivery_654",
+     "delivery_655"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_97"
+    },
+    "source_ids": [
+     "ad_97"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_654",
+     "event": "fulfilled_first_app_order_from_new_install",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "outcome-report_1364"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_654",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "secondary-report_748"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_213",
+     "ad_id": "ad_97",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_174"
+    },
+    "source_ids": [
+     "ad_174"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_655",
+     "event": "fulfilled_first_app_order_from_new_install",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "outcome-report_1366"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_655",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "secondary-report_749"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_213",
+     "ad_id": "ad_174",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_214",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "delivery_656"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_98"
+    },
+    "source_ids": [
+     "ad_98"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_656",
+     "event": "fulfilled_first_app_order_from_new_install",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "outcome-report_1368"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_656",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "secondary-report_751"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_214",
+     "ad_id": "ad_98",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_654",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "ab-test_85"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_655",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": [
+     "ab-test_85"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_656",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_654",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_655",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_656",
+     "as_of": "2026-10-17"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_85",
+   "scope_213",
+   "scope_214",
+   "delivery_654",
+   "delivery_655",
+   "ad_97",
+   "outcome-report_1364",
+   "secondary-report_748",
+   "ad_174",
+   "outcome-report_1366",
+   "secondary-report_749",
+   "delivery_656",
+   "ad_98",
+   "outcome-report_1368",
+   "secondary-report_751",
+   "ab-test_85"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"spend_usd\":476.84,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.68,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":9.47,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_213\"},\"spend_usd\":476.84,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.24,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_85\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\",\"copy\",\"CTA\",\"spend\"],\"finding\":\"At $476.84 per arm, Control had 84 first paid app orders at $5.68 each and 9.47% uninstalls, so it passed the 10% limit. Treatment had 147 first paid app orders at $3.24 each, and its uninstalls are still pending.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_85\",\"detail\":\"Lower cost per fulfilled first app order from new install. The budget is $130 and the evidence cutoff is Oct 17.\"},{\"source_id\":\"scope_213\",\"detail\":\"Eligible placement in Colorado. Spend cap $130.\"},{\"source_id\":\"outcome-report_1364\",\"detail\":\"Colorado qualifying outcome report for ad_97\"},{\"source_id\":\"secondary-report_748\",\"detail\":\"Seven day uninstall rate was 63 of 665 over 7 days.\"},{\"source_id\":\"outcome-report_1366\",\"detail\":\"Colorado qualifying outcome report for ad_174\"},{\"source_id\":\"secondary-report_749\",\"detail\":\"Seven day uninstall rate is pending. Expected Oct 22.\"},{\"source_id\":\"delivery_654\",\"detail\":\"ad_97 ran in Colorado on Oct 2 and spent $476.84.\"},{\"source_id\":\"ad_97\",\"detail\":\"PUMA ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_85\",\"detail\":\"This is the PUMA treatment in Colorado.\"}]",
+  "rationale": "Use ad_97 in Colorado at $5.68 per qualifying outcome. The seven day uninstall rate for the ad_174 in Colorado report has not settled by the cutoff. It is expected on 2026-10-22. The budget is fully placed."
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "case_id": "case_182",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_182",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_182"
+    },
+    "source_ids": [
+     "case_182"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_182"
+    },
+    "source_ids": [
+     "case_182"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_182",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_307",
+     "scope_308"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_307",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "delivery_780",
+     "delivery_782"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_54"
+    },
+    "source_ids": [
+     "ad_54"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_780",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "outcome-report_1559"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_780",
+     "metric": "qualified_demo_no_show_rate",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "secondary-report_849"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_307",
+     "ad_id": "ad_54",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "ad-limit_40"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_55"
+    },
+    "source_ids": [
+     "ad_55"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_782",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "outcome-report_1563"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_782",
+     "metric": "qualified_demo_no_show_rate",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "secondary-report_851"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_307",
+     "ad_id": "ad_55",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_308",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "delivery_781"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_55"
+    },
+    "source_ids": [
+     "ad_55"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_781",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "outcome-report_1561"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_781",
+     "metric": "qualified_demo_no_show_rate",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [
+     "secondary-report_850"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_308",
+     "ad_id": "ad_55",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_780",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_782",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_781",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_780",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_782",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_781",
+     "as_of": "2026-01-13"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_182",
+   "scope_307",
+   "scope_308",
+   "delivery_780",
+   "delivery_782",
+   "ad_54",
+   "outcome-report_1559",
+   "secondary-report_849",
+   "ad-limit_40",
+   "ad_55",
+   "outcome-report_1563",
+   "secondary-report_851",
+   "delivery_781",
+   "outcome-report_1561",
+   "secondary-report_850"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_307\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_308\"},\"allocation_usd\":73}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_307\"},\"spend_usd\":102,\"qualifying_outcomes\":25,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.08,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.31,\"numerator\":9,\"denominator\":52,\"status\":\"confirmed\",\"limit\":20,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_307\"},\"spend_usd\":102,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":23.33,\"numerator\":14,\"denominator\":60,\"status\":\"confirmed\",\"limit\":20,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_308\"},\"spend_usd\":102,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.1,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.0,\"numerator\":9,\"denominator\":50,\"status\":\"confirmed\",\"limit\":20,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_55\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy\",\"ad_55 with the copy\"],\"varied\":[\"primary copy\"],\"held_fixed\":[\"Northeast\",\"West Coast\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and no-shows stay at or below 20% after both arms settle.\",\"estimated_cost_usd\":48,\"available_for_test_usd\":63,\"fits_budget\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_182\",\"detail\":\"Lower cost per attended qualified token spend demo. The budget is $196 and the evidence cutoff is Jan 13.\"},{\"source_id\":\"scope_307\",\"detail\":\"Eligible placement in Northeast. Spend cap $98.\"},{\"source_id\":\"ad-limit_40\",\"detail\":\"Signed placement clearance for the current rollout.\"},{\"source_id\":\"outcome-report_1559\",\"detail\":\"Northeast qualifying outcome report for ad_54\"},{\"source_id\":\"secondary-report_849\",\"detail\":\"Qualified demo no show rate was 9 of 52 over 5 days.\"},{\"source_id\":\"outcome-report_1563\",\"detail\":\"Northeast qualifying outcome report for ad_55\"},{\"source_id\":\"secondary-report_851\",\"detail\":\"Qualified demo no show rate was 14 of 60 over 5 days.\"},{\"source_id\":\"scope_308\",\"detail\":\"Eligible placement in West Coast. Spend cap $73.\"},{\"source_id\":\"outcome-report_1561\",\"detail\":\"West Coast qualifying outcome report for ad_55\"},{\"source_id\":\"secondary-report_850\",\"detail\":\"Qualified demo no show rate was 9 of 50 over 5 days.\"},{\"source_id\":\"delivery_780\",\"detail\":\"ad_54 ran in Northeast on Jan 2 and spent $102.\"},{\"source_id\":\"delivery_781\",\"detail\":\"ad_55 ran in West Coast on Jan 2 and spent $102.\"},{\"source_id\":\"ad_54\",\"detail\":\"Ramp ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_55\",\"detail\":\"Ramp ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_54 in Northeast at $4.08 per qualifying outcome and ad_55 in West Coast at $5.10 per qualifying outcome. $63 is left unallocated; no remaining placement clears its limit."
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "case_id": "case_277",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_277",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_277"
+    },
+    "source_ids": [
+     "case_277"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_277"
+    },
+    "source_ids": [
+     "case_277"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_277",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1206",
+     "scope_1207",
+     "scope_1208"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1206",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "delivery_2139"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_139"
+    },
+    "source_ids": [
+     "ad_139"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2139",
+     "event": "first_verified_assigned_workflow_after_install",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2139",
+     "metric": "workflow_verification_failure_rate",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1206",
+     "ad_id": "ad_139",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1207",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "delivery_2136",
+     "delivery_2137"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_139"
+    },
+    "source_ids": [
+     "ad_139"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2136",
+     "event": "first_verified_assigned_workflow_after_install",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "outcome-report_4486"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2136",
+     "metric": "workflow_verification_failure_rate",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "secondary-report_2182"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1207",
+     "ad_id": "ad_139",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_140"
+    },
+    "source_ids": [
+     "ad_140"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2137",
+     "event": "first_verified_assigned_workflow_after_install",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "outcome-report_4488"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2137",
+     "metric": "workflow_verification_failure_rate",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "secondary-report_2183"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1207",
+     "ad_id": "ad_140",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1208",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "delivery_2138"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_140"
+    },
+    "source_ids": [
+     "ad_140"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2138",
+     "event": "first_verified_assigned_workflow_after_install",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "outcome-report_4490"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2138",
+     "metric": "workflow_verification_failure_rate",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [
+     "secondary-report_2184"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1208",
+     "ad_id": "ad_140",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2139",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2136",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2137",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2138",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2139",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2136",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2137",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2138",
+     "as_of": "2026-11-15"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_277",
+   "scope_1206",
+   "scope_1207",
+   "scope_1208",
+   "delivery_2139",
+   "ad_139",
+   "delivery_2136",
+   "delivery_2137",
+   "outcome-report_4486",
+   "secondary-report_2182",
+   "ad_140",
+   "outcome-report_4488",
+   "secondary-report_2183",
+   "delivery_2138",
+   "outcome-report_4490",
+   "secondary-report_2184"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"spend_usd\":432.9,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.51,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.53,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1207\"},\"spend_usd\":432.9,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.01,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.38,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_277\",\"detail\":\"Lower cost per first verified assigned workflow after install. The budget is $130 and the evidence cutoff is Nov 15.\"},{\"source_id\":\"scope_1207\",\"detail\":\"Eligible placement in Northeast. Spend cap $130.\"},{\"source_id\":\"outcome-report_4486\",\"detail\":\"Northeast qualifying outcome report for ad_139\"},{\"source_id\":\"secondary-report_2182\",\"detail\":\"Workflow verification failure rate was 24 of 228 over 3 days.\"},{\"source_id\":\"outcome-report_4488\",\"detail\":\"Northeast qualifying outcome report for ad_140\"},{\"source_id\":\"secondary-report_2183\",\"detail\":\"Workflow verification failure rate was 36 of 384 over 3 days.\"},{\"source_id\":\"delivery_2136\",\"detail\":\"ad_139 ran in Northeast on Nov 4 and spent $432.90.\"}]",
+  "rationale": "Use ad_139 in Northeast at $4.51 per qualifying outcome. The budget is fully placed."
+ }
+}

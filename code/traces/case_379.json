@@ -1,0 +1,280 @@
+{
+ "case_id": "case_379",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_379",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_379"
+    },
+    "source_ids": [
+     "case_379"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_379"
+    },
+    "source_ids": [
+     "case_379"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_379",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1268",
+     "scope_1269"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1268",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "delivery_2219",
+     "delivery_2220"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_206"
+    },
+    "source_ids": [
+     "ad_206"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2219",
+     "event": "first_submitted_review_of_passing_agent_change",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "outcome-report_5248"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2219",
+     "metric": "first_exercise_test_failure_rate",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "secondary-report_2248"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1268",
+     "ad_id": "ad_206",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "ad-limit_861"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_207"
+    },
+    "source_ids": [
+     "ad_207"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2220",
+     "event": "first_submitted_review_of_passing_agent_change",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "outcome-report_5249"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2220",
+     "metric": "first_exercise_test_failure_rate",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "secondary-report_2249"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1268",
+     "ad_id": "ad_207",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "ad-limit_862"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1269",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "delivery_2221"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_137"
+    },
+    "source_ids": [
+     "ad_137"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2221",
+     "event": "first_submitted_review_of_passing_agent_change",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "outcome-report_4668"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2221",
+     "metric": "first_exercise_test_failure_rate",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "secondary-report_2250"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1269",
+     "ad_id": "ad_137",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2219",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "ab-test_379"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2220",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "ab-test_379"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2221",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2219",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "video-segment_597",
+     "video-segment_598",
+     "video-segment_599"
+    ]
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2220",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": [
+     "video-segment_600",
+     "video-segment_601",
+     "video-segment_602"
+    ]
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2221",
+     "as_of": "2026-10-08"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_379",
+   "scope_1268",
+   "scope_1269",
+   "delivery_2219",
+   "delivery_2220",
+   "ad_206",
+   "outcome-report_5248",
+   "secondary-report_2248",
+   "ad-limit_861",
+   "ad_207",
+   "outcome-report_5249",
+   "secondary-report_2249",
+   "ad-limit_862",
+   "delivery_2221",
+   "ad_137",
+   "outcome-report_4668",
+   "secondary-report_2250",
+   "ab-test_379",
+   "video-segment_597",
+   "video-segment_598",
+   "video-segment_599",
+   "video-segment_600",
+   "video-segment_601",
+   "video-segment_602"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1268\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_206\",\"scope\":{\"scope_id\":\"scope_1268\"},\"spend_usd\":473.16,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":15.26,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":8.96,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1268\"},\"spend_usd\":473.16,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":11.27,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":8.7,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_206\",\"element\":\"opening shot\",\"reference\":\"00:02.1\\u201300:02.9\",\"proposed_change\":\"Open on the moment that already earns the clicks.\",\"reason\":\"That moment drew 28 CTA clicks from 4565 playbacks at start, so there is a response to move up front.\",\"source_id\":\"video-segment_599\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_379\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"CTA\",\"media\"],\"held_fixed\":[\"audience\",\"placement\",\"cohort\",\"offer\",\"destination\"],\"finding\":\"At $473.16 per arm, arm_01 had 31 first submitted reviews at $15.26 each and 8.96% failures, so it passed the 12% limit. arm_02 had 42 first submitted reviews at $11.27 each and 8.7% failures, so it passed the 12% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current opening\",\"ad_207 with the opening\"],\"varied\":[\"opening line\"],\"held_fixed\":[\"Northeast\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per first submitted review and failures stay at or below 12% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_379\",\"detail\":\"Lower cost per first submitted review of passing agent change. The budget is $125 and the evidence cutoff is Oct 8.\"},{\"source_id\":\"scope_1268\",\"detail\":\"Eligible placement in Northeast. Spend cap $125.\"},{\"source_id\":\"ad-limit_861\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5248\",\"detail\":\"Northeast qualifying outcome report for ad_206\"},{\"source_id\":\"secondary-report_2248\",\"detail\":\"First exercise test failure rate was 36 of 402 over 3 days.\"},{\"source_id\":\"ad-limit_862\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5249\",\"detail\":\"Northeast qualifying outcome report for ad_207\"},{\"source_id\":\"secondary-report_2249\",\"detail\":\"First exercise test failure rate was 36 of 414 over 3 days.\"},{\"source_id\":\"delivery_2220\",\"detail\":\"ad_207 ran in Northeast on Sep 18 and spent $473.16.\"},{\"source_id\":\"ad_207\",\"detail\":\"Cursor ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_379\",\"detail\":\"The planned comparison changed the presentation.\"},{\"source_id\":\"video-segment_599\",\"detail\":\"The 00:02.1\\u201300:02.9 moment drew 28 CTA clicks from 4565 playbacks.\"}]",
+  "rationale": "Use ad_207 in Northeast at $11.27 per qualifying outcome. The budget is fully placed."
+ }
+}

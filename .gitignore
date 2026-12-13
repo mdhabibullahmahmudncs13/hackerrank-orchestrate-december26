@@ -1,0 +1,13 @@
+# Submission artifacts and working files. SUBMISSION.md asks for these to
+# stay out of version control.
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+submission-stage/
+log.txt
+output.csv
+
+# Python caches
+__pycache__/
+*.py[cod]

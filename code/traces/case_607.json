@@ -1,0 +1,323 @@
+{
+ "case_id": "case_607",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_607",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_607"
+    },
+    "source_ids": [
+     "case_607"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_607"
+    },
+    "source_ids": [
+     "case_607"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_607",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1366",
+     "scope_1367",
+     "scope_1368"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1366",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "delivery_2356"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_37"
+    },
+    "source_ids": [
+     "ad_37"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2356",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2356",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1366",
+     "ad_id": "ad_37",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1367",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "delivery_2353",
+     "delivery_2354"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_37"
+    },
+    "source_ids": [
+     "ad_37"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2353",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "outcome-report_4941"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2353",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "secondary-report_2365"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1367",
+     "ad_id": "ad_37",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_38"
+    },
+    "source_ids": [
+     "ad_38"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2354",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "outcome-report_4943"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2354",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "secondary-report_2366"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1367",
+     "ad_id": "ad_38",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1368",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "delivery_2355"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_38"
+    },
+    "source_ids": [
+     "ad_38"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2355",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "outcome-report_4945"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2355",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [
+     "secondary-report_2367"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1368",
+     "ad_id": "ad_38",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2356",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2353",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2354",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2355",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2356",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2353",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2354",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2355",
+     "as_of": "2026-11-08"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_607",
+   "scope_1366",
+   "scope_1367",
+   "scope_1368",
+   "delivery_2356",
+   "ad_37",
+   "delivery_2353",
+   "delivery_2354",
+   "outcome-report_4941",
+   "secondary-report_2365",
+   "ad_38",
+   "outcome-report_4943",
+   "secondary-report_2366",
+   "delivery_2355",
+   "outcome-report_4945",
+   "secondary-report_2367"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1367\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1367\"},\"spend_usd\":903.21,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.47,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":5.41,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1367\"},\"spend_usd\":903.21,\"qualifying_outcomes\":121,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.46,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_607\",\"detail\":\"Lower cost per first completed eligible trade in estimate. The budget is $155 and the evidence cutoff is Nov 8.\"},{\"source_id\":\"scope_1367\",\"detail\":\"Eligible placement in California. Spend cap $155.\"},{\"source_id\":\"outcome-report_4941\",\"detail\":\"California qualifying outcome report for ad_37\"},{\"source_id\":\"secondary-report_2365\",\"detail\":\"Invalid estimate rate was 22 of 407 over 3 days.\"},{\"source_id\":\"outcome-report_4943\",\"detail\":\"California qualifying outcome report for ad_38\"},{\"source_id\":\"secondary-report_2366\",\"detail\":\"Invalid estimate rate was 33 of 561 over 3 days.\"},{\"source_id\":\"delivery_2353\",\"detail\":\"ad_37 ran in California on Oct 28 and spent $903.21.\"}]",
+  "rationale": "Use ad_37 in California at $5.47 per qualifying outcome. The budget is fully placed."
+ }
+}

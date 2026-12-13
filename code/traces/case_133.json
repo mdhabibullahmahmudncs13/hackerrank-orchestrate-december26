@@ -1,0 +1,323 @@
+{
+ "case_id": "case_133",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_133",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_133"
+    },
+    "source_ids": [
+     "case_133"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_133"
+    },
+    "source_ids": [
+     "case_133"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_133",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1129",
+     "scope_1130",
+     "scope_1131"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1129",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "delivery_2031"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_54"
+    },
+    "source_ids": [
+     "ad_54"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2031",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2031",
+     "metric": "qualified_demo_no_show_rate",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1129",
+     "ad_id": "ad_54",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1130",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "delivery_2028",
+     "delivery_2029"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_54"
+    },
+    "source_ids": [
+     "ad_54"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2028",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "outcome-report_4261"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2028",
+     "metric": "qualified_demo_no_show_rate",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "secondary-report_2089"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1130",
+     "ad_id": "ad_54",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_55"
+    },
+    "source_ids": [
+     "ad_55"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2029",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "outcome-report_4263"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2029",
+     "metric": "qualified_demo_no_show_rate",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "secondary-report_2090"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1130",
+     "ad_id": "ad_55",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1131",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "delivery_2030"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_55"
+    },
+    "source_ids": [
+     "ad_55"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2030",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "outcome-report_4265"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2030",
+     "metric": "qualified_demo_no_show_rate",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [
+     "secondary-report_2091"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1131",
+     "ad_id": "ad_55",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2031",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2028",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2029",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2030",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2031",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2028",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2029",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2030",
+     "as_of": "2026-01-17"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_133",
+   "scope_1129",
+   "scope_1130",
+   "scope_1131",
+   "delivery_2031",
+   "ad_54",
+   "delivery_2028",
+   "delivery_2029",
+   "outcome-report_4261",
+   "secondary-report_2089",
+   "ad_55",
+   "outcome-report_4263",
+   "secondary-report_2090",
+   "delivery_2030",
+   "outcome-report_4265",
+   "secondary-report_2091"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1130\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1130\"},\"spend_usd\":276.24,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.6,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.42,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1130\"},\"spend_usd\":276.24,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.75,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":15.69,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_133\",\"detail\":\"Lower cost per attended qualified token spend demo. The budget is $130 and the evidence cutoff is Jan 17.\"},{\"source_id\":\"scope_1130\",\"detail\":\"Eligible placement in Northeast. Spend cap $130.\"},{\"source_id\":\"outcome-report_4261\",\"detail\":\"Northeast qualifying outcome report for ad_54\"},{\"source_id\":\"secondary-report_2089\",\"detail\":\"Qualified demo no show rate was 21 of 114 over 3 days.\"},{\"source_id\":\"outcome-report_4263\",\"detail\":\"Northeast qualifying outcome report for ad_55\"},{\"source_id\":\"secondary-report_2090\",\"detail\":\"Qualified demo no show rate was 16 of 102 over 3 days.\"},{\"source_id\":\"delivery_2028\",\"detail\":\"ad_54 ran in Northeast on Jan 6 and spent $276.24.\"}]",
+  "rationale": "Use ad_54 in Northeast at $4.60 per qualifying outcome. The budget is fully placed."
+ }
+}

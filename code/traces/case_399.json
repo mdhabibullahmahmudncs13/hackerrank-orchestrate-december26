@@ -1,0 +1,262 @@
+{
+ "case_id": "case_399",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_399",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_399"
+    },
+    "source_ids": [
+     "case_399"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_399"
+    },
+    "source_ids": [
+     "case_399"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_399",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_233",
+     "scope_234"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_233",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "delivery_684",
+     "delivery_685"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_123"
+    },
+    "source_ids": [
+     "ad_123"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_684",
+     "event": "retained_eligible_coastal_collection_order",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "outcome-report_1424"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_684",
+     "metric": "coastal_collection_return_rate",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "secondary-report_780"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_233",
+     "ad_id": "ad_123",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_182"
+    },
+    "source_ids": [
+     "ad_182"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_685",
+     "event": "retained_eligible_coastal_collection_order",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "outcome-report_1426"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_685",
+     "metric": "coastal_collection_return_rate",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "secondary-report_781"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_233",
+     "ad_id": "ad_182",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_234",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "delivery_686"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_124"
+    },
+    "source_ids": [
+     "ad_124"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_686",
+     "event": "retained_eligible_coastal_collection_order",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "outcome-report_1428"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_686",
+     "metric": "coastal_collection_return_rate",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "secondary-report_783"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_234",
+     "ad_id": "ad_124",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_684",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "ab-test_399"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_685",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": [
+     "ab-test_399"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_686",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_684",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_685",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_686",
+     "as_of": "2026-06-20"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_399",
+   "scope_233",
+   "scope_234",
+   "delivery_684",
+   "delivery_685",
+   "ad_123",
+   "outcome-report_1424",
+   "secondary-report_780",
+   "ad_182",
+   "outcome-report_1426",
+   "secondary-report_781",
+   "delivery_686",
+   "ad_124",
+   "outcome-report_1428",
+   "secondary-report_783",
+   "ab-test_399"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"spend_usd\":373.4,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":2356.6,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":6.61,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_233\"},\"spend_usd\":373.4,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":4246.6,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_399\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\",\"copy\",\"CTA\",\"spend\"],\"finding\":\"At $373.40 per arm, Control had 65 qualifying outcomes at $5.74 each and 6.61% returns, so it passed the 8% limit. Treatment had 110 qualifying outcomes at $3.39 each, and its returns are still pending.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_399\",\"detail\":\"Maximize net value from retained eligible coastal collection order. The budget is $155 and the evidence cutoff is Jun 20.\"},{\"source_id\":\"scope_233\",\"detail\":\"Eligible placement in New York. Spend cap $155.\"},{\"source_id\":\"outcome-report_1424\",\"detail\":\"New York qualifying outcome report for ad_123\"},{\"source_id\":\"secondary-report_780\",\"detail\":\"Coastal collection return rate was 16 of 242 over 7 days.\"},{\"source_id\":\"outcome-report_1426\",\"detail\":\"New York qualifying outcome report for ad_182\"},{\"source_id\":\"secondary-report_781\",\"detail\":\"Coastal collection return rate is pending. Expected Jun 24.\"},{\"source_id\":\"delivery_684\",\"detail\":\"ad_123 ran in New York on Jun 5 and spent $373.40.\"},{\"source_id\":\"ad_123\",\"detail\":\"Bose ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_399\",\"detail\":\"This is the Bose control in New York.\"}]",
+  "rationale": "Use ad_123 in New York. The coastal collection return rate for the ad_182 in New York report has not settled by the cutoff. It is expected on 2026-06-24. The budget is fully placed."
+ }
+}

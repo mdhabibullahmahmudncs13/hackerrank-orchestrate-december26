@@ -1,0 +1,199 @@
+{
+ "case_id": "case_523",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_523",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_523"
+    },
+    "source_ids": [
+     "case_523"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_523"
+    },
+    "source_ids": [
+     "case_523"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_523",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1439",
+     "scope_1440"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1439",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": [
+     "delivery_2447"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_85"
+    },
+    "source_ids": [
+     "ad_85"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2447",
+     "event": "first_paid_delivered_eligible_app_order",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": [
+     "outcome-report_5130"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2447",
+     "metric": "first_order_delivery_failure_rate",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": [
+     "secondary-report_2458"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1439",
+     "ad_id": "ad_85",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": [
+     "ad-limit_602"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1440",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": [
+     "delivery_2448"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_86"
+    },
+    "source_ids": [
+     "ad_86"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2448",
+     "event": "first_paid_delivered_eligible_app_order",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": [
+     "outcome-report_5132"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2448",
+     "metric": "first_order_delivery_failure_rate",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": [
+     "secondary-report_2459"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1440",
+     "ad_id": "ad_86",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": [
+     "ad-limit_603"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2447",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2448",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2447",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2448",
+     "as_of": "2026-11-17"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_523",
+   "scope_1439",
+   "scope_1440",
+   "delivery_2447",
+   "ad_85",
+   "outcome-report_5130",
+   "secondary-report_2458",
+   "ad-limit_602",
+   "delivery_2448",
+   "ad_86",
+   "outcome-report_5132",
+   "secondary-report_2459",
+   "ad-limit_603"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1439\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1440\"},\"allocation_usd\":50}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1439\"},\"spend_usd\":591.4,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":2.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.97,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1440\"},\"spend_usd\":591.4,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":2.82,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.79,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy\",\"ad_85 with the copy\"],\"varied\":[\"primary copy\"],\"held_fixed\":[\"Hyderabad\",\"Pune\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and failures stay at or below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_523\",\"detail\":\"Lower cost per first paid delivered eligible app order. The budget is $120 and the evidence cutoff is Nov 17.\"},{\"source_id\":\"scope_1439\",\"detail\":\"Eligible placement in Hyderabad. Spend cap $120.\"},{\"source_id\":\"ad-limit_602\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5130\",\"detail\":\"Hyderabad qualifying outcome report for ad_85\"},{\"source_id\":\"secondary-report_2458\",\"detail\":\"First order delivery failure rate was 140 of 1757 over 3 days.\"},{\"source_id\":\"scope_1440\",\"detail\":\"Eligible placement in Pune. Spend cap $120.\"},{\"source_id\":\"ad-limit_603\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5132\",\"detail\":\"Pune qualifying outcome report for ad_86\"},{\"source_id\":\"secondary-report_2459\",\"detail\":\"First order delivery failure rate was 60 of 770 over 3 days.\"},{\"source_id\":\"delivery_2447\",\"detail\":\"ad_85 ran in Hyderabad on Mar 26 and spent $591.40.\"},{\"source_id\":\"delivery_2448\",\"detail\":\"ad_86 ran in Pune on Mar 26 and spent $591.40.\"},{\"source_id\":\"ad_85\",\"detail\":\"Flipkart ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_86\",\"detail\":\"Flipkart ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_85 in Hyderabad at $2.19 per qualifying outcome and ad_86 in Pune at $2.82 per qualifying outcome. The budget is fully placed."
+ }
+}

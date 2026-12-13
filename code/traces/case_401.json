@@ -1,0 +1,199 @@
+{
+ "case_id": "case_401",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_401",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_401"
+    },
+    "source_ids": [
+     "case_401"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_401"
+    },
+    "source_ids": [
+     "case_401"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_401",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1423",
+     "scope_1424"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1423",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": [
+     "delivery_2428"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_46"
+    },
+    "source_ids": [
+     "ad_46"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2428",
+     "event": "unique_confirmed_ai_factory_guide_download",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": [
+     "outcome-report_5092"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2428",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": [
+     "secondary-report_2439"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1423",
+     "ad_id": "ad_46",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": [
+     "ad-limit_570"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1424",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": [
+     "delivery_2429"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_47"
+    },
+    "source_ids": [
+     "ad_47"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2429",
+     "event": "unique_confirmed_ai_factory_guide_download",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": [
+     "outcome-report_5094"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2429",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": [
+     "secondary-report_2440"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1424",
+     "ad_id": "ad_47",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": [
+     "ad-limit_571"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2428",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2429",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2428",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2429",
+     "as_of": "2026-08-19"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_401",
+   "scope_1423",
+   "scope_1424",
+   "delivery_2428",
+   "ad_46",
+   "outcome-report_5092",
+   "secondary-report_2439",
+   "ad-limit_570",
+   "delivery_2429",
+   "ad_47",
+   "outcome-report_5094",
+   "secondary-report_2440",
+   "ad-limit_571"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1423\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1424\"},\"allocation_usd\":50}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1423\"},\"spend_usd\":434.04,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.52,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":3.03,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1424\"},\"spend_usd\":434.04,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.03,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"delivery copy\",\"proposed_change\":\"Test a first-order delivery line that the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy\",\"ad_46 with the copy\"],\"varied\":[\"primary copy\"],\"held_fixed\":[\"Northeast\",\"West Coast\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and failures stay at or below 8% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_401\",\"detail\":\"Lower cost per unique confirmed ai factory guide download. The budget is $120 and the evidence cutoff is Aug 19.\"},{\"source_id\":\"scope_1423\",\"detail\":\"Eligible placement in Northeast. Spend cap $120.\"},{\"source_id\":\"ad-limit_570\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5092\",\"detail\":\"Northeast qualifying outcome report for ad_46\"},{\"source_id\":\"secondary-report_2439\",\"detail\":\"Failed guide delivery rate was 4 of 132 over 3 days.\"},{\"source_id\":\"scope_1424\",\"detail\":\"Eligible placement in West Coast. Spend cap $85.\"},{\"source_id\":\"ad-limit_571\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5094\",\"detail\":\"West Coast qualifying outcome report for ad_47\"},{\"source_id\":\"secondary-report_2440\",\"detail\":\"Failed guide delivery rate was 20 of 380 over 3 days.\"},{\"source_id\":\"delivery_2428\",\"detail\":\"ad_46 ran in Northeast on May 16 and spent $434.04.\"},{\"source_id\":\"delivery_2429\",\"detail\":\"ad_47 ran in West Coast on May 16 and spent $434.04.\"},{\"source_id\":\"ad_46\",\"detail\":\"NVIDIA ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_47\",\"detail\":\"NVIDIA ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_46 in Northeast at $4.52 per qualifying outcome and ad_47 in West Coast at $6.03 per qualifying outcome. The budget is fully placed."
+ }
+}

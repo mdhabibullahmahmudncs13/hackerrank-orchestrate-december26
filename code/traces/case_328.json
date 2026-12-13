@@ -1,0 +1,261 @@
+{
+ "case_id": "case_328",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_328",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_328"
+    },
+    "source_ids": [
+     "case_328"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_328"
+    },
+    "source_ids": [
+     "case_328"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_328",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1409",
+     "scope_1410"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1409",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "delivery_2413",
+     "delivery_2415"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_117"
+    },
+    "source_ids": [
+     "ad_117"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2413",
+     "event": "retained_eligible_soundgear_clips_order",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "outcome-report_5062"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2413",
+     "metric": "eligible_soundgear_clips_return_rate",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "secondary-report_2424"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1409",
+     "ad_id": "ad_117",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "ad-limit_542"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_121"
+    },
+    "source_ids": [
+     "ad_121"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2415",
+     "event": "retained_eligible_soundgear_clips_order",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "outcome-report_5066"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2415",
+     "metric": "eligible_soundgear_clips_return_rate",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "secondary-report_2426"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1409",
+     "ad_id": "ad_121",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1410",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "delivery_2414"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_118"
+    },
+    "source_ids": [
+     "ad_118"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2414",
+     "event": "retained_eligible_soundgear_clips_order",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "outcome-report_5064"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2414",
+     "metric": "eligible_soundgear_clips_return_rate",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "secondary-report_2425"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1410",
+     "ad_id": "ad_118",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": [
+     "ad-limit_543"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2413",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2415",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2414",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2413",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2415",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2414",
+     "as_of": "2026-07-14"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_328",
+   "scope_1409",
+   "scope_1410",
+   "delivery_2413",
+   "delivery_2415",
+   "ad_117",
+   "outcome-report_5062",
+   "secondary-report_2424",
+   "ad-limit_542",
+   "ad_121",
+   "outcome-report_5066",
+   "secondary-report_2426",
+   "delivery_2414",
+   "ad_118",
+   "outcome-report_5064",
+   "secondary-report_2425",
+   "ad-limit_543"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1409\"},\"allocation_usd\":90},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1410\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1409\"},\"spend_usd\":751.77,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.8,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":6.45,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_121\",\"scope\":{\"scope_id\":\"scope_1409\"},\"spend_usd\":751.77,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":2.78,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":14.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1410\"},\"spend_usd\":751.77,\"qualifying_outcomes\":135,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.57,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_117\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy\",\"ad_117 with the copy\"],\"varied\":[\"primary copy\"],\"held_fixed\":[\"California\",\"Florida\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per case and returns stay at or below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_328\",\"detail\":\"Lower cost per retained eligible soundgear clips order. The budget is $150 and the evidence cutoff is Jul 14.\"},{\"source_id\":\"scope_1409\",\"detail\":\"Eligible placement in California. Spend cap an unset amount.\"},{\"source_id\":\"ad-limit_542\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5062\",\"detail\":\"California qualifying outcome report for ad_117\"},{\"source_id\":\"secondary-report_2424\",\"detail\":\"Eligible soundgear clips return rate was 18 of 279 over 7 days.\"},{\"source_id\":\"outcome-report_5066\",\"detail\":\"California qualifying outcome report for ad_121\"},{\"source_id\":\"secondary-report_2426\",\"detail\":\"Eligible soundgear clips return rate was 91 of 609 over 7 days.\"},{\"source_id\":\"scope_1410\",\"detail\":\"Eligible placement in Florida. Spend cap $130.\"},{\"source_id\":\"ad-limit_543\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5064\",\"detail\":\"Florida qualifying outcome report for ad_118\"},{\"source_id\":\"secondary-report_2425\",\"detail\":\"Eligible soundgear clips return rate was 27 of 405 over 7 days.\"},{\"source_id\":\"delivery_2413\",\"detail\":\"ad_117 ran in California on Jul 3 and spent $751.77.\"},{\"source_id\":\"delivery_2414\",\"detail\":\"ad_118 ran in Florida on Jul 3 and spent $751.77.\"},{\"source_id\":\"ad_117\",\"detail\":\"JBL ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_118\",\"detail\":\"JBL ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_117 in California at $3.80 per qualifying outcome and ad_118 in Florida at $5.57 per qualifying outcome. The budget is fully placed."
+ }
+}

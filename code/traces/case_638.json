@@ -1,0 +1,306 @@
+{
+ "case_id": "case_638",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_638",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_638"
+    },
+    "source_ids": [
+     "case_638"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_638"
+    },
+    "source_ids": [
+     "case_638"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_638",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1453",
+     "scope_1454"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1453",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "delivery_2468",
+     "delivery_2469",
+     "delivery_2470"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_71"
+    },
+    "source_ids": [
+     "ad_71"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2468",
+     "event": "verified_eligible_in_store_purchase",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "outcome-report_5172"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2468",
+     "metric": "invalid_campaign_code_rate",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "secondary-report_2479"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1453",
+     "ad_id": "ad_71",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_188"
+    },
+    "source_ids": [
+     "ad_188"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2469",
+     "event": "verified_eligible_in_store_purchase",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "outcome-report_5174"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2470",
+     "event": "verified_eligible_in_store_purchase",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "outcome-report_5176"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2469",
+     "metric": "invalid_campaign_code_rate",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "secondary-report_2480"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2470",
+     "metric": "invalid_campaign_code_rate",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "secondary-report_2481"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1453",
+     "ad_id": "ad_188",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1454",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "delivery_2471"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_72"
+    },
+    "source_ids": [
+     "ad_72"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2471",
+     "event": "verified_eligible_in_store_purchase",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "outcome-report_5178"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2471",
+     "metric": "invalid_campaign_code_rate",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "secondary-report_2482"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1454",
+     "ad_id": "ad_72",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2468",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "ab-test_638"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2469",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "ab-test_638"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2470",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": [
+     "ab-test_638"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2471",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2468",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2469",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2470",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2471",
+     "as_of": "2026-05-22"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_638",
+   "scope_1453",
+   "scope_1454",
+   "delivery_2468",
+   "delivery_2469",
+   "delivery_2470",
+   "ad_71",
+   "outcome-report_5172",
+   "secondary-report_2479",
+   "ad_188",
+   "outcome-report_5174",
+   "outcome-report_5176",
+   "secondary-report_2480",
+   "secondary-report_2481",
+   "delivery_2471",
+   "ad_72",
+   "outcome-report_5178",
+   "secondary-report_2482",
+   "ab-test_638"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_188\",\"scope\":{\"scope_id\":\"scope_1453\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1453\"},\"spend_usd\":115.62,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.23,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":9.17,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_188\",\"scope\":{\"scope_id\":\"scope_1453\"},\"spend_usd\":115.62,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.28,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_638\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy\",\"language\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\",\"destination\",\"CTA\",\"spend\"],\"finding\":\"At $115.62 per arm, English had 16 qualifying outcomes at $7.23 each and 9.17% invalid, so it passed the 10% limit. Marathi had 27 qualifying outcomes at $4.28 each and 8.41% invalid, so it passed the 10% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_638\",\"detail\":\"Lower cost per verified eligible in store purchase. The budget is $150 and the evidence cutoff is May 22.\"},{\"source_id\":\"scope_1453\",\"detail\":\"Eligible placement in Nashik. Spend cap $150.\"},{\"source_id\":\"outcome-report_5172\",\"detail\":\"Nashik qualifying outcome report for ad_71\"},{\"source_id\":\"secondary-report_2479\",\"detail\":\"Invalid campaign code rate was 10 of 109 over 3 days.\"},{\"source_id\":\"outcome-report_5174\",\"detail\":\"Nashik qualifying outcome report for ad_188\"},{\"source_id\":\"secondary-report_2480\",\"detail\":\"Invalid campaign code rate was 5 of 60 over 3 days.\"},{\"source_id\":\"outcome-report_5176\",\"detail\":\"Nashik qualifying outcome report for ad_188\"},{\"source_id\":\"secondary-report_2481\",\"detail\":\"Invalid campaign code rate was 4 of 47 over 3 days.\"},{\"source_id\":\"delivery_2469\",\"detail\":\"ad_188 ran in Nashik on May 11 and spent $69.37.\"},{\"source_id\":\"delivery_2470\",\"detail\":\"ad_188 ran in Nashik on May 11 and spent $46.25.\"},{\"source_id\":\"ad_188\",\"detail\":\"Amul ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_638\",\"detail\":\"This is the Amul treatment in Nashik.\"}]",
+  "rationale": "Use ad_188 in Nashik at $4.28 per qualifying outcome. The budget is fully placed."
+ }
+}

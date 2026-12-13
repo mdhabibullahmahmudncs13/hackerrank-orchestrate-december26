@@ -1,0 +1,263 @@
+{
+ "case_id": "case_293",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_293",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_293"
+    },
+    "source_ids": [
+     "case_293"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_293"
+    },
+    "source_ids": [
+     "case_293"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_293",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_291",
+     "scope_292"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_291",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "delivery_756",
+     "delivery_758"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_13"
+    },
+    "source_ids": [
+     "ad_13"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_756",
+     "event": "first_fulfilled_attributed_app_order",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "outcome-report_1511"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_756",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "secondary-report_825"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_291",
+     "ad_id": "ad_13",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "ad-limit_16"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_12"
+    },
+    "source_ids": [
+     "ad_12"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_758",
+     "event": "first_fulfilled_attributed_app_order",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "outcome-report_1515"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_758",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "secondary-report_827"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_291",
+     "ad_id": "ad_12",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_292",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "delivery_757"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_12"
+    },
+    "source_ids": [
+     "ad_12"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_757",
+     "event": "first_fulfilled_attributed_app_order",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "outcome-report_1513"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_757",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "secondary-report_826"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_292",
+     "ad_id": "ad_12",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_756",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_758",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_757",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_756",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": [
+     "video-segment_445",
+     "video-segment_446"
+    ]
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_758",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_757",
+     "as_of": "2026-06-02"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_293",
+   "scope_291",
+   "scope_292",
+   "delivery_756",
+   "delivery_758",
+   "ad_13",
+   "outcome-report_1511",
+   "secondary-report_825",
+   "ad-limit_16",
+   "ad_12",
+   "outcome-report_1515",
+   "secondary-report_827",
+   "delivery_757",
+   "outcome-report_1513",
+   "secondary-report_826",
+   "video-segment_445",
+   "video-segment_446"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"allocation_usd\":58}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":23,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":30,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":12.07,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"spend_usd\":105.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":18,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_293\",\"detail\":\"Maximize confirmed results for first fulfilled attributed app order. The budget is $120 and the evidence cutoff is Jun 2.\"},{\"source_id\":\"scope_291\",\"detail\":\"Eligible placement in Seattle. Spend cap $80.\"},{\"source_id\":\"ad-limit_16\",\"detail\":\"Signed placement clearance for the current rollout.\"},{\"source_id\":\"outcome-report_1511\",\"detail\":\"Seattle qualifying outcome report for ad_13\"},{\"source_id\":\"secondary-report_825\",\"detail\":\"Seven day uninstall rate was 4 of 50 over 7 days.\"},{\"source_id\":\"outcome-report_1515\",\"detail\":\"Seattle qualifying outcome report for ad_12\"},{\"source_id\":\"secondary-report_827\",\"detail\":\"Seven day uninstall rate was 7 of 58 over 7 days.\"},{\"source_id\":\"scope_292\",\"detail\":\"Eligible placement in Boston. Spend cap $64.\"},{\"source_id\":\"outcome-report_1513\",\"detail\":\"Boston qualifying outcome report for ad_12\"},{\"source_id\":\"secondary-report_826\",\"detail\":\"Seven day uninstall rate was 4 of 48 over 7 days.\"},{\"source_id\":\"delivery_756\",\"detail\":\"ad_13 ran in Seattle on May 22 and spent $105.\"},{\"source_id\":\"delivery_757\",\"detail\":\"ad_12 ran in Boston on May 22 and spent $105.\"},{\"source_id\":\"delivery_758\",\"detail\":\"ad_12 ran in Seattle on May 22. $105 spent, 6,615 impressions, 260 clicks.\"},{\"source_id\":\"ad_13\",\"detail\":\"Starbucks ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_12\",\"detail\":\"Starbucks ad copy, CTA, and linked creative.\"},{\"source_id\":\"video-segment_446\",\"detail\":\"The 00:03\\u201300:04 moment drew 20 CTA clicks from 377 playbacks.\"}]",
+  "rationale": "Use ad_13 in Seattle with 23 confirmed qualifying outcomes and ad_12 in Boston with 18 confirmed qualifying outcomes. ad_12 in Seattle has 7 of 58 and misses the 10% limit. The budget is fully placed."
+ }
+}

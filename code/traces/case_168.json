@@ -1,0 +1,258 @@
+{
+ "case_id": "case_168",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_168",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_168"
+    },
+    "source_ids": [
+     "case_168"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_168"
+    },
+    "source_ids": [
+     "case_168"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_168",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_404",
+     "scope_405"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_404",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "delivery_929",
+     "delivery_930"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_28"
+    },
+    "source_ids": [
+     "ad_28"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_929",
+     "event": "four_distinct_lines_active_and_ports_complete",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "outcome-report_1895"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_929",
+     "metric": "number_transfer_failure_rate",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "secondary-report_998"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_404",
+     "ad_id": "ad_28",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_29"
+    },
+    "source_ids": [
+     "ad_29"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_930",
+     "event": "four_distinct_lines_active_and_ports_complete",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "outcome-report_1893"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_930",
+     "metric": "number_transfer_failure_rate",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "secondary-report_999"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_404",
+     "ad_id": "ad_29",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "ad-limit_87"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_405",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "delivery_931"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_28"
+    },
+    "source_ids": [
+     "ad_28"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_931",
+     "event": "four_distinct_lines_active_and_ports_complete",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "outcome-report_1897"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_931",
+     "metric": "number_transfer_failure_rate",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [
+     "secondary-report_1000"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_405",
+     "ad_id": "ad_28",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_929",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_930",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_931",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_929",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_930",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_931",
+     "as_of": "2026-03-11"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_168",
+   "scope_404",
+   "scope_405",
+   "delivery_929",
+   "delivery_930",
+   "ad_28",
+   "outcome-report_1895",
+   "secondary-report_998",
+   "ad_29",
+   "outcome-report_1893",
+   "secondary-report_999",
+   "ad-limit_87",
+   "delivery_931",
+   "outcome-report_1897",
+   "secondary-report_1000"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_404\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_404\"},\"allocation_usd\":73}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_404\"},\"spend_usd\":470.7,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.87,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_404\"},\"spend_usd\":558.95,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.32,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_28\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy\",\"ad_28 with the copy\"],\"varied\":[\"primary copy\"],\"held_fixed\":[\"Dallas\\u2013Fort Worth\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and failures stay at or below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_168\",\"detail\":\"Lower cost per four distinct lines active and ports complete. The budget is $145 and the evidence cutoff is Mar 11.\"},{\"source_id\":\"scope_404\",\"detail\":\"Eligible placement in Dallas\\u2013Fort Worth. Spend cap an unset amount.\"},{\"source_id\":\"outcome-report_1895\",\"detail\":\"Dallas\\u2013Fort Worth qualifying outcome report for ad_28\"},{\"source_id\":\"secondary-report_998\",\"detail\":\"Number transfer failure rate was 20 of 254 over 3 days.\"},{\"source_id\":\"ad-limit_87\",\"detail\":\"Current approved ceiling for this delivery line.\"},{\"source_id\":\"outcome-report_1893\",\"detail\":\"Dallas\\u2013Fort Worth qualifying outcome report for ad_29\"},{\"source_id\":\"secondary-report_999\",\"detail\":\"Number transfer failure rate was 24 of 318 over 3 days.\"},{\"source_id\":\"delivery_930\",\"detail\":\"ad_29 ran in Dallas\\u2013Fort Worth on Feb 25 and spent $558.95.\"},{\"source_id\":\"delivery_929\",\"detail\":\"ad_28 ran in Dallas\\u2013Fort Worth on Feb 25 and spent $470.70.\"},{\"source_id\":\"ad_28\",\"detail\":\"AT&T ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_29\",\"detail\":\"AT&T ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_29 in Dallas\u2013Fort Worth at $9.32 per qualifying outcome and ad_28 in Dallas\u2013Fort Worth at an unset amount per qualifying outcome. The budget is fully placed."
+ }
+}

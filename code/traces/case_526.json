@@ -1,0 +1,260 @@
+{
+ "case_id": "case_526",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_526",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_526"
+    },
+    "source_ids": [
+     "case_526"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_526"
+    },
+    "source_ids": [
+     "case_526"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_526",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_990",
+     "scope_991"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_990",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "delivery_1821",
+     "delivery_1822"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_98"
+    },
+    "source_ids": [
+     "ad_98"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1821",
+     "event": "fulfilled_first_app_order_from_new_install",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "outcome-report_3826"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1821",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "secondary-report_1890"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_990",
+     "ad_id": "ad_98",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "ad-limit_406"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_97"
+    },
+    "source_ids": [
+     "ad_97"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1822",
+     "event": "fulfilled_first_app_order_from_new_install",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "outcome-report_3828"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1822",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "secondary-report_1891"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_990",
+     "ad_id": "ad_97",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "ad-limit_407"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_991",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "delivery_1823"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_98"
+    },
+    "source_ids": [
+     "ad_98"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1823",
+     "event": "fulfilled_first_app_order_from_new_install",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "outcome-report_3830"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1823",
+     "metric": "seven_day_uninstall_rate",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [
+     "secondary-report_1892"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_991",
+     "ad_id": "ad_98",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1821",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1822",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1823",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1821",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1822",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1823",
+     "as_of": "2026-10-15"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_526",
+   "scope_990",
+   "scope_991",
+   "delivery_1821",
+   "delivery_1822",
+   "ad_98",
+   "outcome-report_3826",
+   "secondary-report_1890",
+   "ad-limit_406",
+   "ad_97",
+   "outcome-report_3828",
+   "secondary-report_1891",
+   "ad-limit_407",
+   "delivery_1823",
+   "outcome-report_3830",
+   "secondary-report_1892"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "30",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_990\"},\"spend_usd\":903.87,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.27,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.91,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"spend_usd\":903.87,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.87,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"spend_usd\":960.41,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":17.46,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_526\",\"detail\":\"Lower cost per fulfilled first app order from new install. The budget is $130 and the evidence cutoff is Oct 15.\"},{\"source_id\":\"scope_990\",\"detail\":\"Eligible placement in Colorado. Spend cap $65.\"},{\"source_id\":\"ad-limit_406\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3826\",\"detail\":\"Colorado qualifying outcome report for ad_98\"},{\"source_id\":\"secondary-report_1890\",\"detail\":\"Seven day uninstall rate was 66 of 834 over 7 days.\"},{\"source_id\":\"ad-limit_407\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3828\",\"detail\":\"Colorado qualifying outcome report for ad_97\"},{\"source_id\":\"secondary-report_1891\",\"detail\":\"Seven day uninstall rate was 33 of 561 over 7 days.\"},{\"source_id\":\"scope_991\",\"detail\":\"Eligible placement in Texas. Spend cap $35.\"},{\"source_id\":\"outcome-report_3830\",\"detail\":\"Texas qualifying outcome report for ad_98\"},{\"source_id\":\"secondary-report_1892\",\"detail\":\"Seven day uninstall rate was 22 of 352 over 7 days.\"},{\"source_id\":\"delivery_1822\",\"detail\":\"ad_97 ran in Colorado on Sep 17 and spent $903.87.\"},{\"source_id\":\"delivery_1823\",\"detail\":\"ad_98 ran in Texas on Sep 17 and spent $960.41.\"},{\"source_id\":\"ad_97\",\"detail\":\"PUMA ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_98\",\"detail\":\"PUMA ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_97 in Colorado at $5.87 per qualifying outcome and ad_98 in Texas at $17.46 per qualifying outcome. Ad_97 in Colorado reaches its ad limit; ad_98 in Texas reaches its scope cap. $30 is left unallocated; no remaining placement clears its limit."
+ }
+}

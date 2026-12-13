@@ -1,0 +1,266 @@
+{
+ "case_id": "case_241",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_241",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_241"
+    },
+    "source_ids": [
+     "case_241"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_241"
+    },
+    "source_ids": [
+     "case_241"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_241",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1186",
+     "scope_1187"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1186",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "delivery_2107",
+     "delivery_2108"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_211"
+    },
+    "source_ids": [
+     "ad_211"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2107",
+     "event": "unique_confirmed_intended_guide_download",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "outcome-report_5254"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2107",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "secondary-report_2155"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1186",
+     "ad_id": "ad_211",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "ad-limit_879"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_210"
+    },
+    "source_ids": [
+     "ad_210"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2108",
+     "event": "unique_confirmed_intended_guide_download",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "outcome-report_5255"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2108",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "secondary-report_2156"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1186",
+     "ad_id": "ad_210",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "ad-limit_880"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1187",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "delivery_2109"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_26"
+    },
+    "source_ids": [
+     "ad_26"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2109",
+     "event": "unique_confirmed_intended_guide_download",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "outcome-report_4431"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2109",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "secondary-report_2157"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1187",
+     "ad_id": "ad_26",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2107",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "ab-test_241"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2108",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "ab-test_241"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2109",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2107",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2108",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2109",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_241",
+   "scope_1186",
+   "scope_1187",
+   "delivery_2107",
+   "delivery_2108",
+   "ad_211",
+   "outcome-report_5254",
+   "secondary-report_2155",
+   "ad-limit_879",
+   "ad_210",
+   "outcome-report_5255",
+   "secondary-report_2156",
+   "ad-limit_880",
+   "delivery_2109",
+   "ad_26",
+   "outcome-report_4431",
+   "secondary-report_2157",
+   "ab-test_241"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.21,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_210\",\"element\":\"delivery copy\",\"proposed_change\":\"Test a first-order delivery line that the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_241\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"media\"],\"held_fixed\":[\"audience\",\"placement\",\"cohort\",\"destination\"],\"finding\":\"At $558.46 per arm, arm_01 had 68 qualifying outcomes at $8.21 each and 5.56% failures, so it passed the 8% limit. arm_02 had 92 qualifying outcomes at $6.07 each and 5.88% failures, so it passed the 8% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current audience-message\",\"ad_210 with the audience-message\"],\"varied\":[\"audience copy\"],\"held_fixed\":[\"United States\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and failures stay at or below 8% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_241\",\"detail\":\"Lower cost per unique confirmed intended guide download. The budget is $140 and the evidence cutoff is Feb 20.\"},{\"source_id\":\"scope_1186\",\"detail\":\"Eligible placement in the United States. Spend cap $140.\"},{\"source_id\":\"ad-limit_879\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no \\u201cfor Financial Services\\u201d label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5254\",\"detail\":\"United States qualifying outcome report for ad_211\"},{\"source_id\":\"secondary-report_2155\",\"detail\":\"Failed guide delivery rate was 20 of 360 over 3 days.\"},{\"source_id\":\"ad-limit_880\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no \\u201cfor Financial Services\\u201d label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5255\",\"detail\":\"United States qualifying outcome report for ad_210\"},{\"source_id\":\"secondary-report_2156\",\"detail\":\"Failed guide delivery rate was 17 of 289 over 3 days.\"},{\"source_id\":\"delivery_2108\",\"detail\":\"ad_210 ran in the United States on Nov 21 and spent $558.46.\"},{\"source_id\":\"ad_210\",\"detail\":\"Postman ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_241\",\"detail\":\"The planned comparison changed the presentation.\"}]",
+  "rationale": "Use ad_210 in the United States at $6.07 per qualifying outcome. The budget is fully placed."
+ }
+}

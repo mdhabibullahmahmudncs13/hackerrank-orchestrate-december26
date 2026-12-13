@@ -1,0 +1,260 @@
+{
+ "case_id": "case_444",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_444",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_444"
+    },
+    "source_ids": [
+     "case_444"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_444"
+    },
+    "source_ids": [
+     "case_444"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_444",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_925",
+     "scope_926"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_925",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "delivery_1727",
+     "delivery_1728"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_86"
+    },
+    "source_ids": [
+     "ad_86"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1727",
+     "event": "first_paid_delivered_eligible_app_order",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "outcome-report_3630"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1727",
+     "metric": "first_order_delivery_failure_rate",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "secondary-report_1796"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_925",
+     "ad_id": "ad_86",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "ad-limit_350"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_85"
+    },
+    "source_ids": [
+     "ad_85"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1728",
+     "event": "first_paid_delivered_eligible_app_order",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "outcome-report_3632"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1728",
+     "metric": "first_order_delivery_failure_rate",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "secondary-report_1797"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_925",
+     "ad_id": "ad_85",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "ad-limit_351"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_926",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "delivery_1729"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_86"
+    },
+    "source_ids": [
+     "ad_86"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1729",
+     "event": "first_paid_delivered_eligible_app_order",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "outcome-report_3634"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1729",
+     "metric": "first_order_delivery_failure_rate",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [
+     "secondary-report_1798"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_926",
+     "ad_id": "ad_86",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1727",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1728",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1729",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1727",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1728",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1729",
+     "as_of": "2026-11-18"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_444",
+   "scope_925",
+   "scope_926",
+   "delivery_1727",
+   "delivery_1728",
+   "ad_86",
+   "outcome-report_3630",
+   "secondary-report_1796",
+   "ad-limit_350",
+   "ad_85",
+   "outcome-report_3632",
+   "secondary-report_1797",
+   "ad-limit_351",
+   "delivery_1729",
+   "outcome-report_3634",
+   "secondary-report_1798"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_925\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_926\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "25",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_925\"},\"spend_usd\":562.73,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.36,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_925\"},\"spend_usd\":562.73,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.83,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.65,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_926\"},\"spend_usd\":597.94,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.12,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_444\",\"detail\":\"Lower cost per first paid delivered eligible app order. The budget is $120 and the evidence cutoff is Nov 18.\"},{\"source_id\":\"scope_925\",\"detail\":\"Eligible placement in Hyderabad. Spend cap $60.\"},{\"source_id\":\"ad-limit_350\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3630\",\"detail\":\"Hyderabad qualifying outcome report for ad_86\"},{\"source_id\":\"secondary-report_1796\",\"detail\":\"First order delivery failure rate was 54 of 756 over 3 days.\"},{\"source_id\":\"ad-limit_351\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3632\",\"detail\":\"Hyderabad qualifying outcome report for ad_85\"},{\"source_id\":\"secondary-report_1797\",\"detail\":\"First order delivery failure rate was 91 of 1190 over 3 days.\"},{\"source_id\":\"scope_926\",\"detail\":\"Eligible placement in Pune. Spend cap $35.\"},{\"source_id\":\"outcome-report_3634\",\"detail\":\"Pune qualifying outcome report for ad_86\"},{\"source_id\":\"secondary-report_1798\",\"detail\":\"First order delivery failure rate was 42 of 567 over 3 days.\"},{\"source_id\":\"delivery_1728\",\"detail\":\"ad_85 ran in Hyderabad on Feb 6 and spent $562.73.\"},{\"source_id\":\"delivery_1729\",\"detail\":\"ad_86 ran in Pune on Feb 6 and spent $597.94.\"},{\"source_id\":\"ad_85\",\"detail\":\"Flipkart ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_86\",\"detail\":\"Flipkart ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_85 in Hyderabad at $3.83 per qualifying outcome and ad_86 in Pune at $7.12 per qualifying outcome. Ad_85 in Hyderabad reaches its ad limit; ad_86 in Pune reaches its scope cap. $25 is left unallocated; no remaining placement clears its limit."
+ }
+}

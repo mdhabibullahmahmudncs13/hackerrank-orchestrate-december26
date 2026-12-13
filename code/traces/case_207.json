@@ -1,0 +1,199 @@
+{
+ "case_id": "case_207",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_207",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_207"
+    },
+    "source_ids": [
+     "case_207"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_207"
+    },
+    "source_ids": [
+     "case_207"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_207",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1394",
+     "scope_1395"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1394",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": [
+     "delivery_2393"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_131"
+    },
+    "source_ids": [
+     "ad_131"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2393",
+     "event": "verified_first_sandbox_campaign_published",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": [
+     "outcome-report_5022"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2393",
+     "metric": "first_sandbox_publish_failure_rate",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": [
+     "secondary-report_2404"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1394",
+     "ad_id": "ad_131",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": [
+     "ad-limit_514"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1395",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": [
+     "delivery_2394"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_132"
+    },
+    "source_ids": [
+     "ad_132"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2394",
+     "event": "verified_first_sandbox_campaign_published",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": [
+     "outcome-report_5024"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2394",
+     "metric": "first_sandbox_publish_failure_rate",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": [
+     "secondary-report_2405"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1395",
+     "ad_id": "ad_132",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": [
+     "ad-limit_515"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2393",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2394",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2393",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2394",
+     "as_of": "2026-08-25"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_207",
+   "scope_1394",
+   "scope_1395",
+   "delivery_2393",
+   "ad_131",
+   "outcome-report_5022",
+   "secondary-report_2404",
+   "ad-limit_514",
+   "delivery_2394",
+   "ad_132",
+   "outcome-report_5024",
+   "secondary-report_2405",
+   "ad-limit_515"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1394\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1395\"},\"allocation_usd\":50}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1394\"},\"spend_usd\":733.8,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.82,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1395\"},\"spend_usd\":733.8,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":6.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_131\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy\",\"ad_131 with the copy\"],\"varied\":[\"primary copy\"],\"held_fixed\":[\"Texas\",\"New York\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and failures stay at or below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_207\",\"detail\":\"Lower cost per verified first sandbox campaign published. The budget is $120 and the evidence cutoff is Aug 25.\"},{\"source_id\":\"scope_1394\",\"detail\":\"Eligible placement in Texas. Spend cap $105.\"},{\"source_id\":\"ad-limit_514\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5022\",\"detail\":\"Texas qualifying outcome report for ad_131\"},{\"source_id\":\"secondary-report_2404\",\"detail\":\"First sandbox publish failure rate was 30 of 360 over 3 days.\"},{\"source_id\":\"scope_1395\",\"detail\":\"Eligible placement in New York. Spend cap $85.\"},{\"source_id\":\"ad-limit_515\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5024\",\"detail\":\"New York qualifying outcome report for ad_132\"},{\"source_id\":\"secondary-report_2405\",\"detail\":\"First sandbox publish failure rate was 30 of 432 over 3 days.\"},{\"source_id\":\"delivery_2393\",\"detail\":\"ad_131 ran in Texas on Jan 22 and spent $733.80.\"},{\"source_id\":\"delivery_2394\",\"detail\":\"ad_132 ran in New York on Jan 22 and spent $733.80.\"},{\"source_id\":\"ad_131\",\"detail\":\"LinkedIn ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_132\",\"detail\":\"LinkedIn ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_131 in Texas at $5.82 per qualifying outcome and ad_132 in New York at $8.15 per qualifying outcome. The budget is fully placed."
+ }
+}

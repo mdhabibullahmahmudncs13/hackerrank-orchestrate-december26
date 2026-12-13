@@ -1,0 +1,323 @@
+{
+ "case_id": "case_193",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_193",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_193"
+    },
+    "source_ids": [
+     "case_193"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_193"
+    },
+    "source_ids": [
+     "case_193"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_193",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1163",
+     "scope_1164",
+     "scope_1165"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1163",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "delivery_2078"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_102"
+    },
+    "source_ids": [
+     "ad_102"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2078",
+     "event": "fulfilled_paid_featured_tiramisu_drink_order",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2078",
+     "metric": "paid_pickup_cancellation_rate",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1163",
+     "ad_id": "ad_102",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1164",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "delivery_2075",
+     "delivery_2076"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_102"
+    },
+    "source_ids": [
+     "ad_102"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2075",
+     "event": "fulfilled_paid_featured_tiramisu_drink_order",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "outcome-report_4360"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2075",
+     "metric": "paid_pickup_cancellation_rate",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "secondary-report_2128"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1164",
+     "ad_id": "ad_102",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_101"
+    },
+    "source_ids": [
+     "ad_101"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2076",
+     "event": "fulfilled_paid_featured_tiramisu_drink_order",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "outcome-report_4362"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2076",
+     "metric": "paid_pickup_cancellation_rate",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "secondary-report_2129"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1164",
+     "ad_id": "ad_101",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1165",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "delivery_2077"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_101"
+    },
+    "source_ids": [
+     "ad_101"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2077",
+     "event": "fulfilled_paid_featured_tiramisu_drink_order",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "outcome-report_4364"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2077",
+     "metric": "paid_pickup_cancellation_rate",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [
+     "secondary-report_2130"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1165",
+     "ad_id": "ad_101",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2078",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2075",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2076",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2077",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2078",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2075",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2076",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2077",
+     "as_of": "2026-07-26"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_193",
+   "scope_1163",
+   "scope_1164",
+   "scope_1165",
+   "delivery_2078",
+   "ad_102",
+   "delivery_2075",
+   "delivery_2076",
+   "outcome-report_4360",
+   "secondary-report_2128",
+   "ad_101",
+   "outcome-report_4362",
+   "secondary-report_2129",
+   "delivery_2077",
+   "outcome-report_4364",
+   "secondary-report_2130"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"spend_usd\":596.32,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.92,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":4.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1164\"},\"spend_usd\":596.32,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.97,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_193\",\"detail\":\"Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135 and the evidence cutoff is Jul 26.\"},{\"source_id\":\"scope_1164\",\"detail\":\"Eligible placement in Los Angeles. Spend cap $135.\"},{\"source_id\":\"outcome-report_4360\",\"detail\":\"Los Angeles qualifying outcome report for ad_102\"},{\"source_id\":\"secondary-report_2128\",\"detail\":\"Paid pickup cancellation rate was 13 of 299 over 3 days.\"},{\"source_id\":\"outcome-report_4362\",\"detail\":\"Los Angeles qualifying outcome report for ad_101\"},{\"source_id\":\"secondary-report_2129\",\"detail\":\"Paid pickup cancellation rate was 24 of 432 over 3 days.\"},{\"source_id\":\"delivery_2075\",\"detail\":\"ad_102 ran in Los Angeles on Jul 15 and spent $596.32.\"},{\"source_id\":\"ad_102\",\"detail\":\"CHAGEE ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_102 in Los Angeles at $3.92 per qualifying outcome. The budget is fully placed."
+ }
+}

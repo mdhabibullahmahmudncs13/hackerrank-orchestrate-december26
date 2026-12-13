@@ -1,0 +1,256 @@
+{
+ "case_id": "case_135",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_135",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_135"
+    },
+    "source_ids": [
+     "case_135"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_135"
+    },
+    "source_ids": [
+     "case_135"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_135",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_384",
+     "scope_385"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_384",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [
+     "delivery_898",
+     "delivery_899"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_58"
+    },
+    "source_ids": [
+     "ad_58"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_898",
+     "event": "first_confirmed_two_channel_cross_post",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [
+     "outcome-report_1826"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_898",
+     "metric": "two_channel_publication_failure_rate",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [
+     "secondary-report_967"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_384",
+     "ad_id": "ad_58",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_61"
+    },
+    "source_ids": [
+     "ad_61"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_899",
+     "event": "first_confirmed_two_channel_cross_post",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [
+     "outcome-report_1825"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_899",
+     "metric": "two_channel_publication_failure_rate",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [
+     "secondary-report_968"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_384",
+     "ad_id": "ad_61",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_385",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [
+     "delivery_900"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_58"
+    },
+    "source_ids": [
+     "ad_58"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_900",
+     "event": "first_confirmed_two_channel_cross_post",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [
+     "outcome-report_1828"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_900",
+     "metric": "two_channel_publication_failure_rate",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [
+     "secondary-report_969"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_385",
+     "ad_id": "ad_58",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_898",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_899",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_900",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_898",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_899",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_900",
+     "as_of": "2026-04-09"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_135",
+   "scope_384",
+   "scope_385",
+   "delivery_898",
+   "delivery_899",
+   "ad_58",
+   "outcome-report_1826",
+   "secondary-report_967",
+   "ad_61",
+   "outcome-report_1825",
+   "secondary-report_968",
+   "delivery_900",
+   "outcome-report_1828",
+   "secondary-report_969"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_384\"},\"spend_usd\":388.88,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.48,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.38,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"spend_usd\":388.88,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.72,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.3,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_135\",\"detail\":\"Lower cost per first confirmed two channel cross post. The budget is $135 and the evidence cutoff is Apr 9.\"},{\"source_id\":\"scope_384\",\"detail\":\"Eligible placement in US Eastern. Spend cap $135.\"},{\"source_id\":\"outcome-report_1826\",\"detail\":\"US Eastern qualifying outcome report for ad_58\"},{\"source_id\":\"secondary-report_967\",\"detail\":\"Two channel publication failure rate was 36 of 384 over 3 days.\"},{\"source_id\":\"outcome-report_1825\",\"detail\":\"US Eastern qualifying outcome report for ad_61\"},{\"source_id\":\"secondary-report_968\",\"detail\":\"Two channel publication failure rate was 32 of 344 over 3 days.\"},{\"source_id\":\"delivery_899\",\"detail\":\"ad_61 ran in US Eastern on Feb 11 and spent $388.88.\"}]",
+  "rationale": "Use ad_61 in US Eastern at $5.72 per qualifying outcome. The budget is fully placed."
+ }
+}

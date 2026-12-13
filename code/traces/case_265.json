@@ -1,0 +1,260 @@
+{
+ "case_id": "case_265",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_265",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_265"
+    },
+    "source_ids": [
+     "case_265"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_265"
+    },
+    "source_ids": [
+     "case_265"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_265",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_808",
+     "scope_809"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_808",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "delivery_1557",
+     "delivery_1558"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_34"
+    },
+    "source_ids": [
+     "ad_34"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1557",
+     "event": "retained_eligible_stack_case_order",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "outcome-report_3276"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1557",
+     "metric": "eligible_case_return_rate",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "secondary-report_1626"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_808",
+     "ad_id": "ad_34",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "ad-limit_238"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_33"
+    },
+    "source_ids": [
+     "ad_33"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1558",
+     "event": "retained_eligible_stack_case_order",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "outcome-report_3278"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1558",
+     "metric": "eligible_case_return_rate",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "secondary-report_1627"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_808",
+     "ad_id": "ad_33",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "ad-limit_239"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_809",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "delivery_1559"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_34"
+    },
+    "source_ids": [
+     "ad_34"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1559",
+     "event": "retained_eligible_stack_case_order",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "outcome-report_3280"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1559",
+     "metric": "eligible_case_return_rate",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [
+     "secondary-report_1628"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_809",
+     "ad_id": "ad_34",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1557",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1558",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1559",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1557",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1558",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1559",
+     "as_of": "2026-05-14"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_265",
+   "scope_808",
+   "scope_809",
+   "delivery_1557",
+   "delivery_1558",
+   "ad_34",
+   "outcome-report_3276",
+   "secondary-report_1626",
+   "ad-limit_238",
+   "ad_33",
+   "outcome-report_3278",
+   "secondary-report_1627",
+   "ad-limit_239",
+   "delivery_1559",
+   "outcome-report_3280",
+   "secondary-report_1628"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_808\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_809\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "40",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_808\"},\"spend_usd\":554.58,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.4,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":8.51,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_808\"},\"spend_usd\":554.58,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.08,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_809\"},\"spend_usd\":589.23,\"qualifying_outcomes\":99,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.95,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.76,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_265\",\"detail\":\"Lower cost per retained eligible stack case order. The budget is $150 and the evidence cutoff is May 14.\"},{\"source_id\":\"scope_808\",\"detail\":\"Eligible placement in Mumbai. Spend cap $75.\"},{\"source_id\":\"ad-limit_238\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3276\",\"detail\":\"Mumbai qualifying outcome report for ad_34\"},{\"source_id\":\"secondary-report_1626\",\"detail\":\"Eligible case return rate was 36 of 423 over 7 days.\"},{\"source_id\":\"ad-limit_239\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3278\",\"detail\":\"Mumbai qualifying outcome report for ad_33\"},{\"source_id\":\"secondary-report_1627\",\"detail\":\"Eligible case return rate was 108 of 1431 over 7 days.\"},{\"source_id\":\"scope_809\",\"detail\":\"Eligible placement in Delhi NCR. Spend cap $35.\"},{\"source_id\":\"outcome-report_3280\",\"detail\":\"Delhi NCR qualifying outcome report for ad_34\"},{\"source_id\":\"secondary-report_1628\",\"detail\":\"Eligible case return rate was 162 of 2088 over 7 days.\"},{\"source_id\":\"delivery_1558\",\"detail\":\"ad_33 ran in Mumbai on Nov 20 and spent $554.58.\"},{\"source_id\":\"delivery_1559\",\"detail\":\"ad_34 ran in Delhi NCR on Nov 20 and spent $589.23.\"},{\"source_id\":\"ad_33\",\"detail\":\"DailyObjects ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_34\",\"detail\":\"DailyObjects ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_33 in Mumbai at $3.08 per qualifying outcome and ad_34 in Delhi NCR at $5.95 per qualifying outcome. Ad_33 in Mumbai reaches its ad limit; ad_34 in Delhi NCR reaches its scope cap. $40 is left unallocated; no remaining placement clears its limit."
+ }
+}

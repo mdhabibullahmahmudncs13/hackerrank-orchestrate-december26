@@ -1,0 +1,254 @@
+{
+ "case_id": "case_209",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_209",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_209"
+    },
+    "source_ids": [
+     "case_209"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_209"
+    },
+    "source_ids": [
+     "case_209"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_209",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_425",
+     "scope_426"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_425",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [
+     "delivery_961",
+     "delivery_962"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_54"
+    },
+    "source_ids": [
+     "ad_54"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_961",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [
+     "outcome-report_1966"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_961",
+     "metric": "target_company_share_of_booked_demos",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [
+     "secondary-report_2506"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_425",
+     "ad_id": "ad_54",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_55"
+    },
+    "source_ids": [
+     "ad_55"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_962",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [
+     "outcome-report_1968"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_962",
+     "metric": "target_company_share_of_booked_demos",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [
+     "secondary-report_2508"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_425",
+     "ad_id": "ad_55",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_426",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [
+     "delivery_963"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_54"
+    },
+    "source_ids": [
+     "ad_54"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_963",
+     "event": "attended_qualified_token_spend_demo",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [
+     "outcome-report_1971"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_963",
+     "metric": "target_company_share_of_booked_demos",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_426",
+     "ad_id": "ad_54",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_961",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_962",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_963",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_961",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_962",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_963",
+     "as_of": "2026-01-15"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_209",
+   "scope_425",
+   "scope_426",
+   "delivery_961",
+   "delivery_962",
+   "ad_54",
+   "outcome-report_1966",
+   "secondary-report_2506",
+   "ad_55",
+   "outcome-report_1968",
+   "secondary-report_2508",
+   "delivery_963",
+   "outcome-report_1971"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_425\"},\"spend_usd\":425.46,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":2.84,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":77.5,\"status\":\"confirmed\",\"limit\":80.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"spend_usd\":425.46,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.73,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":82.5,\"status\":\"confirmed\",\"limit\":80.0,\"operator\":\">=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_209\",\"detail\":\"Lower cost per attended qualified token spend demo. The budget is $130 and the evidence cutoff is Jan 15.\"},{\"source_id\":\"scope_425\",\"detail\":\"Eligible placement in Northeast. Spend cap $130.\"},{\"source_id\":\"outcome-report_1966\",\"detail\":\"Northeast qualifying outcome report for ad_54\"},{\"source_id\":\"secondary-report_2506\",\"detail\":\"Target company share of booked demos was 93 of 120 over 7 days.\"},{\"source_id\":\"outcome-report_1968\",\"detail\":\"Northeast qualifying outcome report for ad_55\"},{\"source_id\":\"secondary-report_2508\",\"detail\":\"Target company share of booked demos was 99 of 120 over 7 days.\"},{\"source_id\":\"delivery_962\",\"detail\":\"ad_55 ran in Northeast on Jan 3 and spent $425.46.\"},{\"source_id\":\"delivery_961\",\"detail\":\"ad_54 ran in Northeast on Jan 3. $425.46 spent, 28,448 impressions, 829 clicks.\"}]",
+  "rationale": "Use ad_55 in Northeast at $3.73 per qualifying outcome. ad_54 in Northeast has 93 of 120 and misses the 80% limit. The budget is fully placed."
+ }
+}

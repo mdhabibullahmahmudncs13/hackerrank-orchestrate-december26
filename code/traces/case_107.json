@@ -1,0 +1,306 @@
+{
+ "case_id": "case_107",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_107",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_107"
+    },
+    "source_ids": [
+     "case_107"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_107"
+    },
+    "source_ids": [
+     "case_107"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_107",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_160",
+     "scope_161"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_160",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "delivery_573",
+     "delivery_574",
+     "delivery_575"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_41"
+    },
+    "source_ids": [
+     "ad_41"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_573",
+     "event": "retained_eligible_fold8_switcher_order",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "outcome-report_1202"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_573",
+     "metric": "eligible_fold8_return_rate",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "secondary-report_664"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_160",
+     "ad_id": "ad_41",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_156"
+    },
+    "source_ids": [
+     "ad_156"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_574",
+     "event": "retained_eligible_fold8_switcher_order",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "outcome-report_1204"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_575",
+     "event": "retained_eligible_fold8_switcher_order",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "outcome-report_1206"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_574",
+     "metric": "eligible_fold8_return_rate",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "secondary-report_665"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_575",
+     "metric": "eligible_fold8_return_rate",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "secondary-report_666"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_160",
+     "ad_id": "ad_156",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_161",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "delivery_576"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_42"
+    },
+    "source_ids": [
+     "ad_42"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_576",
+     "event": "retained_eligible_fold8_switcher_order",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "outcome-report_1208"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_576",
+     "metric": "eligible_fold8_return_rate",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "secondary-report_667"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_161",
+     "ad_id": "ad_42",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_573",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "ab-test_107"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_574",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "ab-test_107"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_575",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": [
+     "ab-test_107"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_576",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_573",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_574",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_575",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_576",
+     "as_of": "2026-03-27"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_107",
+   "scope_160",
+   "scope_161",
+   "delivery_573",
+   "delivery_574",
+   "delivery_575",
+   "ad_41",
+   "outcome-report_1202",
+   "secondary-report_664",
+   "ad_156",
+   "outcome-report_1204",
+   "outcome-report_1206",
+   "secondary-report_665",
+   "secondary-report_666",
+   "delivery_576",
+   "ad_42",
+   "outcome-report_1208",
+   "secondary-report_667",
+   "ab-test_107"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.28,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.7,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.47,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_156\",\"element\":\"delivery copy\",\"proposed_change\":\"Test a first-order delivery line that the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_107\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"caption\"],\"held_fixed\":[\"offer\",\"CTA\",\"copy\",\"media\",\"placement\",\"roster\",\"audit window\"],\"finding\":\"At $582.48 per arm, arm_01 had 80 qualifying outcomes at $7.28 each and 8.7% returns, so it passed the 10% limit. arm_02 had 168 qualifying outcomes at $3.47 each and 8.55% returns, so it passed the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy\",\"ad_156 with the copy\"],\"varied\":[\"primary copy\"],\"held_fixed\":[\"California\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and returns stay at or below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_107\",\"detail\":\"Lower cost per retained eligible fold8 switcher order. The budget is $160 and the evidence cutoff is Mar 27.\"},{\"source_id\":\"scope_160\",\"detail\":\"Eligible placement in California. Spend cap $160.\"},{\"source_id\":\"outcome-report_1202\",\"detail\":\"California qualifying outcome report for ad_41\"},{\"source_id\":\"secondary-report_664\",\"detail\":\"Eligible fold8 return rate was 48 of 552 over 7 days.\"},{\"source_id\":\"outcome-report_1204\",\"detail\":\"California qualifying outcome report for ad_156\"},{\"source_id\":\"secondary-report_665\",\"detail\":\"Eligible fold8 return rate was 48 of 600 over 7 days.\"},{\"source_id\":\"outcome-report_1206\",\"detail\":\"California qualifying outcome report for ad_156\"},{\"source_id\":\"secondary-report_666\",\"detail\":\"Eligible fold8 return rate was 32 of 336 over 7 days.\"},{\"source_id\":\"delivery_574\",\"detail\":\"ad_156 ran in California on Mar 13 and spent $349.44.\"},{\"source_id\":\"delivery_575\",\"detail\":\"ad_156 ran in California on Mar 13 and spent $233.04.\"},{\"source_id\":\"ad_156\",\"detail\":\"Samsung ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_107\",\"detail\":\"The caption adds \\u201cSee what happens to your group chats when you switch to the Fold8.\\u201d before the original first sentence.\"}]",
+  "rationale": "Use ad_156 in California at $3.47 per qualifying outcome. The budget is fully placed."
+ }
+}

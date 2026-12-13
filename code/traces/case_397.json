@@ -1,0 +1,280 @@
+{
+ "case_id": "case_397",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_397",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_397"
+    },
+    "source_ids": [
+     "case_397"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_397"
+    },
+    "source_ids": [
+     "case_397"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_397",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1277",
+     "scope_1278"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1277",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "delivery_2232",
+     "delivery_2233"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_208"
+    },
+    "source_ids": [
+     "ad_208"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2232",
+     "event": "retained_order_with_featured_creme_bar",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "outcome-report_5252"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2232",
+     "metric": "featured_bar_substitution_rate",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "secondary-report_2260"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1277",
+     "ad_id": "ad_208",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "ad-limit_873"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_209"
+    },
+    "source_ids": [
+     "ad_209"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2233",
+     "event": "retained_order_with_featured_creme_bar",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "outcome-report_5253"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2233",
+     "metric": "featured_bar_substitution_rate",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "secondary-report_2261"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1277",
+     "ad_id": "ad_209",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "ad-limit_874"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1278",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "delivery_2234"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_130"
+    },
+    "source_ids": [
+     "ad_130"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2234",
+     "event": "retained_order_with_featured_creme_bar",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "outcome-report_4695"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2234",
+     "metric": "featured_bar_substitution_rate",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "secondary-report_2262"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1278",
+     "ad_id": "ad_130",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2232",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "ab-test_397"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2233",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "ab-test_397"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2234",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2232",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "video-segment_609",
+     "video-segment_610",
+     "video-segment_611"
+    ]
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2233",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": [
+     "video-segment_612",
+     "video-segment_613",
+     "video-segment_614"
+    ]
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2234",
+     "as_of": "2026-05-07"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_397",
+   "scope_1277",
+   "scope_1278",
+   "delivery_2232",
+   "delivery_2233",
+   "ad_208",
+   "outcome-report_5252",
+   "secondary-report_2260",
+   "ad-limit_873",
+   "ad_209",
+   "outcome-report_5253",
+   "secondary-report_2261",
+   "ad-limit_874",
+   "delivery_2234",
+   "ad_130",
+   "outcome-report_4695",
+   "secondary-report_2262",
+   "ab-test_397",
+   "video-segment_609",
+   "video-segment_610",
+   "video-segment_611",
+   "video-segment_612",
+   "video-segment_613",
+   "video-segment_614"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1277\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1277\"},\"spend_usd\":791.44,\"qualifying_outcomes\":101,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.84,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":6.52,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_209\",\"scope\":{\"scope_id\":\"scope_1277\"},\"spend_usd\":791.44,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.55,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_208\",\"element\":\"opening shot\",\"reference\":\"00:02.2\\u201300:03.1\",\"proposed_change\":\"Open on the moment that already earns the clicks.\",\"reason\":\"That moment drew 63 CTA clicks from 9343 playbacks at start, so there is a response to move up front.\",\"source_id\":\"video-segment_611\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_397\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"media\"],\"held_fixed\":[\"audience\",\"placement\",\"cohort\",\"offer\",\"destination\"],\"finding\":\"At $791.44 per arm, arm_01 had 101 qualifying outcomes at $7.84 each and 6.52% substitutions, so it passed the 10% limit. arm_02 had 75 qualifying outcomes at $10.55 each and 7.41% substitutions, so it passed the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current opening\",\"ad_208 with the opening\"],\"varied\":[\"opening line\"],\"held_fixed\":[\"Northeast\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and substitutions stay at or below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_397\",\"detail\":\"Lower cost per retained order with featured creme bar. The budget is $160 and the evidence cutoff is May 7.\"},{\"source_id\":\"scope_1277\",\"detail\":\"Eligible placement in Northeast. Spend cap $160.\"},{\"source_id\":\"ad-limit_873\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5252\",\"detail\":\"Northeast qualifying outcome report for ad_208\"},{\"source_id\":\"secondary-report_2260\",\"detail\":\"Featured bar substitution rate was 24 of 368 over 3 days.\"},{\"source_id\":\"ad-limit_874\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5253\",\"detail\":\"Northeast qualifying outcome report for ad_209\"},{\"source_id\":\"secondary-report_2261\",\"detail\":\"Featured bar substitution rate was 32 of 432 over 3 days.\"},{\"source_id\":\"delivery_2232\",\"detail\":\"ad_208 ran in Northeast on Apr 24 and spent $791.44.\"},{\"source_id\":\"ad_208\",\"detail\":\"Hershey\\u2019s ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_397\",\"detail\":\"The planned comparison changed the presentation.\"},{\"source_id\":\"video-segment_611\",\"detail\":\"The 00:02.2\\u201300:03.1 moment drew 63 CTA clicks from 9343 playbacks.\"}]",
+  "rationale": "Use ad_208 in Northeast at $7.84 per qualifying outcome. The budget is fully placed."
+ }
+}

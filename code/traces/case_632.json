@@ -1,0 +1,262 @@
+{
+ "case_id": "case_632",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_632",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_632"
+    },
+    "source_ids": [
+     "case_632"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_632"
+    },
+    "source_ids": [
+     "case_632"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_632",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_194",
+     "scope_195"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_194",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "delivery_625",
+     "delivery_626"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_75"
+    },
+    "source_ids": [
+     "ad_75"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_625",
+     "event": "attended_eligible_kangoo_e_tech_test_drive",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "outcome-report_1306"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_625",
+     "metric": "dealer_no_show_rate",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "secondary-report_718"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_194",
+     "ad_id": "ad_75",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_168"
+    },
+    "source_ids": [
+     "ad_168"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_626",
+     "event": "attended_eligible_kangoo_e_tech_test_drive",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "outcome-report_1308"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_626",
+     "metric": "dealer_no_show_rate",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "secondary-report_719"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_194",
+     "ad_id": "ad_168",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_195",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "delivery_627"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_76"
+    },
+    "source_ids": [
+     "ad_76"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_627",
+     "event": "attended_eligible_kangoo_e_tech_test_drive",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "outcome-report_1310"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_627",
+     "metric": "dealer_no_show_rate",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "secondary-report_720"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_195",
+     "ad_id": "ad_76",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_625",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "ab-test_632"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_626",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": [
+     "ab-test_632"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_627",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_625",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_626",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_627",
+     "as_of": "2026-04-25"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_632",
+   "scope_194",
+   "scope_195",
+   "delivery_625",
+   "delivery_626",
+   "ad_75",
+   "outcome-report_1306",
+   "secondary-report_718",
+   "ad_168",
+   "outcome-report_1308",
+   "secondary-report_719",
+   "delivery_627",
+   "ad_76",
+   "outcome-report_1310",
+   "secondary-report_720",
+   "ab-test_632"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.61,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.67,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.44,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":17.14,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_632\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\",\"copy\",\"CTA\",\"spend\"],\"finding\":\"At $461.32 per arm, Control had 48 qualifying outcomes at $9.61 each and 16.67% no-shows, so it passed the 18% limit. Treatment had 104 qualifying outcomes at $4.44 each and 17.14% no-shows, so it passed the 18% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_632\",\"detail\":\"Lower cost per attended eligible kangoo e tech test drive. The budget is $155 and the evidence cutoff is Apr 25.\"},{\"source_id\":\"scope_194\",\"detail\":\"Eligible placement in Greater London. Spend cap $155.\"},{\"source_id\":\"outcome-report_1306\",\"detail\":\"Greater London qualifying outcome report for ad_75\"},{\"source_id\":\"secondary-report_718\",\"detail\":\"Dealer no show rate was 63 of 378 over 3 days.\"},{\"source_id\":\"outcome-report_1308\",\"detail\":\"Greater London qualifying outcome report for ad_168\"},{\"source_id\":\"secondary-report_719\",\"detail\":\"Dealer no show rate was 72 of 420 over 3 days.\"},{\"source_id\":\"delivery_626\",\"detail\":\"ad_168 ran in Greater London on Aug 1 and spent $461.32.\"},{\"source_id\":\"ad_168\",\"detail\":\"Renault ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_632\",\"detail\":\"This is the Renault treatment in Greater London.\"}]",
+  "rationale": "Use ad_168 in Greater London at $4.44 per qualifying outcome. The budget is fully placed."
+ }
+}

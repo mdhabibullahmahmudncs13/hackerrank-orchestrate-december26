@@ -1,0 +1,199 @@
+{
+ "case_id": "case_312",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_312",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_312"
+    },
+    "source_ids": [
+     "case_312"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_312"
+    },
+    "source_ids": [
+     "case_312"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_312",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_838",
+     "scope_839"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_838",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "delivery_1602"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_67"
+    },
+    "source_ids": [
+     "ad_67"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1602",
+     "event": "fulfilled_featured_multipack_order",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "outcome-report_3369"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1602",
+     "metric": "stock_related_cancellation_rate",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "secondary-report_1671"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_838",
+     "ad_id": "ad_67",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "ad-limit_269"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_839",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "delivery_1603"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_68"
+    },
+    "source_ids": [
+     "ad_68"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1603",
+     "event": "fulfilled_featured_multipack_order",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "outcome-report_3371"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1603",
+     "metric": "stock_related_cancellation_rate",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "secondary-report_1672"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_839",
+     "ad_id": "ad_68",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": [
+     "ad-limit_271"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1602",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1603",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1602",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1603",
+     "as_of": "2026-12-17"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_312",
+   "scope_838",
+   "scope_839",
+   "delivery_1602",
+   "ad_67",
+   "outcome-report_3369",
+   "secondary-report_1671",
+   "ad-limit_269",
+   "delivery_1603",
+   "ad_68",
+   "outcome-report_3371",
+   "secondary-report_1672",
+   "ad-limit_271"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"spend_usd\":941.05,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.75,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_839\"},\"spend_usd\":941.05,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.13,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_312\",\"detail\":\"Lower cost per fulfilled featured multipack order. The budget is $145 and the evidence cutoff is Dec 17.\"},{\"source_id\":\"scope_838\",\"detail\":\"Eligible placement in Greater London. Spend cap an unset amount.\"},{\"source_id\":\"ad-limit_269\",\"detail\":\"Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred.\"},{\"source_id\":\"outcome-report_3369\",\"detail\":\"Greater London qualifying outcome report for ad_67\"},{\"source_id\":\"secondary-report_1671\",\"detail\":\"Stock related cancellation rate was 44 of 792 over 3 days.\"},{\"source_id\":\"scope_839\",\"detail\":\"Eligible placement in West Midlands. Spend cap an unset amount.\"},{\"source_id\":\"ad-limit_271\",\"detail\":\"Approved local backup capacity.\"},{\"source_id\":\"outcome-report_3371\",\"detail\":\"West Midlands qualifying outcome report for ad_68\"},{\"source_id\":\"secondary-report_1672\",\"detail\":\"Stock related cancellation rate was 44 of 693 over 3 days.\"},{\"source_id\":\"delivery_1602\",\"detail\":\"ad_67 ran in Greater London on Nov 14 and spent $941.05.\"}]",
+  "rationale": "Use ad_67 in Greater London at $4.75 per qualifying outcome. The budget is fully placed."
+ }
+}

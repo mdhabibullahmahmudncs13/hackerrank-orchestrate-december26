@@ -1,0 +1,256 @@
+{
+ "case_id": "case_542",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_542",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_542"
+    },
+    "source_ids": [
+     "case_542"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_542"
+    },
+    "source_ids": [
+     "case_542"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_542",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_606",
+     "scope_607"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_606",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [
+     "delivery_1237",
+     "delivery_1238"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_107"
+    },
+    "source_ids": [
+     "ad_107"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1237",
+     "event": "first_completed_assigned_test_mode_checkout",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [
+     "outcome-report_2593"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1237",
+     "metric": "live_mode_misrouting_rate",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [
+     "secondary-report_1306"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_606",
+     "ad_id": "ad_107",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_108"
+    },
+    "source_ids": [
+     "ad_108"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1238",
+     "event": "first_completed_assigned_test_mode_checkout",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [
+     "outcome-report_2595"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1238",
+     "metric": "live_mode_misrouting_rate",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [
+     "secondary-report_1307"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_606",
+     "ad_id": "ad_108",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_607",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [
+     "delivery_1239"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_107"
+    },
+    "source_ids": [
+     "ad_107"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1239",
+     "event": "first_completed_assigned_test_mode_checkout",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [
+     "outcome-report_2597"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1239",
+     "metric": "live_mode_misrouting_rate",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [
+     "secondary-report_1308"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_607",
+     "ad_id": "ad_107",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1237",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1238",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1239",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1237",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1238",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1239",
+     "as_of": "2026-10-25"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_542",
+   "scope_606",
+   "scope_607",
+   "delivery_1237",
+   "delivery_1238",
+   "ad_107",
+   "outcome-report_2593",
+   "secondary-report_1306",
+   "ad_108",
+   "outcome-report_2595",
+   "secondary-report_1307",
+   "delivery_1239",
+   "outcome-report_2597",
+   "secondary-report_1308"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_606\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_606\"},\"spend_usd\":432.54,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":3.0,\"status\":\"confirmed\",\"limit\":2.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_606\"},\"spend_usd\":432.54,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":0.0,\"status\":\"confirmed\",\"limit\":2.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_542\",\"detail\":\"Lower cost per first completed assigned test mode checkout. The budget is $140 and the evidence cutoff is Oct 25.\"},{\"source_id\":\"scope_606\",\"detail\":\"Eligible placement in US Eastern. Spend cap an unset amount.\"},{\"source_id\":\"outcome-report_2593\",\"detail\":\"US Eastern qualifying outcome report for ad_107\"},{\"source_id\":\"secondary-report_1306\",\"detail\":\"Live mode misrouting rate was 9 of 300 over 3 days.\"},{\"source_id\":\"outcome-report_2595\",\"detail\":\"US Eastern qualifying outcome report for ad_108\"},{\"source_id\":\"secondary-report_1307\",\"detail\":\"Live mode misrouting rate was 0 of 405 over 3 days.\"},{\"source_id\":\"delivery_1238\",\"detail\":\"ad_108 ran in US Eastern on May 8 and spent $432.54.\"},{\"source_id\":\"ad_108\",\"detail\":\"Stripe ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_108 in US Eastern at $5.15 per qualifying outcome. The budget is fully placed."
+ }
+}

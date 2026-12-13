@@ -1,0 +1,256 @@
+{
+ "case_id": "case_554",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_554",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_554"
+    },
+    "source_ids": [
+     "case_554"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_554"
+    },
+    "source_ids": [
+     "case_554"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_554",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_617",
+     "scope_618"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_617",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [
+     "delivery_1254",
+     "delivery_1255"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_113"
+    },
+    "source_ids": [
+     "ad_113"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1254",
+     "event": "verified_first_published_working_project",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [
+     "outcome-report_2633"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1254",
+     "metric": "post_publish_verification_failure_rate",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [
+     "secondary-report_1323"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_617",
+     "ad_id": "ad_113",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_114"
+    },
+    "source_ids": [
+     "ad_114"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1255",
+     "event": "verified_first_published_working_project",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [
+     "outcome-report_2632"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1255",
+     "metric": "post_publish_verification_failure_rate",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [
+     "secondary-report_1324"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_617",
+     "ad_id": "ad_114",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_618",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [
+     "delivery_1256"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_113"
+    },
+    "source_ids": [
+     "ad_113"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1256",
+     "event": "verified_first_published_working_project",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [
+     "outcome-report_2635"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1256",
+     "metric": "post_publish_verification_failure_rate",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [
+     "secondary-report_1325"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_618",
+     "ad_id": "ad_113",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1254",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1255",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1256",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1254",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1255",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1256",
+     "as_of": "2026-02-06"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_554",
+   "scope_617",
+   "scope_618",
+   "delivery_1254",
+   "delivery_1255",
+   "ad_113",
+   "outcome-report_2633",
+   "secondary-report_1323",
+   "ad_114",
+   "outcome-report_2632",
+   "secondary-report_1324",
+   "delivery_1256",
+   "outcome-report_2635",
+   "secondary-report_1325"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_617\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_617\"},\"spend_usd\":689.76,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.18,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_617\"},\"spend_usd\":689.76,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_554\",\"detail\":\"Lower cost per verified first published working project. The budget is $145 and the evidence cutoff is Feb 6.\"},{\"source_id\":\"scope_617\",\"detail\":\"Eligible placement in Northeast. Spend cap an unset amount.\"},{\"source_id\":\"outcome-report_2633\",\"detail\":\"Northeast qualifying outcome report for ad_113\"},{\"source_id\":\"secondary-report_1323\",\"detail\":\"Post publish verification failure rate was 63 of 864 over 3 days.\"},{\"source_id\":\"outcome-report_2632\",\"detail\":\"Northeast qualifying outcome report for ad_114\"},{\"source_id\":\"secondary-report_1324\",\"detail\":\"Post publish verification failure rate was 84 of 1200 over 3 days.\"},{\"source_id\":\"delivery_1255\",\"detail\":\"ad_114 ran in Northeast on May 31 and spent $689.76.\"}]",
+  "rationale": "Use ad_114 in Northeast at $4.79 per qualifying outcome. The budget is fully placed."
+ }
+}

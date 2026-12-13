@@ -1,0 +1,254 @@
+{
+ "case_id": "case_431",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_431",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_431"
+    },
+    "source_ids": [
+     "case_431"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_431"
+    },
+    "source_ids": [
+     "case_431"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_431",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_550",
+     "scope_551"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_550",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "delivery_1151",
+     "delivery_1152"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_24"
+    },
+    "source_ids": [
+     "ad_24"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1151",
+     "event": "unique_confirmed_intended_guide_download",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "outcome-report_2405"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1151",
+     "metric": "intended_audience_share_of_delivered_guides",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "secondary-report_2503"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_550",
+     "ad_id": "ad_24",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_25"
+    },
+    "source_ids": [
+     "ad_25"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1152",
+     "event": "unique_confirmed_intended_guide_download",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "outcome-report_2404"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1152",
+     "metric": "intended_audience_share_of_delivered_guides",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "secondary-report_2504"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_550",
+     "ad_id": "ad_25",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_551",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "delivery_1153"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_24"
+    },
+    "source_ids": [
+     "ad_24"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1153",
+     "event": "unique_confirmed_intended_guide_download",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [
+     "outcome-report_2407"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1153",
+     "metric": "intended_audience_share_of_delivered_guides",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_551",
+     "ad_id": "ad_24",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1151",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1152",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1153",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1151",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1152",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1153",
+     "as_of": "2026-02-20"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_431",
+   "scope_550",
+   "scope_551",
+   "delivery_1151",
+   "delivery_1152",
+   "ad_24",
+   "outcome-report_2405",
+   "secondary-report_2503",
+   "ad_25",
+   "outcome-report_2404",
+   "secondary-report_2504",
+   "delivery_1153",
+   "outcome-report_2407"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"},\"spend_usd\":518.95,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.44,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"unit\":\"percent\",\"value\":85.71,\"status\":\"confirmed\",\"limit\":84.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_550\"},\"spend_usd\":518.95,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.92,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"unit\":\"percent\",\"value\":78.69,\"status\":\"confirmed\",\"limit\":84.0,\"operator\":\">=\",\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_431\",\"detail\":\"Lower cost per unique confirmed intended guide download. The budget is $140 and the evidence cutoff is Feb 20.\"},{\"source_id\":\"scope_550\",\"detail\":\"Eligible placement in the United States. Spend cap $140.\"},{\"source_id\":\"outcome-report_2405\",\"detail\":\"United States qualifying outcome report for ad_24\"},{\"source_id\":\"secondary-report_2503\",\"detail\":\"Intended audience share of delivered guides was 108 of 126 over 7 days.\"},{\"source_id\":\"outcome-report_2404\",\"detail\":\"United States qualifying outcome report for ad_25\"},{\"source_id\":\"secondary-report_2504\",\"detail\":\"Intended audience share of delivered guides was 96 of 122 over 7 days.\"},{\"source_id\":\"delivery_1151\",\"detail\":\"ad_24 ran in the United States on Jan 8 and spent $518.95.\"},{\"source_id\":\"delivery_1152\",\"detail\":\"ad_25 ran in the United States on Jan 8. $518.95 spent, 29,228 impressions, 824 clicks.\"}]",
+  "rationale": "Use ad_24 in the United States at $9.44 per qualifying outcome. ad_25 in the United States has 96 of 122 and misses the 84% limit. The reviewed cohorts read the United States stands at 108 of 126. The budget is fully placed."
+ }
+}

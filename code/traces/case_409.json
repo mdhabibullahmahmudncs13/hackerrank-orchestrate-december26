@@ -1,0 +1,266 @@
+{
+ "case_id": "case_409",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_409",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_409"
+    },
+    "source_ids": [
+     "case_409"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_409"
+    },
+    "source_ids": [
+     "case_409"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_409",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1281",
+     "scope_1282"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1281",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "delivery_2238",
+     "delivery_2239"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_213"
+    },
+    "source_ids": [
+     "ad_213"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2238",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "outcome-report_5260"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2238",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "secondary-report_2266"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1281",
+     "ad_id": "ad_213",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "ad-limit_897"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_212"
+    },
+    "source_ids": [
+     "ad_212"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2239",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "outcome-report_5261"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2239",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "secondary-report_2267"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1281",
+     "ad_id": "ad_212",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "ad-limit_898"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1282",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "delivery_2240"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_02"
+    },
+    "source_ids": [
+     "ad_02"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2240",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "outcome-report_4707"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2240",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "secondary-report_2268"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1282",
+     "ad_id": "ad_02",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2238",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "ab-test_409"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2239",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": [
+     "ab-test_409"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2240",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2238",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2239",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2240",
+     "as_of": "2026-01-29"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_409",
+   "scope_1281",
+   "scope_1282",
+   "delivery_2238",
+   "delivery_2239",
+   "ad_213",
+   "outcome-report_5260",
+   "secondary-report_2266",
+   "ad-limit_897",
+   "ad_212",
+   "outcome-report_5261",
+   "secondary-report_2267",
+   "ad-limit_898",
+   "delivery_2240",
+   "ad_02",
+   "outcome-report_4707",
+   "secondary-report_2268",
+   "ab-test_409"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1281\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":14.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":8.82,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":19.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.8,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_213\",\"element\":\"copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_409\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"media\"],\"held_fixed\":[\"audience\",\"placement\",\"cohort\",\"offer\",\"destination\"],\"finding\":\"At $689.43 per arm, arm_01 had 49 eligible wall-anchoring kit requests at $14.07 each and 8.82% rejections, so it passed the 12% limit. arm_02 had 36 eligible wall-anchoring kit requests at $19.15 each and 9.8% rejections, so it passed the 12% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current opening\",\"ad_213 with the opening\"],\"varied\":[\"opening line\"],\"held_fixed\":[\"New York City\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per eligible wall-anchoring kit request and rejections stay at or below 12% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_409\",\"detail\":\"Lower cost per confirmed eligible kit request. The budget is $120 and the evidence cutoff is Jan 29.\"},{\"source_id\":\"scope_1281\",\"detail\":\"Eligible placement in New York City. Spend cap $120.\"},{\"source_id\":\"ad-limit_897\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5260\",\"detail\":\"New York City qualifying outcome report for ad_213\"},{\"source_id\":\"secondary-report_2266\",\"detail\":\"Kit eligibility rejection rate was 42 of 476 over 3 days.\"},{\"source_id\":\"ad-limit_898\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5261\",\"detail\":\"New York City qualifying outcome report for ad_212\"},{\"source_id\":\"secondary-report_2267\",\"detail\":\"Kit eligibility rejection rate was 35 of 357 over 3 days.\"},{\"source_id\":\"delivery_2238\",\"detail\":\"ad_213 ran in New York City on Jan 2 and spent $689.43.\"},{\"source_id\":\"ad_213\",\"detail\":\"IKEA ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_409\",\"detail\":\"The planned comparison changed the presentation.\"}]",
+  "rationale": "Use ad_213 in New York City at $14.07 per qualifying outcome. The budget is fully placed."
+ }
+}

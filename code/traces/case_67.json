@@ -1,0 +1,256 @@
+{
+ "case_id": "case_67",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_67",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_67"
+    },
+    "source_ids": [
+     "case_67"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_67"
+    },
+    "source_ids": [
+     "case_67"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_67",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_349",
+     "scope_350"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_349",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [
+     "delivery_843",
+     "delivery_844"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_123"
+    },
+    "source_ids": [
+     "ad_123"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_843",
+     "event": "retained_eligible_coastal_collection_order",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [
+     "outcome-report_1696"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_843",
+     "metric": "coastal_collection_return_rate",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [
+     "secondary-report_912"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_349",
+     "ad_id": "ad_123",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_124"
+    },
+    "source_ids": [
+     "ad_124"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_844",
+     "event": "retained_eligible_coastal_collection_order",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [
+     "outcome-report_1695"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_844",
+     "metric": "coastal_collection_return_rate",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [
+     "secondary-report_913"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_349",
+     "ad_id": "ad_124",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_350",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [
+     "delivery_845"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_123"
+    },
+    "source_ids": [
+     "ad_123"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_845",
+     "event": "retained_eligible_coastal_collection_order",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [
+     "outcome-report_1698"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_845",
+     "metric": "coastal_collection_return_rate",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [
+     "secondary-report_914"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_350",
+     "ad_id": "ad_123",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_843",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_844",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_845",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_843",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_844",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_845",
+     "as_of": "2026-06-19"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_67",
+   "scope_349",
+   "scope_350",
+   "delivery_843",
+   "delivery_844",
+   "ad_123",
+   "outcome-report_1696",
+   "secondary-report_912",
+   "ad_124",
+   "outcome-report_1695",
+   "secondary-report_913",
+   "delivery_845",
+   "outcome-report_1698",
+   "secondary-report_914"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_349\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_349\"},\"spend_usd\":958.08,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":2401.92,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":5.74,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_349\"},\"spend_usd\":958.08,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":3745.92,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":6.32,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_67\",\"detail\":\"Maximize net value from retained eligible coastal collection order. The budget is $155 and the evidence cutoff is Jun 19.\"},{\"source_id\":\"scope_349\",\"detail\":\"Eligible placement in New York. Spend cap $155.\"},{\"source_id\":\"outcome-report_1696\",\"detail\":\"New York qualifying outcome report for ad_123\"},{\"source_id\":\"secondary-report_912\",\"detail\":\"Coastal collection return rate was 28 of 488 over 7 days.\"},{\"source_id\":\"outcome-report_1695\",\"detail\":\"New York qualifying outcome report for ad_124\"},{\"source_id\":\"secondary-report_913\",\"detail\":\"Coastal collection return rate was 12 of 190 over 7 days.\"},{\"source_id\":\"delivery_844\",\"detail\":\"ad_124 ran in New York on May 31 and spent $958.08.\"}]",
+  "rationale": "Use ad_124 in New York. The budget is fully placed."
+ }
+}

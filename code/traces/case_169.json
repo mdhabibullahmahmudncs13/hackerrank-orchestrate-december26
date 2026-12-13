@@ -1,0 +1,450 @@
+{
+ "case_id": "case_169",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_169",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_169"
+    },
+    "source_ids": [
+     "case_169"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_169"
+    },
+    "source_ids": [
+     "case_169"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_169",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_732",
+     "scope_733",
+     "scope_734"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_732",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "delivery_1428",
+     "delivery_1429"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_46"
+    },
+    "source_ids": [
+     "ad_46"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1428",
+     "event": "unique_confirmed_ai_factory_guide_download",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "outcome-report_3007"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1428",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "secondary-report_1497"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_732",
+     "ad_id": "ad_46",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_47"
+    },
+    "source_ids": [
+     "ad_47"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1429",
+     "event": "unique_confirmed_ai_factory_guide_download",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "outcome-report_3009"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1429",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "secondary-report_1498"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_732",
+     "ad_id": "ad_47",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_733",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "delivery_1430",
+     "delivery_1431"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_46"
+    },
+    "source_ids": [
+     "ad_46"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1430",
+     "event": "unique_confirmed_ai_factory_guide_download",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "outcome-report_3011"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1430",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "secondary-report_1499"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_733",
+     "ad_id": "ad_46",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_47"
+    },
+    "source_ids": [
+     "ad_47"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1431",
+     "event": "unique_confirmed_ai_factory_guide_download",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "outcome-report_3013"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1431",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "secondary-report_1500"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_733",
+     "ad_id": "ad_47",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_734",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "delivery_1432",
+     "delivery_1433"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_46"
+    },
+    "source_ids": [
+     "ad_46"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1432",
+     "event": "unique_confirmed_ai_factory_guide_download",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "outcome-report_3015"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1432",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "secondary-report_1501"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_734",
+     "ad_id": "ad_46",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_47"
+    },
+    "source_ids": [
+     "ad_47"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1433",
+     "event": "unique_confirmed_ai_factory_guide_download",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "outcome-report_3017"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1433",
+     "metric": "failed_guide_delivery_rate",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [
+     "secondary-report_1502"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_734",
+     "ad_id": "ad_47",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1428",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1429",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1430",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1431",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1432",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1433",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1428",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1429",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1430",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1431",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1432",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1433",
+     "as_of": "2026-08-22"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_169",
+   "scope_732",
+   "scope_733",
+   "scope_734",
+   "delivery_1428",
+   "delivery_1429",
+   "ad_46",
+   "outcome-report_3007",
+   "secondary-report_1497",
+   "ad_47",
+   "outcome-report_3009",
+   "secondary-report_1498",
+   "delivery_1430",
+   "delivery_1431",
+   "outcome-report_3011",
+   "secondary-report_1499",
+   "outcome-report_3013",
+   "secondary-report_1500",
+   "delivery_1432",
+   "delivery_1433",
+   "outcome-report_3015",
+   "secondary-report_1501",
+   "outcome-report_3017",
+   "secondary-report_1502"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_733\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_732\"},\"spend_usd\":231.81,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.55,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_732\"},\"spend_usd\":231.81,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.59,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_733\"},\"spend_usd\":231.81,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.66,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.63,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_733\"},\"spend_usd\":231.81,\"qualifying_outcomes\":63,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.68,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_169\",\"detail\":\"Lower cost per unique confirmed ai factory guide download. The budget is $120 and the evidence cutoff is Aug 22.\"},{\"source_id\":\"scope_732\",\"detail\":\"Eligible placement in Northeast. Spend cap $0.\"},{\"source_id\":\"outcome-report_3007\",\"detail\":\"Northeast qualifying outcome report for ad_46\"},{\"source_id\":\"secondary-report_1497\",\"detail\":\"Failed guide delivery rate was 9 of 189 over 3 days.\"},{\"source_id\":\"outcome-report_3009\",\"detail\":\"Northeast qualifying outcome report for ad_47\"},{\"source_id\":\"secondary-report_1498\",\"detail\":\"Failed guide delivery rate was 9 of 144 over 3 days.\"},{\"source_id\":\"scope_733\",\"detail\":\"Eligible placement in Northeast. Spend cap $120.\"},{\"source_id\":\"outcome-report_3011\",\"detail\":\"Northeast qualifying outcome report for ad_46\"},{\"source_id\":\"secondary-report_1499\",\"detail\":\"Failed guide delivery rate was 24 of 426 over 3 days.\"},{\"source_id\":\"outcome-report_3013\",\"detail\":\"Northeast qualifying outcome report for ad_47\"},{\"source_id\":\"secondary-report_1500\",\"detail\":\"Failed guide delivery rate was 27 of 429 over 3 days.\"},{\"source_id\":\"delivery_1431\",\"detail\":\"ad_47 ran in Northeast on Jun 8 and spent $231.81.\"}]",
+  "rationale": "Use ad_47 in Northeast at $3.68 per qualifying outcome. Ad_46 in Northeast has no spend room. The budget is fully placed."
+ }
+}

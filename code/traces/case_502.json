@@ -1,0 +1,323 @@
+{
+ "case_id": "case_502",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_502",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_502"
+    },
+    "source_ids": [
+     "case_502"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_502"
+    },
+    "source_ids": [
+     "case_502"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_502",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1320",
+     "scope_1321",
+     "scope_1322"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1320",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "delivery_2294"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_01"
+    },
+    "source_ids": [
+     "ad_01"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2294",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2294",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1320",
+     "ad_id": "ad_01",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1321",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "delivery_2291",
+     "delivery_2292"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_01"
+    },
+    "source_ids": [
+     "ad_01"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2291",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "outcome-report_4812"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2291",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "secondary-report_2311"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1321",
+     "ad_id": "ad_01",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_05"
+    },
+    "source_ids": [
+     "ad_05"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2292",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "outcome-report_4814"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2292",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "secondary-report_2312"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1321",
+     "ad_id": "ad_05",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1322",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "delivery_2293"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_05"
+    },
+    "source_ids": [
+     "ad_05"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2293",
+     "event": "confirmed_eligible_kit_request",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "outcome-report_4816"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2293",
+     "metric": "kit_eligibility_rejection_rate",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [
+     "secondary-report_2313"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1322",
+     "ad_id": "ad_05",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2294",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2291",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2292",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2293",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2294",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2291",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2292",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2293",
+     "as_of": "2026-01-31"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_502",
+   "scope_1320",
+   "scope_1321",
+   "scope_1322",
+   "delivery_2294",
+   "ad_01",
+   "delivery_2291",
+   "delivery_2292",
+   "outcome-report_4812",
+   "secondary-report_2311",
+   "ad_05",
+   "outcome-report_4814",
+   "secondary-report_2312",
+   "delivery_2293",
+   "outcome-report_4816",
+   "secondary-report_2313"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1321\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1321\"},\"spend_usd\":341.72,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.34,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1321\"},\"spend_usd\":341.72,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.12,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.23,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_502\",\"detail\":\"Lower cost per confirmed eligible kit request. The budget is $120 and the evidence cutoff is Jan 31.\"},{\"source_id\":\"scope_1321\",\"detail\":\"Eligible placement in New York City. Spend cap $120.\"},{\"source_id\":\"outcome-report_4812\",\"detail\":\"New York City qualifying outcome report for ad_01\"},{\"source_id\":\"secondary-report_2311\",\"detail\":\"Kit eligibility rejection rate was 16 of 176 over 3 days.\"},{\"source_id\":\"outcome-report_4814\",\"detail\":\"New York City qualifying outcome report for ad_05\"},{\"source_id\":\"secondary-report_2312\",\"detail\":\"Kit eligibility rejection rate was 18 of 195 over 3 days.\"},{\"source_id\":\"delivery_2291\",\"detail\":\"ad_01 ran in New York City on Jan 20 and spent $341.72.\"}]",
+  "rationale": "Use ad_01 in New York City at $5.34 per qualifying outcome. The budget is fully placed."
+ }
+}

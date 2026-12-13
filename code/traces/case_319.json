@@ -1,0 +1,261 @@
+{
+ "case_id": "case_319",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_319",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_319"
+    },
+    "source_ids": [
+     "case_319"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_319"
+    },
+    "source_ids": [
+     "case_319"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_319",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1405",
+     "scope_1406"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1405",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "delivery_2407",
+     "delivery_2409"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_37"
+    },
+    "source_ids": [
+     "ad_37"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2407",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "outcome-report_5050"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2407",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "secondary-report_2418"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1405",
+     "ad_id": "ad_37",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "ad-limit_534"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_154"
+    },
+    "source_ids": [
+     "ad_154"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2409",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "outcome-report_5054"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2409",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "secondary-report_2420"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1405",
+     "ad_id": "ad_154",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1406",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "delivery_2408"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_38"
+    },
+    "source_ids": [
+     "ad_38"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2408",
+     "event": "first_completed_eligible_trade_in_estimate",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "outcome-report_5052"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2408",
+     "metric": "invalid_estimate_rate",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "secondary-report_2419"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1406",
+     "ad_id": "ad_38",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": [
+     "ad-limit_535"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2407",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2409",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2408",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2407",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2409",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2408",
+     "as_of": "2026-11-04"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_319",
+   "scope_1405",
+   "scope_1406",
+   "delivery_2407",
+   "delivery_2409",
+   "ad_37",
+   "outcome-report_5050",
+   "secondary-report_2418",
+   "ad-limit_534",
+   "ad_154",
+   "outcome-report_5054",
+   "secondary-report_2420",
+   "delivery_2408",
+   "ad_38",
+   "outcome-report_5052",
+   "secondary-report_2419",
+   "ad-limit_535"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1405\"},\"allocation_usd\":92},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1406\"},\"allocation_usd\":63}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1405\"},\"spend_usd\":1084.09,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_154\",\"scope\":{\"scope_id\":\"scope_1405\"},\"spend_usd\":1084.09,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.74,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":13.4,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1406\"},\"spend_usd\":1084.09,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":12.91,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":5.59,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_37\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current opening\",\"ad_37 with the opening\"],\"varied\":[\"opening line\"],\"held_fixed\":[\"California\",\"New York\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per first completed trade-in estimate and invalid stay at or below 8% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_319\",\"detail\":\"Lower cost per first completed eligible trade in estimate. The budget is $155 and the evidence cutoff is Nov 4.\"},{\"source_id\":\"scope_1405\",\"detail\":\"Eligible placement in California. Spend cap $155.\"},{\"source_id\":\"ad-limit_534\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5050\",\"detail\":\"California qualifying outcome report for ad_37\"},{\"source_id\":\"secondary-report_2418\",\"detail\":\"Invalid estimate rate was 28 of 448 over 3 days.\"},{\"source_id\":\"outcome-report_5054\",\"detail\":\"California qualifying outcome report for ad_154\"},{\"source_id\":\"secondary-report_2420\",\"detail\":\"Invalid estimate rate was 91 of 679 over 3 days.\"},{\"source_id\":\"scope_1406\",\"detail\":\"Eligible placement in New York. Spend cap an unset amount.\"},{\"source_id\":\"ad-limit_535\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5052\",\"detail\":\"New York qualifying outcome report for ad_38\"},{\"source_id\":\"secondary-report_2419\",\"detail\":\"Invalid estimate rate was 63 of 1127 over 3 days.\"},{\"source_id\":\"delivery_2407\",\"detail\":\"ad_37 ran in California on Oct 24 and spent $1084.09.\"},{\"source_id\":\"delivery_2408\",\"detail\":\"ad_38 ran in New York on Oct 24 and spent $1084.09.\"},{\"source_id\":\"ad_37\",\"detail\":\"Apple ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_38\",\"detail\":\"Apple ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_37 in California at $8.15 per qualifying outcome and ad_38 in New York at $12.91 per qualifying outcome. The budget is fully placed."
+ }
+}

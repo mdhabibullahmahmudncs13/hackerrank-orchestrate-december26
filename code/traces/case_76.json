@@ -1,0 +1,254 @@
+{
+ "case_id": "case_76",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_76",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_76"
+    },
+    "source_ids": [
+     "case_76"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_76"
+    },
+    "source_ids": [
+     "case_76"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_76",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_353",
+     "scope_354"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_353",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [
+     "delivery_850",
+     "delivery_851"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_21"
+    },
+    "source_ids": [
+     "ad_21"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_850",
+     "event": "confirmed_eligible_gift_claim",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [
+     "outcome-report_1710"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_850",
+     "metric": "approved_poster_share_of_qr_entries",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [
+     "secondary-report_2511"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_353",
+     "ad_id": "ad_21",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_23"
+    },
+    "source_ids": [
+     "ad_23"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_851",
+     "event": "confirmed_eligible_gift_claim",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [
+     "outcome-report_1712"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_851",
+     "metric": "approved_poster_share_of_qr_entries",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [
+     "secondary-report_2512"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_353",
+     "ad_id": "ad_23",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_354",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [
+     "delivery_852"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_21"
+    },
+    "source_ids": [
+     "ad_21"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_852",
+     "event": "confirmed_eligible_gift_claim",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [
+     "outcome-report_1715"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_852",
+     "metric": "approved_poster_share_of_qr_entries",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_354",
+     "ad_id": "ad_21",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_850",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_851",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_852",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_850",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_851",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_852",
+     "as_of": "2026-12-11"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_76",
+   "scope_353",
+   "scope_354",
+   "delivery_850",
+   "delivery_851",
+   "ad_21",
+   "outcome-report_1710",
+   "secondary-report_2511",
+   "ad_23",
+   "outcome-report_1712",
+   "secondary-report_2512",
+   "delivery_852",
+   "outcome-report_1715"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.29,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":83.33,\"status\":\"confirmed\",\"limit\":88.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.43,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":88.18,\"status\":\"confirmed\",\"limit\":88.0,\"operator\":\">=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_76\",\"detail\":\"Lower cost per confirmed eligible gift claim. The budget is $135 and the evidence cutoff is Dec 11.\"},{\"source_id\":\"scope_353\",\"detail\":\"Eligible placement in Greater London. Spend cap $135.\"},{\"source_id\":\"outcome-report_1710\",\"detail\":\"Greater London qualifying outcome report for ad_21\"},{\"source_id\":\"secondary-report_2511\",\"detail\":\"Approved poster share of qr entries was 90 of 108 over 7 days.\"},{\"source_id\":\"outcome-report_1712\",\"detail\":\"Greater London qualifying outcome report for ad_23\"},{\"source_id\":\"secondary-report_2512\",\"detail\":\"Approved poster share of qr entries was 97 of 110 over 7 days.\"},{\"source_id\":\"delivery_851\",\"detail\":\"ad_23 ran in Greater London on Nov 26 and spent $1234.08.\"}]",
+  "rationale": "Use ad_23 in Greater London at $6.43 per qualifying outcome. The reviewed cohorts read Greater London stands at 97 of 110. The budget is fully placed."
+ }
+}

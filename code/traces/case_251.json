@@ -1,0 +1,262 @@
+{
+ "case_id": "case_251",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_251",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_251"
+    },
+    "source_ids": [
+     "case_251"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_251"
+    },
+    "source_ids": [
+     "case_251"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_251",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_235",
+     "scope_236"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_235",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "delivery_687",
+     "delivery_688"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_127"
+    },
+    "source_ids": [
+     "ad_127"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_687",
+     "event": "retained_order_with_featured_creme_bar",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "outcome-report_1430"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_687",
+     "metric": "featured_bar_substitution_rate",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "secondary-report_784"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_235",
+     "ad_id": "ad_127",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_183"
+    },
+    "source_ids": [
+     "ad_183"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_688",
+     "event": "retained_order_with_featured_creme_bar",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "outcome-report_1432"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_688",
+     "metric": "featured_bar_substitution_rate",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "secondary-report_785"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_235",
+     "ad_id": "ad_183",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_236",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "delivery_689"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_128"
+    },
+    "source_ids": [
+     "ad_128"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_689",
+     "event": "retained_order_with_featured_creme_bar",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "outcome-report_1434"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_689",
+     "metric": "featured_bar_substitution_rate",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "secondary-report_786"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_236",
+     "ad_id": "ad_128",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_687",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "ab-test_251"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_688",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": [
+     "ab-test_251"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_689",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_687",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_688",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_689",
+     "as_of": "2026-05-08"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_251",
+   "scope_235",
+   "scope_236",
+   "delivery_687",
+   "delivery_688",
+   "ad_127",
+   "outcome-report_1430",
+   "secondary-report_784",
+   "ad_183",
+   "outcome-report_1432",
+   "secondary-report_785",
+   "delivery_689",
+   "ad_128",
+   "outcome-report_1434",
+   "secondary-report_786",
+   "ab-test_251"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_183\",\"scope\":{\"scope_id\":\"scope_235\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_235\"},\"spend_usd\":596.4,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.09,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":8.79,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_183\",\"scope\":{\"scope_id\":\"scope_235\"},\"spend_usd\":596.4,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.7,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":8.77,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_251\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\",\"copy\",\"CTA\",\"spend\"],\"finding\":\"At $596.40 per arm, Control had 98 qualifying outcomes at $6.09 each and 8.79% substitutions, so it passed the 10% limit. Treatment had 161 qualifying outcomes at $3.70 each and 8.77% substitutions, so it passed the 10% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_251\",\"detail\":\"Lower cost per retained order with featured creme bar. The budget is $160 and the evidence cutoff is May 8.\"},{\"source_id\":\"scope_235\",\"detail\":\"Eligible placement in Northeast. Spend cap $160.\"},{\"source_id\":\"outcome-report_1430\",\"detail\":\"Northeast qualifying outcome report for ad_127\"},{\"source_id\":\"secondary-report_784\",\"detail\":\"Featured bar substitution rate was 40 of 455 over 3 days.\"},{\"source_id\":\"outcome-report_1432\",\"detail\":\"Northeast qualifying outcome report for ad_183\"},{\"source_id\":\"secondary-report_785\",\"detail\":\"Featured bar substitution rate was 35 of 399 over 3 days.\"},{\"source_id\":\"delivery_688\",\"detail\":\"ad_183 ran in Northeast on Apr 22 and spent $596.40.\"},{\"source_id\":\"ad_183\",\"detail\":\"Hershey\\u2019s ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_251\",\"detail\":\"This is the Hershey\\u2019s control in Northeast.\"}]",
+  "rationale": "Use ad_183 in Northeast at $3.70 per qualifying outcome. The budget is fully placed."
+ }
+}

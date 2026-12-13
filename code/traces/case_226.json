@@ -1,0 +1,256 @@
+{
+ "case_id": "case_226",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_226",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_226"
+    },
+    "source_ids": [
+     "case_226"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_226"
+    },
+    "source_ids": [
+     "case_226"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_226",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_433",
+     "scope_434"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_433",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [
+     "delivery_972",
+     "delivery_973"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_75"
+    },
+    "source_ids": [
+     "ad_75"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_972",
+     "event": "attended_eligible_kangoo_e_tech_test_drive",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [
+     "outcome-report_1992"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_972",
+     "metric": "dealer_no_show_rate",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [
+     "secondary-report_1041"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_433",
+     "ad_id": "ad_75",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_76"
+    },
+    "source_ids": [
+     "ad_76"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_973",
+     "event": "attended_eligible_kangoo_e_tech_test_drive",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [
+     "outcome-report_1994"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_973",
+     "metric": "dealer_no_show_rate",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [
+     "secondary-report_1042"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_433",
+     "ad_id": "ad_76",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_434",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [
+     "delivery_974"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_75"
+    },
+    "source_ids": [
+     "ad_75"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_974",
+     "event": "attended_eligible_kangoo_e_tech_test_drive",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [
+     "outcome-report_1996"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_974",
+     "metric": "dealer_no_show_rate",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [
+     "secondary-report_1043"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_434",
+     "ad_id": "ad_75",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_972",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_973",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_974",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_972",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_973",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_974",
+     "as_of": "2026-04-26"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_226",
+   "scope_433",
+   "scope_434",
+   "delivery_972",
+   "delivery_973",
+   "ad_75",
+   "outcome-report_1992",
+   "secondary-report_1041",
+   "ad_76",
+   "outcome-report_1994",
+   "secondary-report_1042",
+   "delivery_974",
+   "outcome-report_1996",
+   "secondary-report_1043"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_433\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_433\"},\"spend_usd\":485.05,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.41,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":19.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_433\"},\"spend_usd\":485.05,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.71,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_226\",\"detail\":\"Lower cost per attended eligible kangoo e tech test drive. The budget is $155 and the evidence cutoff is Apr 26.\"},{\"source_id\":\"scope_433\",\"detail\":\"Eligible placement in Greater London. Spend cap $155.\"},{\"source_id\":\"outcome-report_1992\",\"detail\":\"Greater London qualifying outcome report for ad_75\"},{\"source_id\":\"secondary-report_1041\",\"detail\":\"Dealer no show rate was 95 of 500 over 3 days.\"},{\"source_id\":\"outcome-report_1994\",\"detail\":\"Greater London qualifying outcome report for ad_76\"},{\"source_id\":\"secondary-report_1042\",\"detail\":\"Dealer no show rate was 68 of 425 over 3 days.\"},{\"source_id\":\"delivery_973\",\"detail\":\"ad_76 ran in Greater London on Apr 7 and spent $485.05.\"},{\"source_id\":\"ad_76\",\"detail\":\"Renault ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_76 in Greater London at $5.71 per qualifying outcome. The budget is fully placed."
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "case_id": "case_89",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_89",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_89"
+    },
+    "source_ids": [
+     "case_89"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_89"
+    },
+    "source_ids": [
+     "case_89"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_89",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_154",
+     "scope_155"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_154",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "delivery_564",
+     "delivery_565"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_33"
+    },
+    "source_ids": [
+     "ad_33"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_564",
+     "event": "retained_eligible_stack_case_order",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "outcome-report_1184"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_564",
+     "metric": "eligible_case_return_rate",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "secondary-report_654"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_154",
+     "ad_id": "ad_33",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_153"
+    },
+    "source_ids": [
+     "ad_153"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_565",
+     "event": "retained_eligible_stack_case_order",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "outcome-report_1186"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_565",
+     "metric": "eligible_case_return_rate",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "secondary-report_655"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_154",
+     "ad_id": "ad_153",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_155",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "delivery_566"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_34"
+    },
+    "source_ids": [
+     "ad_34"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_566",
+     "event": "retained_eligible_stack_case_order",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "outcome-report_1188"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_566",
+     "metric": "eligible_case_return_rate",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "secondary-report_657"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_155",
+     "ad_id": "ad_34",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_564",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "ab-test_89"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_565",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": [
+     "ab-test_89"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_566",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_564",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_565",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_566",
+     "as_of": "2026-05-16"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_89",
+   "scope_154",
+   "scope_155",
+   "delivery_564",
+   "delivery_565",
+   "ad_33",
+   "outcome-report_1184",
+   "secondary-report_654",
+   "ad_153",
+   "outcome-report_1186",
+   "secondary-report_655",
+   "delivery_566",
+   "ad_34",
+   "outcome-report_1188",
+   "secondary-report_657",
+   "ab-test_89"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"spend_usd\":686.16,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":8.74,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_154\"},\"spend_usd\":686.16,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.97,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_89\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\",\"copy\",\"CTA\",\"spend\"],\"finding\":\"At $686.16 per arm, Control had 84 eligible Stack Leatherette orders at $8.17 each and 8.74% returns, so it passed the 10% limit. Treatment had 138 eligible Stack Leatherette orders at $4.97 each, and its returns are still pending.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_89\",\"detail\":\"Lower cost per retained eligible stack case order. The budget is $150 and the evidence cutoff is May 16.\"},{\"source_id\":\"scope_154\",\"detail\":\"Eligible placement in Mumbai. Spend cap $150.\"},{\"source_id\":\"outcome-report_1184\",\"detail\":\"Mumbai qualifying outcome report for ad_33\"},{\"source_id\":\"secondary-report_654\",\"detail\":\"Eligible case return rate was 54 of 618 over 7 days.\"},{\"source_id\":\"outcome-report_1186\",\"detail\":\"Mumbai qualifying outcome report for ad_153\"},{\"source_id\":\"secondary-report_655\",\"detail\":\"Eligible case return rate is pending. Expected May 19.\"},{\"source_id\":\"delivery_564\",\"detail\":\"ad_33 ran in Mumbai on May 4 and spent $686.16.\"},{\"source_id\":\"ad_33\",\"detail\":\"DailyObjects ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_89\",\"detail\":\"This is the DailyObjects treatment in Mumbai.\"}]",
+  "rationale": "Use ad_33 in Mumbai at $8.17 per qualifying outcome. The eligible case return rate for the ad_153 in Mumbai report has not settled by the cutoff. It is expected on 2026-05-19. The budget is fully placed."
+ }
+}

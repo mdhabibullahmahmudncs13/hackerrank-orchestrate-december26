@@ -1,0 +1,450 @@
+{
+ "case_id": "case_387",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_387",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_387"
+    },
+    "source_ids": [
+     "case_387"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_387"
+    },
+    "source_ids": [
+     "case_387"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_387",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_892",
+     "scope_893",
+     "scope_894"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_892",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "delivery_1681",
+     "delivery_1682"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_81"
+    },
+    "source_ids": [
+     "ad_81"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1681",
+     "event": "fulfilled_eligible_first_grocery_order",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "outcome-report_3534"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1681",
+     "metric": "substitution_rate",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "secondary-report_1750"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_892",
+     "ad_id": "ad_81",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_82"
+    },
+    "source_ids": [
+     "ad_82"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1682",
+     "event": "fulfilled_eligible_first_grocery_order",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "outcome-report_3536"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1682",
+     "metric": "substitution_rate",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "secondary-report_1751"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_892",
+     "ad_id": "ad_82",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_893",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "delivery_1683",
+     "delivery_1684"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_81"
+    },
+    "source_ids": [
+     "ad_81"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1683",
+     "event": "fulfilled_eligible_first_grocery_order",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "outcome-report_3538"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1683",
+     "metric": "substitution_rate",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "secondary-report_1752"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_893",
+     "ad_id": "ad_81",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_82"
+    },
+    "source_ids": [
+     "ad_82"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1684",
+     "event": "fulfilled_eligible_first_grocery_order",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "outcome-report_3540"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1684",
+     "metric": "substitution_rate",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "secondary-report_1753"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_893",
+     "ad_id": "ad_82",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_894",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "delivery_1685",
+     "delivery_1686"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_81"
+    },
+    "source_ids": [
+     "ad_81"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1685",
+     "event": "fulfilled_eligible_first_grocery_order",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "outcome-report_3542"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1685",
+     "metric": "substitution_rate",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "secondary-report_1754"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_894",
+     "ad_id": "ad_81",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_82"
+    },
+    "source_ids": [
+     "ad_82"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_1686",
+     "event": "fulfilled_eligible_first_grocery_order",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "outcome-report_3544"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_1686",
+     "metric": "substitution_rate",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [
+     "secondary-report_1755"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_894",
+     "ad_id": "ad_82",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1681",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1682",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1683",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1684",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1685",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_1686",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1681",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1682",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1683",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1684",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1685",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_1686",
+     "as_of": "2026-07-04"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_387",
+   "scope_892",
+   "scope_893",
+   "scope_894",
+   "delivery_1681",
+   "delivery_1682",
+   "ad_81",
+   "outcome-report_3534",
+   "secondary-report_1750",
+   "ad_82",
+   "outcome-report_3536",
+   "secondary-report_1751",
+   "delivery_1683",
+   "delivery_1684",
+   "outcome-report_3538",
+   "secondary-report_1752",
+   "outcome-report_3540",
+   "secondary-report_1753",
+   "delivery_1685",
+   "delivery_1686",
+   "outcome-report_3542",
+   "secondary-report_1754",
+   "outcome-report_3544",
+   "secondary-report_1755"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_892\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_892\"},\"spend_usd\":694.16,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.57,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.27,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_892\"},\"spend_usd\":694.16,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.89,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_387\",\"detail\":\"Lower cost per fulfilled eligible first grocery order. The budget is $160 and the evidence cutoff is Jul 4.\"},{\"source_id\":\"scope_892\",\"detail\":\"Eligible placement in Atlanta. Spend cap $160.\"},{\"source_id\":\"outcome-report_3534\",\"detail\":\"Atlanta qualifying outcome report for ad_81\"},{\"source_id\":\"secondary-report_1750\",\"detail\":\"Substitution rate was 48 of 660 over 3 days.\"},{\"source_id\":\"outcome-report_3536\",\"detail\":\"Atlanta qualifying outcome report for ad_82\"},{\"source_id\":\"secondary-report_1751\",\"detail\":\"Substitution rate was 60 of 756 over 3 days.\"},{\"source_id\":\"delivery_1681\",\"detail\":\"ad_81 ran in Atlanta on Jun 19 and spent $694.16.\"}]",
+  "rationale": "Use ad_81 in Atlanta at $4.57 per qualifying outcome. The budget is fully placed."
+ }
+}

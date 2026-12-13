@@ -1,0 +1,323 @@
+{
+ "case_id": "case_273",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_273",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_273"
+    },
+    "source_ids": [
+     "case_273"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_273"
+    },
+    "source_ids": [
+     "case_273"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_273",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1198",
+     "scope_1199",
+     "scope_1200"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1198",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "delivery_2128"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_50"
+    },
+    "source_ids": [
+     "ad_50"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2128",
+     "event": "retained_eligible_playset_order",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2128",
+     "metric": "late_gift_delivery_rate",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [],
+    "note": "no report published by the cutoff"
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1198",
+     "ad_id": "ad_50",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1199",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "delivery_2125",
+     "delivery_2126"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_50"
+    },
+    "source_ids": [
+     "ad_50"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2125",
+     "event": "retained_eligible_playset_order",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "outcome-report_4463"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2125",
+     "metric": "late_gift_delivery_rate",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "secondary-report_2173"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1199",
+     "ad_id": "ad_50",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_51"
+    },
+    "source_ids": [
+     "ad_51"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2126",
+     "event": "retained_eligible_playset_order",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "outcome-report_4465"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2126",
+     "metric": "late_gift_delivery_rate",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "secondary-report_2174"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1199",
+     "ad_id": "ad_51",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1200",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "delivery_2127"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_51"
+    },
+    "source_ids": [
+     "ad_51"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2127",
+     "event": "retained_eligible_playset_order",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "outcome-report_4467"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2127",
+     "metric": "late_gift_delivery_rate",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [
+     "secondary-report_2175"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1200",
+     "ad_id": "ad_51",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": [],
+    "note": "no limit effective by the cutoff"
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2128",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2125",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2126",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2127",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2128",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2125",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2126",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2127",
+     "as_of": "2026-12-20"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_273",
+   "scope_1198",
+   "scope_1199",
+   "scope_1200",
+   "delivery_2128",
+   "ad_50",
+   "delivery_2125",
+   "delivery_2126",
+   "outcome-report_4463",
+   "secondary-report_2173",
+   "ad_51",
+   "outcome-report_4465",
+   "secondary-report_2174",
+   "delivery_2127",
+   "outcome-report_4467",
+   "secondary-report_2175"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":5450.88,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.44,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":3786.88,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.52,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_273\",\"detail\":\"Maximize net value from retained eligible playset order. The budget is $125 and the evidence cutoff is Dec 20.\"},{\"source_id\":\"scope_1199\",\"detail\":\"Eligible placement in Northeast. Spend cap $125.\"},{\"source_id\":\"outcome-report_4463\",\"detail\":\"Northeast qualifying outcome report for ad_50\"},{\"source_id\":\"secondary-report_2173\",\"detail\":\"Late gift delivery rate was 32 of 720 over 3 days.\"},{\"source_id\":\"outcome-report_4465\",\"detail\":\"Northeast qualifying outcome report for ad_51\"},{\"source_id\":\"secondary-report_2174\",\"detail\":\"Late gift delivery rate was 48 of 736 over 3 days.\"},{\"source_id\":\"delivery_2125\",\"detail\":\"ad_50 ran in Northeast on Dec 9 and spent $2037.12.\"}]",
+  "rationale": "Use ad_50 in Northeast. The budget is fully placed."
+ }
+}

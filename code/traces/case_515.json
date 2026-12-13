@@ -1,0 +1,199 @@
+{
+ "case_id": "case_515",
+ "verdict": "PASS",
+ "findings": [],
+ "reads": {
+  "case_id": "case_515",
+  "calls": [
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_515"
+    },
+    "source_ids": [
+     "case_515"
+    ]
+   },
+   {
+    "tool": "get_request",
+    "params": {
+     "case_id": "case_515"
+    },
+    "source_ids": [
+     "case_515"
+    ]
+   },
+   {
+    "tool": "get_case_scopes",
+    "params": {
+     "case_id": "case_515",
+     "eligible_only": false
+    },
+    "source_ids": [
+     "scope_1437",
+     "scope_1438"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1437",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": [
+     "delivery_2445"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_72"
+    },
+    "source_ids": [
+     "ad_72"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2445",
+     "event": "verified_eligible_in_store_purchase",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": [
+     "outcome-report_5126"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2445",
+     "metric": "invalid_campaign_code_rate",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": [
+     "secondary-report_2456"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1437",
+     "ad_id": "ad_72",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": [
+     "ad-limit_598"
+    ]
+   },
+   {
+    "tool": "get_scope_deliveries",
+    "params": {
+     "scope_id": "scope_1438",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": [
+     "delivery_2446"
+    ]
+   },
+   {
+    "tool": "get_ad",
+    "params": {
+     "ad_id": "ad_71"
+    },
+    "source_ids": [
+     "ad_71"
+    ]
+   },
+   {
+    "tool": "get_outcome_count",
+    "params": {
+     "delivery_id": "delivery_2446",
+     "event": "verified_eligible_in_store_purchase",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": [
+     "outcome-report_5128"
+    ]
+   },
+   {
+    "tool": "get_secondary_report",
+    "params": {
+     "delivery_id": "delivery_2446",
+     "metric": "invalid_campaign_code_rate",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": [
+     "secondary-report_2457"
+    ]
+   },
+   {
+    "tool": "get_ad_limit",
+    "params": {
+     "scope_id": "scope_1438",
+     "ad_id": "ad_71",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": [
+     "ad-limit_599"
+    ]
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2445",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_ab_tests_for_delivery",
+    "params": {
+     "delivery_id": "delivery_2446",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2445",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": []
+   },
+   {
+    "tool": "get_video_segments",
+    "params": {
+     "delivery_id": "delivery_2446",
+     "as_of": "2026-05-19"
+    },
+    "source_ids": []
+   }
+  ],
+  "sources": [
+   "case_515",
+   "scope_1437",
+   "scope_1438",
+   "delivery_2445",
+   "ad_72",
+   "outcome-report_5126",
+   "secondary-report_2456",
+   "ad-limit_598",
+   "delivery_2446",
+   "ad_71",
+   "outcome-report_5128",
+   "secondary-report_2457",
+   "ad-limit_599"
+  ]
+ },
+ "plan": {
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1437\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1438\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1437\"},\"spend_usd\":531.88,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.11,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1438\"},\"spend_usd\":531.88,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.65,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"element\":\"primary copy\",\"proposed_change\":\"Test a first-order line the client can actually offer.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy\",\"ad_72 with the copy\"],\"varied\":[\"primary copy\"],\"held_fixed\":[\"Parbhani\",\"Nashik\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per qualifying outcome and invalid stay at or below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_515\",\"detail\":\"Lower cost per verified eligible in store purchase. The budget is $150 and the evidence cutoff is May 19.\"},{\"source_id\":\"scope_1437\",\"detail\":\"Eligible placement in Parbhani. Spend cap an unset amount.\"},{\"source_id\":\"ad-limit_598\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5126\",\"detail\":\"Parbhani qualifying outcome report for ad_72\"},{\"source_id\":\"secondary-report_2456\",\"detail\":\"Invalid campaign code rate was 24 of 300 over 3 days.\"},{\"source_id\":\"scope_1438\",\"detail\":\"Eligible placement in Nashik. Spend cap $150.\"},{\"source_id\":\"ad-limit_599\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"outcome-report_5128\",\"detail\":\"Nashik qualifying outcome report for ad_71\"},{\"source_id\":\"secondary-report_2457\",\"detail\":\"Invalid campaign code rate was 12 of 132 over 3 days.\"},{\"source_id\":\"delivery_2445\",\"detail\":\"ad_72 ran in Parbhani on May 5 and spent $531.88.\"},{\"source_id\":\"delivery_2446\",\"detail\":\"ad_71 ran in Nashik on May 5 and spent $531.88.\"},{\"source_id\":\"ad_72\",\"detail\":\"Amul ad copy, CTA, and linked creative.\"},{\"source_id\":\"ad_71\",\"detail\":\"Amul ad copy, CTA, and linked creative.\"}]",
+  "rationale": "Use ad_72 in Parbhani at $5.11 per qualifying outcome and ad_71 in Nashik at $6.65 per qualifying outcome. The budget is fully placed."
+ }
+}

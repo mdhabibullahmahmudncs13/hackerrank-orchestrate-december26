@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HackerRank Orchestrate — December 2026 — Interview Preparation</title>
+<style>
+  @page { size: A4; margin: 20mm 16mm 18mm 16mm; }
+  body { font-family: "Liberation Sans", Arial, sans-serif; font-size: 10.2pt; line-height: 1.42; color: #16191d; }
+  h1 { font-size: 23pt; color: #0b2f4a; margin: 0 0 2mm 0; line-height: 1.15; }
+  h1 .sub { display:block; font-size: 12pt; color: #4a6070; font-weight: normal; margin-top: 2mm; }
+  h2 { font-size: 14pt; color: #0b2f4a; border-bottom: 1.6pt solid #0b2f4a; padding-bottom: 1.4mm; margin: 8mm 0 3mm 0; page-break-after: avoid; }
+  h3 { font-size: 11.2pt; color: #14507a; margin: 5mm 0 1.8mm 0; page-break-after: avoid; }
+  h4 { font-size: 10.2pt; color: #2c3e50; margin: 3.5mm 0 1.2mm 0; page-break-after: avoid; }
+  p { margin: 0 0 2.2mm 0; }
+  ul, ol { margin: 0 0 2.6mm 0; padding-left: 5.5mm; }
+  li { margin-bottom: 1.1mm; }
+  code, .mono { font-family: "Liberation Mono", "DejaVu Sans Mono", monospace; font-size: 8.9pt; }
+  code { background: #eef2f5; padding: 0.4mm 1.1mm; border-radius: 1.2mm; }
+  pre { font-family: "Liberation Mono", "DejaVu Sans Mono", monospace; font-size: 8.3pt; background: #f5f7f9; border-left: 2.4pt solid #9db4c4; padding: 2.2mm 3mm; margin: 2mm 0 3mm 0; white-space: pre-wrap; line-height: 1.33; page-break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; margin: 2mm 0 3.5mm 0; font-size: 9.1pt; }
+  th { background: #0b2f4a; color: #fff; text-align: left; padding: 1.5mm 2mm; font-weight: bold; }
+  td { border-bottom: 0.5pt solid #cfdae2; padding: 1.4mm 2mm; vertical-align: top; }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; }
+  tr:nth-child(even) td:not(.boxcell) { background: #f6f9fb; }
+  .box { border: 0.8pt solid #9db4c4; border-left: 3pt solid #0b2f4a; background: #f7fafc; padding: 2.6mm 3.2mm; margin: 2.6mm 0 3.4mm 0; page-break-inside: avoid; }
+  .box h4 { margin-top: 0; }
+  table.boxbox { width: 100%; margin: 2.6mm 0 3.4mm 0; border-collapse: collapse; border-spacing: 0; page-break-inside: avoid; }
+  table.boxbox td.boxcell { border: 1pt solid #9db4c4; border-left: 3.5pt solid #0b2f4a; background-color: #f7fafc; padding: 2.6mm 3.2mm; }
+  table.boxbox.warn td.boxcell { border-color: #d3b193; border-left-color: #a8541f; background: #fdf8f3; }
+  table.boxbox.good td.boxcell { border-color: #b3d3c0; border-left-color: #1e6b45; background: #f5faf7; }
+  table.boxbox td.boxcell > h4 { margin-top: 0; }
+  table.boxbox td.boxcell > p:last-child { margin-bottom: 0; }
+  .box ul, .box ol { margin-bottom: 0.8mm; padding-left: 5mm; list-style-type: disc; }
+  .box ol { list-style-type: decimal; }
+  .box li { margin-bottom: 1.4mm; border: none; background: transparent; padding: 0; list-style-position: outside; }
+  .warn { border-left-color: #a8541f; background: #fdf8f3; border-color: #d3b193; }
+  .good { border-left-color: #1e6b45; background: #f5faf7; border-color: #b3d3c0; }
+  .q { background: #eef2f5; border-left: 3pt solid #4a6070; padding: 2.2mm 3mm; margin: 2.4mm 0; font-style: italic; }
+  .q .a { display:block; font-style: normal; margin-top: 1.6mm; }
+  .meta { color: #4a6070; font-size: 9.4pt; }
+  .kv { width: 100%; }
+  .kv td { border-bottom: 0.5pt solid #dfe7ec; }
+  .kv td:first-child { width: 33%; font-weight: bold; color: #14507a; }
+  .pagebreak { page-break-before: always; }
+  .avoid { page-break-inside: avoid; }
+  .small { font-size: 8.8pt; color: #55636e; }
+  .toc td { border-bottom: 0.5pt dotted #c8d4dc; vertical-align: top; padding: 1.2mm 2mm 1.2mm 0; }
+  .toc td.n { width: 7%; color: #7b8b97; font-weight: bold; }
+  .toc td.t { width: 43%; }
+  .toc a { color: #0b2f4a; text-decoration: none; }
+  .hl { background: #fff3c4; padding: 0.3mm 0.9mm; }
+  .lead { font-size: 10.8pt; color: #2c3e50; }
+</style>
+</head>
+<body>
+
+<h1>HackerRank Orchestrate — December 2026
+<span class="sub">Interview preparation guide · "Are the Campaigns Working?"</span></h1>
+
+<p class="lead"><strong>What this is.</strong> The December challenge asks you to build a marketing-allocation agent plus an evaluator across 500 scored requests, then submit <code>code.zip</code>, <code>output.csv</code> and <code>chat_transcript.zip</code>, and finally sit an AI interview. This guide is the material to review before that interview: the task, the data model, every rule the solution encodes, the trade-offs behind those rules, and the questions a grader is most likely to ask.</p>
+
+<p class="meta"><strong>Solution status:</strong> complete and passing — 500/500 scored cases, 37/37 worked samples matched. <strong>Runtime:</strong> Python standard library only, no model calls, deterministic, $0.00. <strong>Repo:</strong> <code>hackerrank-orchestrate-december26</code>.</p>
+
+<h2>Contents</h2>
+<table class="toc">
+<tr><td class="n">1</td><td class="t"><a href="#s1">The task in one page</a></td><td class="n">9</td><td class="t"><a href="#s9">Reading a request: what the question is really asking</a></td></tr>
+<tr><td class="n">2</td><td class="t"><a href="#s2">The data model</a></td><td class="n">10</td><td class="t"><a href="#s10">Creative analysis: copy, image, video</a></td></tr>
+<tr><td class="n">3</td><td class="t"><a href="#s3">The cutoff rules — the single most important concept</a></td><td class="n">11</td><td class="t"><a href="#s11">A/B comparisons: reading and designing</a></td></tr>
+<tr><td class="n">4</td><td class="t"><a href="#s4">The three objectives and the primary metric</a></td><td class="n">12</td><td class="t"><a href="#s12">The eight output columns, column by column</a></td></tr>
+<tr><td class="n">5</td><td class="t"><a href="#s5">The secondary limit</a></td><td class="n">13</td><td class="t"><a href="#s13">The evaluator</a></td></tr>
+<tr><td class="n">6</td><td class="t"><a href="#s6">Budget mechanics: caps, limits, unallocated money</a></td><td class="n">14</td><td class="t"><a href="#s14">Trade-offs and design decisions</a></td></tr>
+<tr><td class="n">7</td><td class="t"><a href="#s7">The allocation algorithm</a></td><td class="n">15</td><td class="t"><a href="#s15">Likely interview questions, with answers</a></td></tr>
+<tr><td class="n">8</td><td class="t"><a href="#s8">Worked example: case_01 end to end</a></td><td class="n">16</td><td class="t"><a href="#s16">Cheat sheet</a></td></tr>
+</table>
+
+<h2 id="s1">1 · The task in one page</h2>
+
+<p>You are a media buyer at an agency. Across <strong>30 client campaigns</strong> and <strong>500 scored requests</strong>, each request is a separate client decision on a given <code>as_of</code> date. For each request you must decide:</p>
+
+<ul>
+  <li><strong>Which ads to fund</strong> — the ad variant (<code>ad_id</code>) and the placement (<code>scope_id</code>).</li>
+  <li><strong>How much to spend</strong> on each — constrained by budget, scope caps and ad limits.</li>
+  <li><strong>What to leave unallocated</strong> — money you cannot support with evidence stays on the table, and you say why.</li>
+  <li><strong>What the evidence says</strong> — the primary and secondary metrics, recomputed from raw records.</li>
+  <li><strong>What to do next</strong> — a creative edit, or a proposed A/B test with arms, what varies, what is held fixed, and the result that would change the plan.</li>
+</ul>
+
+<table class="boxbox"><tr><td class="boxcell" style="border:1pt solid #9db4c4; border-left:3.5pt solid #0b2f4a; background-color:#f7fafc; padding:2.6mm 3.2mm;">
+<h4>The framing that matters</h4>
+<p>This is not a "pick the best ad" task. It is an <strong>evidence-under-uncertainty</strong> task. Almost every interesting decision hinges on a report that is <em>pending</em> at the cutoff, a limit that sits near its threshold, a scope cap that binds, or a comparison that isolates one element. A plan that ignores the pending report, funds a placement whose protected rate cannot be established, or claims credit for a creative element the comparison never isolated will lose more points than a plan that is slightly suboptimal on cost per outcome.</p>
+</td></tr></table>
+
+<h3>The three parts you are graded on</h3>
+<table>
+<thead><tr><th>Part</th><th>What it must show</th></tr></thead>
+<tr><td><strong>Agent</strong></td><td>Tools that retrieve the brief, query performance and inspect creative; a comparison used when one is relevant and a test proposed when one is needed; evidence turned into a plan.</td></tr>
+<tr><td><strong>Evaluator</strong></td><td>One verdict per scored <code>case_id</code> covering evidence retrieval, reasoning and decision quality. A checker that cannot fail proves nothing.</td></tr>
+<tr><td><strong>Output contract</strong></td><td>Exactly 500 rows, exact header, every <code>_json</code> cell a compact single-line JSON array of objects.</td></tr>
+</table>
+
+<table class="boxbox good"><tr><td class="boxcell" style="border:1pt solid #b3d3c0; border-left:3.5pt solid #1e6b45; background-color:#f5faf7; padding:2.6mm 3.2mm;">
+<h4>Your strongest asset — lead with it</h4>
+<p>The solution makes <strong>zero model calls at runtime</strong>. It is deterministic, costs $0.00, and reproduces <code>output.csv</code> byte for byte. In the interview, that is a strong and defensible position rather than a limitation: the rules that drive the decisions are explicit and auditable, so you can explain exactly why any given allocation was made. Say plainly that a coding assistant was used to <em>develop</em> the solution and that the reasoning is recorded in <code>log.txt</code>, while the submitted answers were produced by the deterministic run, not by a model at inference time.</p>
+</td></tr></table>
+
+<h2 id="s2" class="pagebreak">2 · The data model</h2>
+
+<p>Eight SQLite files, opened read-only. Knowing these tables and their join keys is the foundation of every answer.</p>
+
+<table>
+<thead><tr><th>Table</th><th>Key fields</th><th>What it holds</th></tr></thead>
+<tr><td><code>ads</code></td><td><code>ad_id</code>, <code>campaign_id</code>, <code>ad_source</code>, <code>ad_copy</code>, <code>cta</code>, <code>media_path</code></td><td>Ad copy, CTA labels, media paths. <code>ad_source</code> is <code>campaign</code> (buyable) or <code>peer</code> (competitor — benchmark only, never a placement).</td></tr>
+<tr><td><code>case_scopes</code></td><td><code>scope_id</code>, <code>case_id</code>, country, region, audience, platform, channel, device, os, language, age_band, <code>eligible</code>, <code>max_spend_usd</code></td><td>The delivery dimensions a case may run in. <code>eligible=0</code> means no spend, though its deliveries remain evidence. <code>max_spend_usd</code> is the scope's spend cap — a pool shared by every ad in that scope.</td></tr>
+<tr><td><code>delivery_report</code></td><td><code>delivery_id</code>, <code>scope_id</code>, <code>delivery_date</code>, impressions, clicks, interactions, video_starts, <code>spend_usd</code>, <code>ad_id</code></td><td>What actually ran, where, when and for how much. Join to ads on <code>ad_id</code>, to scopes on <code>scope_id</code>.</td></tr>
+<tr><td><code>outcome_reports</code></td><td><code>report_id</code>, <code>delivery_id</code>, <code>event</code>, <code>stage</code> (funnel|outcome), <code>count</code>, <code>reported_on</code>, <code>settles_on</code></td><td>Funnel and outcome snapshots. <strong><code>count IS NULL</code> means pending, never zero.</strong> <code>settles_on</code> says when a pending report is expected.</td></tr>
+<tr><td><code>secondary_reports</code></td><td><code>report_id</code>, <code>delivery_id</code>, <code>metric</code>, <code>numerator</code>, <code>denominator</code>, <code>window_days</code>, <code>reported_on</code>, <code>settles_on</code></td><td>The protected metric. <strong>Pool numerator and denominator, then divide</strong> — never average per-delivery rates. NULL numerator is pending; a zero denominator gives an unavailable rate.</td></tr>
+<tr><td><code>ad_limits</code></td><td><code>limit_id</code>, <code>scope_id</code>, <code>ad_id</code>, <code>max_spend_usd</code>, <code>remaining_capacity</code>, <code>effective_on</code>, <code>reported_on</code>, <code>reason</code></td><td>Per-(scope, ad) spend or fulfilment limits, with their own publication and effective dates, and a human-readable reason.</td></tr>
+<tr><td><code>ab_tests</code></td><td><code>comparison_id</code>, <code>arm_id</code>, <code>delivery_id</code>, <code>assignment_method</code>, <code>changed_element</code>, <code>held_fixed</code>, <code>reported_on</code></td><td>Completed comparisons and the deliveries assigned to each arm. One comparison has 2 arms (84 cases) or 3 (14 cases) in this dataset.</td></tr>
+<tr><td><code>video_segment_metrics</code></td><td><code>segment_report_id</code>, <code>delivery_id</code>, <code>segment_start_ms</code>, <code>segment_end_ms</code>, <code>playbacks_at_start</code>, <code>playbacks_at_end</code>, <code>cta_clicks</code>, <code>reported_on</code></td><td>Playback and CTA engagement per timestamp window — the evidence for "the demo appears late".</td></tr>
+</table>
+
+<p>Plus two text sources: <code>dataset/campaign_briefs/&lt;brand&gt;.md</code> (goal, audience, qualifying outcome, total budget, testing allowance, deadline) and <code>dataset/marketing_requests.csv</code> (500 rows: <code>case_id</code>, <code>campaign_id</code>, <code>question</code>, <code>as_of</code>, <code>decision_deadline</code>, <code>budget_usd</code>, <code>objective</code>, <code>success_event</code>, <code>outcome_value_usd</code>, <code>incentive_cost_usd</code>, <code>secondary_metric</code>, <code>secondary_operator</code>, <code>secondary_limit_pct</code>).</p>
+
+<table class="boxbox"><tr><td class="boxcell" style="border:1pt solid #9db4c4; border-left:3.5pt solid #0b2f4a; background-color:#f7fafc; padding:2.6mm 3.2mm;">
+<h4>Scale, for reference</h4>
+<p>2,155 deliveries · 1,239 scopes (726 eligible) · 221 ads (207 campaign, 14 peer) · 4,571 outcome reports (62 pending) · 2,193 secondary reports (77 pending) · 792 ad limits (18 also carry a capacity) · 594 video segments · 98 completed comparisons · 30 campaigns. Secondary windows: 3 days (1,660), 7 days (502), then 5/6/8-day outliers.</p>
+</td></tr></table>
+
+<h2 id="s3">3 · The cutoff rules — the single most important concept</h2>
+
+<p>Every record has a publication date. The request's <code>as_of</code> is the decision date. <strong>You may only use evidence published on or before <code>as_of</code>.</strong> This is where most naive solutions leak future information.</p>
+
+<table>
+<thead><tr><th>Record kind</th><th>Visibility rule</th></tr></thead>
+<tr><td>Outcome / secondary report</td><td>Visible only when <code>reported_on &lt;= as_of</code>. Where several reports cover the same <code>(delivery_id, metric)</code>, the newest <code>reported_on</code> wins — so a pending report gives way to the settled report that supersedes it.</td></tr>
+<tr><td>Ad limit</td><td>Visible only when it is both <strong>published</strong> (<code>reported_on &lt;= as_of</code>) <strong>and effective</strong> (<code>effective_on &lt;= as_of</code>). A limit that is published but not yet effective must not be applied.</td></tr>
+<tr><td>Comparison</td><td>Only a comparison reported by the cutoff is evidence.</td></tr>
+<tr><td>Video segment</td><td>Same publication rule; segments are measured from the start of the linked original video.</td></tr>
+</table>
+
+<table class="boxbox warn"><tr><td class="boxcell" style="border:1pt solid #d3b193; border-left:3.5pt solid #a8541f; background-color:#fdf8f3; padding:2.6mm 3.2mm;">
+<h4>The distinction that earns points</h4>
+<p><strong>Pending is not zero.</strong> A NULL <code>count</code> or NULL <code>numerator</code> means the result has not settled. It does not mean the outcome count is 0 and it does not mean the rate is 0%. Treating a pending report as zero silently destroys the primary metric — you would divide spend by a fabricated outcome count and produce a wildly wrong cost per outcome. And <strong>zero is only reportable when the record carries an explicit <code>0</code></strong>.</p>
+<p>This distinction propagates all the way to the funding decision: a placement whose protected rate is pending has an <strong>unestablished</strong> limit. The limit cannot be shown to pass, so the placement is not funded — but the plan must still say when the report lands and what would change.</p>
+</td></tr></table>
+
+<p><strong>How it is implemented.</strong> The rule lives in the data-access layer, not in the planner. Every accessor in <code>code/tools.py</code> enforces the cutoff itself, so no caller can read a record it should not see. The accessors also log every record they returned — and every record they withheld — into a per-case trace. That trace is the evidence log, and it is what makes the "did the agent retrieve the right records" question answerable.</p>
+
+<h2 id="s4">4 · The three objectives and the primary metric</h2>
+
+<p>Three objectives across the 500 requests: <code>cost_per_outcome</code> (418), <code>net_value</code> (52), <code>max_confirmed_outcomes</code> (30).</p>
+
+<table>
+<thead><tr><th>Objective</th><th>Ranking rule</th><th>Primary metric reported</th></tr></thead>
+<tr><td><code>cost_per_outcome</code></td><td>Lowest cost per settled qualifying outcome wins.</td><td><code>cost_per_outcome</code>, unit <code>USD</code>, value = spend ÷ qualifying outcomes.</td></tr>
+<tr><td><code>max_confirmed_outcomes</code></td><td>Most <em>confirmed</em> outcomes wins (tiebreak: lower cost per outcome).</td><td><code>max_confirmed_outcomes</code>, unit <code>count</code>, value = the outcome count as an integer — <strong>not</strong> a cost ratio.</td></tr>
+<tr><td><code>net_value</code></td><td>Highest net contribution per dollar of observed spend wins.</td><td><code>net_value</code>, unit <code>USD</code>, value = outcomes × <code>outcome_value_usd</code> − spend (absolute net). Ranking still uses net <em>per dollar</em>.</td></tr>
+</table>
+
+<table class="boxbox"><tr><td class="boxcell" style="border:1pt solid #9db4c4; border-left:3.5pt solid #0b2f4a; background-color:#f7fafc; padding:2.6mm 3.2mm;">
+<h4>Why the primary metric is not always "a ratio"</h4>
+<p>The reported primary metric must be <strong>the quantity the objective ranks on</strong>. Under <code>max_confirmed_outcomes</code>, the client wants more outcomes; reporting a cost per outcome as the "primary metric" answers a question they did not ask. Under <code>net_value</code>, the client wants contribution; the primary metric is the absolute net, while the <em>ranking</em> uses net per dollar because the budget is what is being allocated. Reporting the per-dollar figure as the primary metric would be wrong for the same reason: the client asked for contribution.</p>
+</td></tr></table>
+
+<h3>The net_value variant with per-product terms</h3>
+<p>Some <code>net_value</code> requests supply the contribution term per product rather than a single <code>outcome_value_usd</code> — for example "the signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11". Those amounts already reflect returns and offer credits, so they are used directly and are <strong>not</strong> re-derived from the data. The "signed" qualifier matters: the client is stating the net contribution per unit, so the plan must not double-count returns.</p>
+
+<h3>max_confirmed_outcomes and the pending trap</h3>
+<p>Because the objective explicitly says <em>confirmed</em>, a placement whose outcome reports have not settled by the cutoff cannot be ranked on this objective — its count is not zero, it is unknown. It is reported with status <code>pending</code> and excluded from the ranking, while still being listed so the reader sees it was considered.</p>
+
+<h2 id="s5" class="pagebreak">5 · The secondary limit</h2>
+
+<p>Every request carries one protected metric, an operator and a limit. The operator is <code>&lt;=</code> for 490 requests and <code>&gt;=</code> for 10 — so "protected" does not mean "keep it low" in every case. There are ~35 distinct secondary metrics: <code>seven_day_uninstall_rate</code>, <code>late_gift_fulfillment_rate</code>, <code>eligible_fold8_return_rate</code>, <code>two_channel_publication_failure_rate</code>, and so on.</p>
+
+<h3>The three-way outcome</h3>
+<table>
+<thead><tr><th>Situation</th><th><code>status</code></th><th><code>meets_limit</code></th><th>Funded?</th></tr></thead>
+<tr><td>Rate settled and passes</td><td><code>confirmed</code></td><td><code>true</code></td><td>Yes</td></tr>
+<tr><td>Rate settled and fails</td><td><code>confirmed</code></td><td><code>false</code></td><td>No</td></tr>
+<tr><td>Rate pending (NULL numerator) or denominator zero</td><td><code>pending</code> / <code>unavailable</code></td><td><code>null</code></td><td><strong>No</strong></td></tr>
+</table>
+
+<table class="boxbox warn"><tr><td class="boxcell" style="border:1pt solid #d3b193; border-left:3.5pt solid #a8541f; background-color:#fdf8f3; padding:2.6mm 3.2mm;">
+<h4>The rule that drives the most decisions</h4>
+<p><strong>A placement qualifies only when its protected rate is confirmed and passes.</strong> A pending rate or a zero denominator leaves the limit unestablished, so the placement is not funded — even if its cost per outcome is the best in the case. This is the central judgement of the task: the client asked for a spend plan that <em>preserves</em> a limit, and you cannot preserve a limit you cannot measure. Where the placement is genuinely attractive but unmeasurable, the plan says so, gives the settlement date, and proposes the test that would settle it.</p>
+</td></tr></table>
+
+<h3>Pooling: the most common silent bug</h3>
+<p>An ad may have several deliveries in one scope. The correct rate is:</p>
+<pre>(Σ numerator) / (Σ denominator)</pre>
+<p>not the mean of the per-delivery rates, and not the rate of the largest delivery. Averaging rates weights a delivery with 3 reviews the same as one with 300, which can flip a pass into a fail. The same discipline applies to the primary metric: pool the spend and the outcomes before dividing.</p>
+
+<h3>The rate must be measured over the right window</h3>
+<p>Secondary reports carry a <code>window_days</code> (3 days, 7 days, occasionally 5/6/8). The metric name embeds its window — <code>seven_day_uninstall_rate</code> is a seven-day rate. You check the report's window against the metric the client named, and you note in the plan when a figure covers only part of the window (<code>partial_window</code>).</p>
+
+<h2 id="s6">6 · Budget mechanics: caps, limits, unallocated money</h2>
+
+<p>Three separate constraints sit between the request's budget and any allocation. All three must hold simultaneously.</p>
+
+<table>
+<thead><tr><th>Constraint</th><th>Source</th><th>Scope</th></tr></thead>
+<tr><td>Request budget</td><td><code>budget_usd</code> in the request row</td><td>Across the whole case</td></tr>
+<tr><td>Scope cap</td><td><code>case_scopes.max_spend_usd</code></td><td>A <strong>pool shared by every ad in that scope</strong> — what one ad takes is no longer available to the next ad in the same scope</td></tr>
+<tr><td>Ad limit</td><td><code>ad_limits.max_spend_usd</code> (and sometimes <code>remaining_capacity</code>)</td><td>One (scope, ad) pair</td></tr>
+</table>
+
+<h3>The allocation rule</h3>
+<pre>amount = min(budget still unspent,
+             scope's remaining pool,
+             ad's own limit)</pre>
+
+<h3>Unallocated money is a feature, not a bug</h3>
+<p><code>unallocated_budget_usd</code> is the budget minus the rollout allocations alone — note the problem statement's wording: <em>"unallocated_budget_usd is calculated from the rollout allocations alone."</em> A proposed test's cost does not reduce it, because a proposed test is a plan for the client to consider later, not money you are committing today. The test's feasibility is reported separately, in the comparison object.</p>
+
+<p>Leaving money unallocated is the correct answer when the budget cannot be supported by evidence: a placement whose protected rate is pending, a scope whose cap is exhausted, an ad limit that binds, or simply fewer qualifying placements than the budget can absorb. The plan must then say <em>what would change it</em>.</p>
+
+<table class="boxbox"><tr><td class="boxcell" style="border:1pt solid #9db4c4; border-left:3.5pt solid #0b2f4a; background-color:#f7fafc; padding:2.6mm 3.2mm;">
+<h4>Edge cases worth knowing</h4>
+<p><strong>No cap is not a zero cap.</strong> A scope with <code>max_spend_usd IS NULL</code> is unrestricted by the scope rule — the budget and the ad limit still apply. A cap of <code>0</code> is a real restriction that leaves nothing to give. Conflating the two is a classic bug.</p>
+<p><strong>Whole dollars stay whole.</strong> Amounts with no fractional part are written as integers (<code>55</code>, not <code>55.0</code>); a real fraction is kept.</p>
+<p><strong>Rounding is at the end.</strong> Money is allocated against the running total, so the last placement absorbs the remainder; the sum of allocations plus unallocated equals the budget exactly, in every case.</p>
+</td></tr></table>
+
+<h2 id="s7">7 · The allocation algorithm</h2>
+
+<p>Five stages. Each is a separate question a grader might ask about, so know them individually.</p>
+
+<h3>1 · Collect</h3>
+<p>Every eligible scope of the case, crossed with the ads that ran in it, becomes a candidate placement. Rules:</p>
+<ul>
+<li>Only <code>eligible=1</code> scopes produce placements. An ineligible scope's deliveries are still read as evidence, but no spend goes there.</li>
+<li>Only <code>ad_source='campaign'</code> ads are buyable. <strong>Peer ads are benchmarks</strong> — they may inform a creative idea or a benchmark comparison, but they are never placements.</li>
+<li>Deliveries are filtered to <code>delivery_date &lt;= as_of</code>.</li>
+</ul>
+
+<h3>2 · Measure</h3>
+<p>For each placement: pooled spend, pooled settled outcomes, and the pooled protected rate. A placement <em>qualifies</em> only when its rate is confirmed and passes the limit, and — for <code>cost_per_outcome</code> — it has at least one confirmed outcome.</p>
+
+<h3>3 · Rank</h3>
+<p>Qualifying placements sorted by the request's objective. Each objective has a deterministic tiebreak so the run is reproducible:</p>
+<table>
+<thead><tr><th>Objective</th><th>Sort key</th><th>Tiebreak</th></tr></thead>
+<tr><td><code>cost_per_outcome</code></td><td>cost per outcome ascending</td><td><code>scope_id</code>, then <code>ad_id</code></td></tr>
+<tr><td><code>max_confirmed_outcomes</code></td><td>−outcomes (descending count)</td><td>lower cost per outcome</td></tr>
+<tr><td><code>net_value</code></td><td>−net per dollar</td><td>lower cost per outcome</td></tr>
+</table>
+<p>Unmeasurable placements sort last (infinite key) rather than being dropped, so they remain visible in the metrics report.</p>
+
+<h3>4 · Fill</h3>
+<p>Walk the ranked list. Each placement takes the minimum of remaining budget, remaining scope pool and its ad limit. If the scope's pool is exhausted, skip to the next placement. Money left over at the end is unallocated.</p>
+
+<h3>5 · Report</h3>
+<p>Allocations, the metrics behind every candidate (funded or not), the evidence consulted, the comparisons, the creative ideas and a rationale that answers the question asked.</p>
+
+<table class="boxbox good"><tr><td class="boxcell" style="border:1pt solid #b3d3c0; border-left:3.5pt solid #1e6b45; background-color:#f5faf7; padding:2.6mm 3.2mm;">
+<h4>What to emphasise in the interview</h4>
+<p>Nothing in the pipeline is keyed on <code>case_id</code>. Every rule is derived from the request row and the records. That is what makes the solution general — it would run unchanged against the kickoff release inputs — and it is worth stating explicitly, because "did you hardcode the answers" is a standard question on this challenge.</p>
+</td></tr></table>
+
+<h2 id="s8">8 · Worked example: case_01 end to end</h2>
+
+<p>This is a published worked sample, and it exercises nearly every rule. Learn it.</p>
+
+<div class="kv">
+<table>
+<tr><td>Campaign</td><td>Starbucks. Goal: get customers to order ahead in the app and collect in store.</td></tr>
+<tr><td>Budget</td><td>$180</td></tr>
+<tr><td>Objective</td><td><code>cost_per_outcome</code> — cost per fulfilled first app order</td></tr>
+<tr><td>Secondary</td><td><code>seven_day_uninstall_rate</code> ≤ 10%</td></tr>
+<tr><td>Scopes</td><td><code>scope_110</code> (Boston), <code>scope_29</code> (Seattle)</td></tr>
+</table>
+</div>
+
+<h3>The evidence at the cutoff</h3>
+<table>
+<thead><tr><th>Placement</th><th>Spend</th><th>Orders</th><th>Cost/order</th><th>Uninstall rate</th><th>Passes?</th></tr></thead>
+<tr><td>ad_13 · Boston</td><td>—</td><td>—</td><td><strong>$6</strong></td><td>12% (3 of 25)</td><td><strong>No</strong> — over the 10% limit</td></tr>
+<tr><td>ad_12 · Boston</td><td>—</td><td>—</td><td>$9</td><td>4% (1 of 25)</td><td>Yes</td></tr>
+<tr><td>ad_13 · Seattle</td><td>—</td><td>—</td><td><strong>$6</strong></td><td>3.33% (1 of 30)</td><td>Yes</td></tr>
+<tr><td>ad_12 · Seattle</td><td>—</td><td>—</td><td>—</td><td><strong>pending</strong></td><td><strong>Cannot establish</strong></td></tr>
+</table>
+
+<h3>The plan</h3>
+<pre>[{"ad_variant_id":"ad_12","scope":{"scope_id":"scope_110"},"allocation_usd":55},
+ {"ad_variant_id":"ad_13","scope":{"scope_id":"scope_29"},"allocation_usd":110}]
+unallocated_budget_usd = 15</pre>
+
+<h3>Why — this is the answer to give</h3>
+<ul>
+<li><strong>Boston goes to the text ad (ad_12), not the video (ad_13).</strong> The video is cheaper per order ($6 vs $9), but its 12% uninstall rate breaks the client's 10% limit. Cheapest on the primary metric does not win when the protected metric fails. This is the whole task in one line.</li>
+<li><strong>Boston text is capped at $55</strong> by an ad limit — so it takes exactly $55, not the rest of the budget.</li>
+<li><strong>Seattle goes to the video (ad_13).</strong> The text ad's Seattle uninstall report is still pending, and it lands Jun 8 — a day after this decision deadline. A pending rate cannot establish the limit, so the text ad is not fundable; the video passes at 3.33% and takes $110.</li>
+<li><strong>$15 stays unallocated</strong> because the remaining scope's pool and the ad limit cannot absorb more.</li>
+</ul>
+
+<table class="boxbox"><tr><td class="boxcell" style="border:1pt solid #9db4c4; border-left:3.5pt solid #0b2f4a; background-color:#f7fafc; padding:2.6mm 3.2mm;">
+<h4>The creative and comparison work in this case</h4>
+<p>The plan also carries a completed comparison (Boston, video vs text only — both arms reported by the cutoff), a <strong>proposed</strong> Seattle test, and a creative recommendation: open the Seattle video with the order-ahead phone shot, citing the <strong>video segment 00:03–00:04</strong> and its segment report. The segment metric is the evidence: the 3–4 s window has 36 CTA clicks against 14 in the opening window, so the order-ahead moment is where the action lives — it is simply too late in the edit.</p>
+</td></tr></table>
+
+<h2 id="s9" class="pagebreak">9 · Reading a request: what the question is really asking</h2>
+
+<p>The <code>question</code> field is free text and carries the actual task. Two techniques apply: a set of recognisable <em>asks</em>, and the request's own structured fields.</p>
+
+<h3>Structured fields carry the objective</h3>
+<p>Never infer the objective from the prose alone — read the <code>objective</code> column. The prose supplies the qualifier (which product leads, which market, which creative element) but the objective and the limit come from the columns.</p>
+
+<h3>The recurring asks</h3>
+<table>
+<thead><tr><th>Ask</th><th>Signals in the question</th><th>What the plan must contain</th></tr></thead>
+<tr><td>Which product/creative should lead</td><td>"Which product should lead?", "Which version should we fund?"</td><td>A ranked answer with the metric that decided it, plus the per-product contribution terms where the request gives them.</td></tr>
+<tr><td>Where to run</td><td>"where", "in which market", "use the available room in each approved market"</td><td>Per-market allocations, each with the scope cap applied.</td></tr>
+<tr><td>How much</td><td>"how much", "one more $X block"</td><td>The allocation, and the unallocated remainder with a reason.</td></tr>
+<tr><td>What if a report is late</td><td>"arrives after", "pending", "the report lands"</td><td>The settlement date, and the fact that the decision was made on what was available at the cutoff.</td></tr>
+<tr><td>How much room under the limit</td><td>"how much room", "headroom"</td><td>The gap in percentage points, and what one more return would do to the rate.</td></tr>
+<tr><td>Design a test</td><td>"design a test", "recommend a test", "propose a comparison"</td><td>Two arms, what varies, what is held fixed, the decision rule, and cost/timing if the request prices it.</td></tr>
+<tr><td>Assess the test slot</td><td>"using the balance after those rollout allocations", "a separate test slot"</td><td>The money left after the rollout, the test's estimated cost, and whether it fits.</td></tr>
+<tr><td>Creative edit</td><td>"make", "brief", "new creative", "what should we change"</td><td>A brief the client could use: the scene or image, the headline or copy, the CTA.</td></tr>
+</table>
+
+<table class="boxbox"><tr><td class="boxcell" style="border:1pt solid #9db4c4; border-left:3.5pt solid #0b2f4a; background-color:#f7fafc; padding:2.6mm 3.2mm;">
+<h4>The "mature evidence" pattern</h4>
+<p>A large family of requests — roughly the 14 priced-test cases plus their siblings — reads like this: <em>"Use the mature evidence to fund the approved rollout placements in California and New York up to their applicable caps. Assess a separate test slot in California using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm plus a one-time $6 setup fee."</em></p>
+<p>Four obligations, in order: (1) fund the rollout from mature, settled evidence, respecting each scope's cap; (2) compute the balance <em>after</em> the rollout; (3) cost the test as (price per arm × 2 arms) + one-time fees; (4) compare that to the balance and report <code>fits_budget</code>. If the request also gives a date for the result, add <code>fits_deadline</code> — and remember that the result must settle after <em>both</em> arms have delivered and the reporting window has closed.</p>
+</td></tr></table>
+
+<h3>The "price an arm" trap</h3>
+<p>The solution extracts an arm price only when the amount is <strong>tied to an arm</strong> — "$25 of media for each arm" prices an arm. "$100 of observed ad spend" does not; it names a normalising unit, and treating it as a price would understate the test cost. The extraction also rejects an amount equal to the budget itself, since the budget is what you allocate, not the price of an arm.</p>
+
+<h2 id="s10">10 · Creative analysis: copy, image, video</h2>
+
+<p>The instruction is explicit: <em>"Inspect the copy, image, or video when it could change your recommendation."</em> Creative evidence has two distinct jobs, and conflating them is a mistake.</p>
+
+<table>
+<thead><tr><th>Job</th><th>Decides</th><th>Evidence needed</th></tr></thead>
+<tr><td><strong>Delivery dimensions</strong></td><td><strong>Where</strong> to invest</td><td>Market, audience, platform, placement, language, device</td></tr>
+<tr><td><strong>Creative tags</strong></td><td><strong>What</strong> to keep or test next</td><td>The copy line, the image detail, the video moment</td></tr>
+</table>
+
+<h3>The copy rule</h3>
+<p>A CTA such as "Order now" is <em>creative</em>; how many people clicked it is a <em>metric</em>. Both are judged against the primary metric and the secondary limit, but they are not the same kind of thing. The distinction shows up in the A/B design: to credit a specific element, the comparison must <strong>isolate</strong> it.</p>
+
+<h3>Video: cite the timestamp, and the window's bounds</h3>
+<p>When the request depends on which portion played, the plan must include the window's bounds — <code>00:03–00:04</code> in the Starbucks case — not just "the video". Timestamps are measured from the start of the <strong>linked original video</strong>, which is not necessarily the segment table's own start. The segment metric is what makes the claim: compare <code>playbacks_at_start</code> and <code>playbacks_at_end</code> to find where viewers drop off, and <code>cta_clicks</code> to find where the action happens.</p>
+
+<pre>video-segment_01  delivery_03  0–3000ms    playbacks 1180→690   cta 14
+video-segment_02  delivery_03  3000–4000ms playbacks 690→580    cta 36</pre>
+<p>The opening window retains 58% of its viewers but earns 14 CTA clicks; the 3–4 s window retains 84% and earns 36. The action is concentrated late — so the recommendation is to cut and open with it. Without the timestamp the claim is not checkable, and the grader's "creative claims follow from the evidence" check will fail.</p>
+
+<h3>Image evidence</h3>
+<p>Where an image detail matters — "the product image changed in both cup composition and featured flavor" in the CHAGEE comparison — cite the specific detail, and make sure the comparison you point to actually changed it.</p>
+
+<h3>Peer ads as benchmarks</h3>
+<p>Peer ads from similar companies can seed an idea: a peer's delivery demo might suggest an opening worth testing. But use peer performance as a benchmark <strong>only when the goal, audience and measurement window are comparable</strong>. Peer ads are never funded.</p>
+
+<h3>When a comparison does not isolate the element</h3>
+<p>Some completed comparisons changed <em>several</em> things at once — the IKEA arms changed both the opening line and the CTA ("Learn More" → "See Details"). In that case the result compares the <strong>full ads</strong>; you must not give credit to the opening line specifically. Say "the treatment ad beat the control" and describe what both arms changed. The problem statement is blunt about this: <em>"Give a specific element credit only when the comparison isolates it."</em></p>
+
+<h2 id="s11" class="pagebreak">11 · A/B comparisons: reading and designing</h2>
+
+<h3>98 completed comparisons: 84 with two arms, 14 with three.</h3>
+
+<h3>Reading a completed comparison</h3>
+<p>For a comparison reported by the cutoff, the plan reports:</p>
+<ul>
+<li>the <code>comparison_id</code> and both arm IDs;</li>
+<li><strong>varied</strong> — what differs between the arms, read from <code>changed_element</code>;</li>
+<li><strong>held_fixed</strong> — what stayed the same, read from <code>held_fixed</code> (audience, placement, offer, CTA, dates, spend per arm);</li>
+<li>the <strong>finding</strong> — what each arm cost per outcome, what rate each came in at, which arm passed the limit, and what that means for the recommendation.</li>
+</ul>
+
+<p>The dataset's <code>held_fixed</code> strings are detailed: <em>"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."</em> That is what lets you claim an element was isolated — when the body copy and CTA were shared and only the opening line differed, the opening line is the isolated variable.</p>
+
+<table class="boxbox"><tr><td class="boxcell" style="border:1pt solid #9db4c4; border-left:3.5pt solid #0b2f4a; background-color:#f7fafc; padding:2.6mm 3.2mm;">
+<h4>Two test flavours you must tell apart</h4>
+<p><strong>(a) An opening test.</strong> Both arms share copy, CTA, offer, audience, placement, dates and total arm spend; only the caption's first sentence differs. This isolates the opening. The <code>changed_element</code> field states it directly: "The incumbent retains the original first sentence."</p>
+<p><strong>(b) A presentation test.</strong> The comparison changed the presentation and/or the media type — video attached vs text only, a different product crop, a different PDF edition and destination, a different language. Here you cannot separate "the video" from "the caption" if both moved. Report the full-ad result and say so.</p>
+</td></tr></table>
+
+<h3>Pooling arm deliveries</h3>
+<p>If an arm spans several deliveries, identify them and report the combined result when the evidence supports pooling — sum the spend, sum the outcomes, sum the numerator and denominator, then compute. Do not report one delivery as if it were the arm.</p>
+
+<h3>Designing a proposed test</h3>
+<p>A proposal names the two arms, what varies, what stays fixed, and the <code>decision_rule</code> — the result that would make the buyer switch. When the request prices the arms, it also carries <code>estimated_cost_usd</code> (price per arm × 2 arms + one-time fees), <code>available_for_test_usd</code> (the balance after the rollout) and <code>fits_budget</code>. If the request gives a date for the result, add <code>fits_deadline</code> — and the date must allow for delivery <em>and</em> reporting to settle, including the measurement window (3 or 7 days on the secondary metric).</p>
+
+<p>The proposal's <code>held_fixed</code> should mirror the dataset's own convention: same audience, placement, offer, CTA, delivery dates, spend per arm — everything except the one element under test.</p>
+
+<h3>The language check</h3>
+<p>For a language comparison, check <strong>both</strong> the language of the ad copy <em>and</em> the audience's language setting. Two arms written in different languages are not a language test unless the audience's language setting is held fixed or varied deliberately. One dataset comparison notes "The two captions are written in different languages. Use the served ad catalog and export to verify the treatment" — a cue that the ad catalog's copy is the record to verify against, not the delivery row.</p>
+
+<h2 id="s12">12 · The eight output columns, column by column</h2>
+
+<p>Header, in this exact order:</p>
+<pre>case_id,allocations_json,unallocated_budget_usd,decision_metrics_json,
+creative_recommendations_json,comparisons_json,evidence_refs_json,rationale</pre>
+
+<table>
+<thead><tr><th>Column</th><th>Contents</th><th>The trap</th></tr></thead>
+<tr><td><code>allocations_json</code></td><td>One object per funded placement: <code>ad_variant_id</code>, <code>scope</code> (object with <code>scope_id</code>), <code>allocation_usd</code>.</td><td>The scope is a nested object, not a bare string.</td></tr>
+<tr><td><code>unallocated_budget_usd</code></td><td>Budget minus rollout allocations alone.</td><td>Test cost does <em>not</em> reduce it.</td></tr>
+<tr><td><code>decision_metrics_json</code></td><td>Per candidate placement (funded or not): <code>primary</code> and <code>secondary</code> objects with <code>name</code>, <code>value</code>, <code>unit</code>, <code>status</code>; the secondary adds <code>operator</code>, <code>limit</code>, <code>meets_limit</code>.</td><td>Primary metric is objective-specific — see §4. When the request prices the arms, the secondary also carries <code>numerator</code> and <code>denominator</code> before <code>status</code>.</td></tr>
+<tr><td><code>creative_recommendations_json</code></td><td><code>ad_variant_id</code> (null for a brand-new idea), <code>element</code>, <code>proposed_change</code>, <code>reference</code> (timestamp / image detail / line of copy).</td><td>Without a <code>reference</code>, the claim is not checkable.</td></tr>
+<tr><td><code>comparisons_json</code></td><td>Completed: <code>status:"analyzed"</code>, <code>comparison_id</code>, <code>arms</code>, <code>varied</code>, <code>held_fixed</code>, <code>finding</code>. Proposed: <code>status:"proposed"</code>, <code>comparison_id: null</code>, short arm names, <code>decision_rule</code>, plus <code>estimated_cost_usd</code> / <code>available_for_test_usd</code> / <code>fits_budget</code> / <code>fits_deadline</code> when the request prices or dates the test.</td><td>Proposed tests use <code>null</code> for the comparison ID. <code>arms</code>, <code>varied</code> and <code>held_fixed</code> are lists of strings.</td></tr>
+<tr><td><code>evidence_refs_json</code></td><td><code>{source_id, detail}</code> per record relied on. Grouped by scope: scope header, then each placement's spend limit (quoting the limit's own <code>reason</code> verbatim), then the outcome and secondary reports, then the ad record behind each funded placement, then the comparison, then the delivery behind each funded placement.</td><td>Every cited ID must name a record that <em>exists</em> and was <em>consulted</em>.</td></tr>
+<tr><td><code>rationale</code></td><td>Prose answering the question the request asked, with the numbers behind it.</td><td>Prose, not a template. Read as the answer to the ask.</td></tr>
+</table>
+
+<h3>Formatting rules the validator enforces</h3>
+<ul>
+<li>Every <code>_json</code> cell is a compact, single-line JSON array of objects. <code>[]</code> when empty.</li>
+<li><code>null</code> for pending or undefined. Numeric <code>0</code> for a measured zero — never a string, never null for zero.</li>
+<li>UTF-8, LF line endings.</li>
+<li>Exactly 500 data rows; every scored <code>case_id</code> appears exactly once.</li>
+<li>Allocations plus unallocated equals the budget in every case.</li>
+</ul>
+
+<table class="boxbox"><tr><td class="boxcell" style="border:1pt solid #9db4c4; border-left:3.5pt solid #0b2f4a; background-color:#f7fafc; padding:2.6mm 3.2mm;">
+<h4>Statuses you will use</h4>
+<p><code>confirmed</code> — settled by the cutoff. <code>pending</code> — still expected (there is a <code>settles_on</code> date). <code>unavailable</code> — no usable value at the cutoff (report missing, denominator zero). <code>partial_window</code> — the value covers part of the measurement window. <code>projected</code> — the value is a forecast.</p>
+</td></tr></table>
+
+<h2 id="s13" class="pagebreak">13 · The evaluator</h2>
+
+<p>The evaluator is a first-class deliverable, not a formality. It writes one verdict per scored <code>case_id</code> to <code>code/evaluation/evaluation.md</code>.</p>
+
+<h3>The eight checks</h3>
+<table>
+<thead><tr><th>#</th><th>Check</th></tr></thead>
+<tr><td>1</td><td>Records are in scope and were published before the <code>as_of</code> cutoff.</td></tr>
+<tr><td>2</td><td>The metrics recompute from the raw counts.</td></tr>
+<tr><td>3</td><td>Every cited id names a record that exists and was consulted.</td></tr>
+<tr><td>4</td><td>The spend is within the budget, the scope caps and the ad limits.</td></tr>
+<tr><td>5</td><td>Every funded ad passes the secondary limit.</td></tr>
+<tr><td>6</td><td>The tests the request asks for are present, with both arms.</td></tr>
+<tr><td>7</td><td>The creative claims follow from the evidence.</td></tr>
+<tr><td>8</td><td>The row follows the output contract.</td></tr>
+</table>
+<p>A case passes only when all eight pass. Current result: <strong>500 checked, 500 passed, 0 failed.</strong></p>
+
+<h3>The design principle — the one sentence to remember</h3>
+<table class="boxbox good"><tr><td class="boxcell" style="border:1pt solid #b3d3c0; border-left:3.5pt solid #1e6b45; background-color:#f5faf7; padding:2.6mm 3.2mm;">
+<p><strong>The evaluator never reads the planner's arithmetic.</strong> For each case it opens the dataset again, recomputes the spend from the delivery rows, the outcomes from the outcome reports and the rate from its own numerator and denominator, and only then compares the result with what the plan wrote. If the evaluator reused the planner's functions it would inherit the planner's bugs and certify them — the check would be circular.</p>
+</td></tr></table>
+
+<h3>Fault injection</h3>
+<p><code>code/evaluation/test_evaluator.py</code> injects a deliberate fault into the real plans, one per check, and confirms the evaluator catches each one. A checker that cannot fail proves nothing — this is the strongest possible answer to "how do you know your evaluator works?"</p>
+
+<h3>Supporting checks in the repo</h3>
+<table>
+<thead><tr><th>Command</th><th>What it proves</th></tr></thead>
+<tr><td><code>python3 code/planner.py</code></td><td>Regenerates <code>output.csv</code> from the dataset.</td></tr>
+<tr><td><code>python3 code/evaluation/main.py</code></td><td>Re-derives every number and writes the verdicts.</td></tr>
+<tr><td><code>python3 code/validate_output.py</code></td><td>Header, row count, case_id coverage, JSON validity, encoding, and budget reconciliation.</td></tr>
+<tr><td><code>python3 code/test_tools.py</code></td><td>166 checks on the read-only accessors.</td></tr>
+<tr><td><code>python3 code/score_samples.py</code></td><td>Compares against the 37 worked plans — must print "all samples match".</td></tr>
+<tr><td><code>python3 code/compare_columns.py</code></td><td>Compares <em>every</em> column with the samples, not just allocations.</td></tr>
+<tr><td><code>python3 code/evaluation/test_evaluator.py</code></td><td>Fault injection — proves the evaluator bites.</td></tr>
+<tr><td><code>python3 code/dump_case.py &lt;case_id&gt;</code></td><td>Prints a case's raw records straight from SQLite, bypassing <code>tools.py</code>, so a plan can be checked by hand against the database rather than against the solution's own reading of it.</td></tr>
+</table>
+
+<h2 id="s14">14 · Trade-offs and design decisions</h2>
+
+<p>Interviews reward decisions you can defend, especially decisions where another approach was reasonable.</p>
+
+<h3>Decision 1 — no model at runtime</h3>
+<table>
+<thead><tr><th>Option</th><th>For</th><th>Against</th></tr></thead>
+<tr><td><strong>Deterministic rules (chosen)</strong></td><td>Reproducible byte for byte; $0.00 cost; every decision is explainable and auditable; no API dependency at run time; the evaluator's eight checks are all mechanically verifiable.</td><td>Less flexible on genuinely novel phrasings; the rules were reverse-engineered from 37 worked samples plus the data, so an unusual request could expose a gap.</td></tr>
+<tr><td>An LLM planner</td><td>More natural prose and more tolerant parsing.</td><td>Nondeterministic, costly, harder to verify, and impossible to hold to a hard cap like "every funded ad must pass the limit" without also building a deterministic verifier — at which point the verifier is doing the work anyway.</td></tr>
+</table>
+<p><strong>Say this:</strong> the challenge explicitly encourages deterministic verification and token efficiency, and the graded artifact is a set of 500 budget decisions that must respect hard constraints. A deterministic core with an explicit evidence layer is the honest engineering answer. The assistant helped develop it; the reasoning is in <code>log.txt</code>.</p>
+
+<h3>Decision 2 — pending is disqualifying for a funded placement</h3>
+<p>A pending protected rate means the limit is unestablished, so the placement is not funded. The alternative — fund it and flag the risk — contradicts the client's instruction to preserve the limit, and risks a plan the evaluator (and the client) cannot defend. The cost is that some good placements are left out; the plan mitigates this by giving the settlement date and proposing the test that would settle it. That is precisely the behaviour the Starbucks case models.</p>
+
+<h3>Decision 3 — pooling numerator and denominator</h3>
+<p>Weighted by real review volume, not an unweighted mean of rates. This is the only statistically sound reading of a pooled rate and it is what the data supports.</p>
+
+<h3>Decision 4 — the scope cap is a shared pool</h3>
+<p><code>case_scopes.max_spend_usd</code> caps the scope, not the (scope, ad) pair, so two ads competing for the same scope share one budget. Treating the cap as per-ad would over-allocate the scope. Separately, a cap of <code>NULL</code> means unrestricted, while <code>0</code> means nothing can be spent.</p>
+
+<h3>Decision 5 — unallocated money is left unallocated</h3>
+<p>Spending the full budget is not the goal; a defensible plan is. Where evidence does not support the rest of the budget, the plan says so and states what would change it. The validator checks that allocations plus unallocated equals the budget exactly, so the money is always accounted for.</p>
+
+<h3>Decision 6 — evidence grouped by scope</h3>
+<p><code>evidence_refs_json</code> follows a fixed order — scope header, spend limits (with the limit's own <code>reason</code> quoted verbatim), outcome and secondary reports, the ad record, the comparison, the delivery — so a reader can walk from the decision back to the raw records in the order the decision was made.</p>
+
+<h3>Decision 7 — the rationale is built from the question</h3>
+<p>The rationale is not a fixed template with numbers dropped in. The request's asks are recognised and each is answered with the numbers the records hold: a pending-report ask gets the settlement date, a headroom ask gets the gap in percentage points, a "what if one more return" ask gets the rate it would produce. This is why the prose answers the question rather than describing the plan.</p>
+
+<h3>Known limits — be candid</h3>
+<ul>
+<li>The rules were derived from the 37 published worked samples plus the dataset. A request phrased in a way none of them anticipated could be handled less well — the asks are matched by pattern, and the pattern set is not unbounded.</li>
+<li>Row order in <code>allocations_json</code> is not reproducible against the reference implementation, which is not derivable from the specification; the solution compares content, not order.</li>
+<li>The <code>rationale</code> is prose written per case by rule. It reads as a real answer, but it is not the reference implementation's wording — and it should not be, since the reference wording is not derivable either.</li>
+</ul>
+
+<h2 id="s15" class="pagebreak">15 · Likely interview questions, with answers</h2>
+
+<h3>Q1 · Walk me through what your agent does for one request.</h3>
+<p class="q">"Start from the request row: it gives the campaign, the <code>as_of</code> cutoff, the budget, the objective, the qualifying event and the protected metric. Retrieve the case's scopes, drop the ineligible ones, and read every delivery in each eligible scope up to the cutoff. Cross those deliveries with the ad catalog and keep only <code>campaign</code> ads — peers are benchmarks, not placements. Pool each ad's spend, its settled outcomes and the protected metric's numerator and denominator across its deliveries. A placement qualifies only if the protected rate is confirmed and passes the limit. Rank the qualifying placements by the request's objective, then fill the budget: each placement takes the minimum of the remaining budget, the scope's remaining pool and its own ad limit. Whatever cannot be spent stays unallocated. Then report the metrics, the evidence, the comparisons and the creative work, and write a rationale that answers the question asked."</p>
+
+<h3>Q2 · How do you know the agent is not using data from after the cutoff?</h3>
+<p class="q">"The rule lives in the data layer, not the planner. Every accessor in <code>tools.py</code> filters by <code>reported_on &lt;= as_of</code> before returning anything, and ad limits additionally require <code>effective_on &lt;= as_of</code>. The planner physically cannot see a later record. On top of that, the accessors log what they returned and what they withheld into a per-case trace, so there is an audit trail of the evidence for every case — and the evaluator's first check re-verifies the same property independently."</p>
+
+<h3>Q3 · A report has a NULL count. What is it?</h3>
+<p class="q">"Pending — not zero. It means the result has not settled by the cutoff; the record's <code>settles_on</code> says when it is expected. Treating it as zero would corrupt the primary metric, since I would be dividing spend by a fabricated outcome count. A placement whose protected rate is pending has an unestablished limit, so it is not funded — and I report the settlement date and what would change the decision. Zero is only reported when the record explicitly carries a 0."</p>
+
+<h3>Q4 · Why did you pick the more expensive ad?</h3>
+<p class="q">"Because the client asked for a spend plan that preserves the limit, and the cheaper placement failed it. In the Starbucks case the Boston video cost $6 per fulfilled order against $9 for the text, but its uninstall rate was 12% against a 10% limit, so the video is not fundable. Cost per outcome is the ranking objective; the secondary limit is a constraint on eligibility, not a tiebreak."</p>
+
+<h3>Q5 · What is your primary metric for <code>max_confirmed_outcomes</code>? Why isn't it a cost ratio?</h3>
+<p class="q">"The client wants more confirmed outcomes, so the primary metric is the outcome count itself — unit <code>count</code>, value an integer. The metric reports the quantity the objective ranks on. Reporting a cost ratio would answer a question they did not ask, the same way reporting cost per outcome under <code>net_value</code> would answer the wrong question — under that objective the primary metric is the absolute net contribution, outcomes times value minus spend, while the ranking uses net per dollar because the budget is what is being allocated."</p>
+
+<h3>Q6 · How do you pool a rate across multiple deliveries?</h3>
+<p class="q">"Sum the numerators, sum the denominators, then divide. Averaging per-delivery rates would give a delivery with three reviews the same weight as one with three hundred, and that can flip a pass into a fail. I pool the same way for the primary metric — spend and outcomes add up before the division."</p>
+
+<h3>Q7 · What is the difference between a scope cap and an ad limit?</h3>
+<p class="q">"The scope cap comes from <code>case_scopes.max_spend_usd</code> and is a pool shared by every ad in that scope — if one ad takes $40 of a $55 cap, only $15 is left for the others. The ad limit comes from <code>ad_limits</code> and applies to one (scope, ad) pair, with its own publication and effective dates and a written reason. A scope cap that is NULL means unrestricted, while a cap of 0 means nothing can be spent there; treating NULL as zero would be a bug."</p>
+
+<h3>Q8 · Why is some budget unallocated?</h3>
+<p class="q">"Because the evidence does not support spending it. The remaining scope pool and ad limits were exhausted, or the placements that could absorb more money have a pending protected rate and therefore an unestablished limit. Spending the full budget is not the goal — a defensible plan is — and the plan states what would change it. Note the accounting rule: <code>unallocated_budget_usd</code> is computed from the rollout allocations alone, so a proposed test's cost does not reduce it; the test's feasibility is reported separately in the comparison object."</p>
+
+<h3>Q9 · You proposed a test. Why not just fund the placement you believe in?</h3>
+<p class="q">"Because the evidence does not settle it. Where a completed comparison reported by the cutoff answers the question, I use it — both arms, what varied, what was held fixed, and what each arm cost and what rate it came in at. Where it does not, I propose a test: the two arms, what varies, what is held fixed, and the result that would make the buyer switch. If the request prices the arms I cost it as price per arm times two arms plus any one-time fee, compare that with the balance after the rollout, and report whether it fits and whether it can settle by the deadline."</p>
+
+<h3>Q10 · How do you decide a creative recommendation is justified?</h3>
+<p class="q">"The claim has to point at a record. For video it is a segment window with its bounds and its engagement counts — I find where viewers drop off and where the CTA clicks concentrate, and I recommend opening with that moment. For copy it is the exact line. For an image it is the specific detail. And the comparison has to isolate it: if the arms changed both the opening line and the CTA, the result compares the full ads and I do not give credit to the opening alone."</p>
+
+<h3>Q11 · How does your evaluator work, and how do you know it works?</h3>
+<p class="q">"It re-derives every number from the raw records — it opens the dataset again and recomputes the spend from the delivery rows, the outcomes from the outcome reports and the rate from its own numerator and denominator — and only then compares against what the plan wrote. It never calls the planner's own functions, because that would be circular: it would inherit the planner's bugs and certify them. It holds the plan against eight checks: scope and cutoff, metrics recomputing, cited ids existing and consulted, budget and caps, funded ads passing the limit, requested tests present with both arms, creative claims following the evidence, and the output contract. A case passes only when all eight pass. To prove the evaluator bites, the test suite injects a deliberate fault into the real plans, one per check, and confirms each one is caught."</p>
+
+<h3>Q12 · What does your solution cost?</h3>
+<p class="q">"Nothing. The final run made zero model calls, used zero tokens and costs $0.00. The agent opens the read-only SQLite files, reads the briefs and requests, applies the cutoff rules, ranks the placements and writes the CSV, using only the Python standard library. It is deterministic: the same dataset gives the same <code>output.csv</code> byte for byte. A coding assistant was used to develop it, and the reasoning is recorded in <code>log.txt</code>, but the assistant did not produce the submitted answers at runtime."</p>
+
+<h3>Q13 · Why did you choose your primary metric per objective?</h3>
+<p class="q">"Because the grader and the client both want the metric that the objective actually ranks on, not a generic ratio. Under <code>cost_per_outcome</code> that is the cost in USD; under <code>max_confirmed_outcomes</code> it is the outcome count; under <code>net_value</code> it is the absolute net contribution in USD, with the per-dollar figure used only for ranking. The <code>unit</code> field follows the metric: USD, count, percent."</p>
+
+<h3>Q14 · What happens when a request prices the arms of a test?</h3>
+<p class="q">"The secondary metric row also carries the numerator and denominator, because the buyer has to check the rate itself, not just the percentage. The proposed comparison carries <code>estimated_cost_usd</code> — the per-arm price times two arms, plus any one-time fee — <code>available_for_test_usd</code>, the money left after the rollout, and <code>fits_budget</code>. And I only treat a dollar amount as an arm price if it is tied to an arm: '$25 of media for each arm' prices an arm, while '$100 of observed ad spend' only names a normalising unit and must not be used as the price."</p>
+
+<h3>Q15 · If a report lands after the decision deadline, what do you do?</h3>
+<p class="q">"I make the decision on what was available at the cutoff and say what would change. If the affected placement's protected rate is pending, the limit is unestablished and I cannot fund it, so I fund the next-best qualifying placement, state the settlement date, and say that the decision should be revisited when the report lands. In the Starbucks case the Seattle text report landed a day after the deadline, so the Seattle video was funded instead."</p>
+
+<h3>Q16 · Where did the hardest part of the problem lie for you?</h3>
+<p class="q">"The pending-versus-zero distinction, and letting it propagate all the way to the funding decision. It is easy to treat a NULL count as zero and produce plausible-looking but badly wrong numbers; the real work is making sure an unestablished limit disqualifies a placement while still reporting it, dating it and explaining it. The second hard part was the discipline of not crediting a creative element when the comparison changed more than one thing."</p>
+
+<h3>Q17 · If you had more time, what would you improve?</h3>
+<p class="q">"Two things. First, the asks are matched by pattern, and a richer request language — particularly unusual phrasings of a test brief or a headroom question — could be handled more robustly. Second, the creative analysis is structured but not exhaustive: it reasons over copy text and video segment metrics deterministically, and a genuinely multimodal pass over the media files could pick up on image details the ad catalog does not describe. Both are extensions of the same architecture: new accessors and new rules, with the evaluator's checks widened to match."</p>
+
+<h2 id="s16" class="pagebreak">16 · Cheat sheet</h2>
+
+<h3>The five questions to ask of any evidence</h3>
+<ol>
+<li><strong>Was it published by <code>as_of</code>?</strong> And is a limit also <em>effective</em> by then?</li>
+<li><strong>Is it settled?</strong> NULL means pending, never zero.</li>
+<li><strong>Am I pooling correctly?</strong> Sum numerators and denominators, then divide.</li>
+<li><strong>Is this metric the one the objective ranks on?</strong></li>
+<li><strong>Does the protected rate actually pass?</strong> Unestablished means not funded.</li>
+</ol>
+
+<h3>The three budget constraints</h3>
+<pre>amount = min(budget_remaining, scope_pool_remaining, ad_limit)</pre>
+
+<h3>The output column checklist</h3>
+<table>
+<tr><td><code>allocations_json</code></td><td>nested scope object; amounts are integers where whole</td></tr>
+<tr><td><code>unallocated_budget_usd</code></td><td>rollout allocations only</td></tr>
+<tr><td><code>decision_metrics_json</code></td><td>primary is objective-specific; secondary names limit before operator; <code>null</code> meets_limit when unestablished</td></tr>
+<tr><td><code>creative_recommendations_json</code></td><td>a <code>reference</code> — timestamp, image detail or line of copy</td></tr>
+<tr><td><code>comparisons_json</code></td><td><code>analyzed</code> vs <code>proposed</code>; lists of strings; test cost fields when priced</td></tr>
+<tr><td><code>evidence_refs_json</code></td><td>grouped by scope; limit reason quoted verbatim</td></tr>
+<tr><td><code>rationale</code></td><td>answers the request's asks, with the numbers</td></tr>
+</table>
+
+<h3>Numbers worth quoting</h3>
+<table>
+<tr><td>Scored requests</td><td>500 across 30 campaigns</td></tr>
+<tr><td>Objectives</td><td>cost_per_outcome 418 · net_value 52 · max_confirmed_outcomes 30</td></tr>
+<tr><td>Operators</td><td><code>&lt;=</code> 490 · <code>&gt;=</code> 10</td></tr>
+<tr><td>Evaluation result</td><td>500 checked · 500 passed · 0 failed</td></tr>
+<tr><td>Samples matched</td><td>37 / 37 worked plans</td></tr>
+<tr><td>Accessor checks</td><td>166</td></tr>
+<tr><td>Runtime cost</td><td>0 model calls · 0 tokens · $0.00</td></tr>
+<tr><td>Reproducibility</td><td>byte-for-byte identical</td></tr>
+<tr><td>Dataset scale</td><td>2,155 deliveries · 726 eligible scopes · 221 ads (14 peer) · 4,571 outcome reports (62 pending) · 2,193 secondary reports (77 pending) · 792 ad limits · 594 video segments · 98 comparisons</td></tr>
+</table>
+
+<h3>Closing answers, ready to repeat</h3>
+<table class="boxbox good"><tr><td class="boxcell" style="border:1pt solid #b3d3c0; border-left:3.5pt solid #1e6b45; background-color:#f5faf7; padding:2.6mm 3.2mm;">
+<p><strong>On determinism:</strong> "There is no model in the loop at runtime, so there is no cost and no nondeterminism — the same dataset gives the same <code>output.csv</code> byte for byte."</p>
+<p><strong>On correctness:</strong> "The evaluator never reads the planner's arithmetic. It re-derives every number from the raw records and holds the plan against eight checks. And the fault-injection suite proves the evaluator actually bites."</p>
+<p><strong>On generality:</strong> "Nothing is keyed on <code>case_id</code>. Every rule comes from the request row and the records, so the same code runs unchanged against the release inputs."</p>
+</td></tr></table>
+
+<p class="small" style="margin-top:6mm; border-top:0.5pt solid #cfdae2; padding-top:2mm;">Compiled from the challenge contract, the shipped solution in <code>code/</code>, and the published worked samples. Statistics reflect the supplied dataset at the time of writing.</p>
+
+</body>
+</html>
